@@ -150,8 +150,15 @@ function ring(p, label, size) {
 }
 function bar(p) { return '<div class="bar"><i style="width:' + clamp(p, 0, 100) + '%"></i></div>'; }
 function stat(k, v, s, cls) {
+  /* Values are sometimes a number and sometimes a sentence. Shrink the display
+     size as the value gets longer so a long string never renders as a headline. */
+  var plain = String(v).replace(/<[^>]*>/g, '');
+  var sz = plain.length > 64 ? 'font-size:13.5px;font-weight:600;letter-spacing:0;line-height:1.5'
+    : plain.length > 26 ? 'font-size:15.5px;font-weight:650;letter-spacing:-.01em;line-height:1.45'
+    : '';
   return '<div class="stat ' + (cls || '') + '"><div class="k">' + esc(k) + '</div>' +
-    '<div class="v">' + v + '</div>' + (s ? '<div class="s">' + md(s) + '</div>' : '') + '</div>';
+    '<div class="v"' + (sz ? ' style="' + sz + '"' : '') + '>' + v + '</div>' +
+    (s ? '<div class="s">' + md(s) + '</div>' : '') + '</div>';
 }
 function card(title, body, opts) {
   opts = opts || {};
@@ -335,7 +342,8 @@ function shell() {
 var CRUMB = {
   '': 'Dashboard', plan: '365-Day Plan', today: 'Today', day: 'Day', video: 'Video Playbook',
   seo: 'Research & SEO', distribute: 'Distribution', concepts: 'Channel Concepts',
-  toolkit: 'Gear & Toolkit', templates: 'Templates', tracker: 'Video Tracker', settings: 'Settings'
+  toolkit: 'Gear & Toolkit', templates: 'Templates', tracker: 'Video Tracker', settings: 'Settings',
+  print: 'The complete guide'
 };
 
 var lastScroll = {};
@@ -536,7 +544,8 @@ function boot() {
       ? 'Running offline from disk'
       : (memOnly ? 'Progress not saved (storage blocked)' : 'Progress saves in this browser');
   }
-  if (!D.plan || !D.plan.length) {
+  var anyContent = (D.plan && D.plan.length) || D.playbook || D.concepts || D.seo || D.distribution || D.toolkit || D.templates;
+  if (!anyContent) {
     document.getElementById('view').innerHTML = empty('Content bundle not loaded',
       'assets/data/bundle.js is missing or empty. Run **node tools/build-data.mjs** from the repo root.');
     return;

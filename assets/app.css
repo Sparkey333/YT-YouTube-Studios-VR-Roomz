@@ -517,3 +517,10 @@ table.tbl tbody tr:hover { background: var(--raised-2); }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #666; }
   h1, h2, h3 { break-after: avoid; }
 }
+
+/* concept cards: equal height with the actions pinned to the bottom */
+.concept { display: flex; flex-direction: column; }
+.concept .top .eyebrow { padding-right: 46px; }
+.concept .bd { flex: 1; align-content: start; }
+.concept .bd > .row:last-child { margin-top: auto; padding-top: 4px; }
+.concept .bd > p { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }

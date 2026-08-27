@@ -482,7 +482,8 @@ A.views['settings'] = function () {
         '<p class="mut tiny">YT Studio OS is a static, dependency-free web app. No trackers, no analytics, no network calls. Content is authored as JSON in <code class="mono">/content</code> and compiled to <code class="mono">assets/data/bundle.js</code>.</p>' +
         '<div class="hr"></div>' +
         '<p class="tiny dim">Platform mechanics change. Treat every number here as directional and verify current limits and specs on the platform itself before you rely on them.</p>' +
-        '<div class="row" style="margin-top:12px"><button class="btn sm ghost" data-act="print">Print this page</button></div>') +
+        '<div class="row" style="margin-top:12px"><a class="btn sm" href="#/print">Print the whole guide</a>' +
+        '<button class="btn sm ghost" data-act="print">Print this page</button></div>') +
     '</div></div>';
 };
 A.act.setStart = function (el) { if (el.value) { S.startDate = el.value; A.save(true); A.rerender(); } };
@@ -520,4 +521,105 @@ A.act.resetAllGo = function () {
   try { localStorage.removeItem('yts.v1'); } catch (e) {}
   location.reload();
 };
+
+/* ========================= WHOLE-GUIDE PRINT ========================== */
+/* One long document with every module, for printing or saving as a PDF.
+   Deliberately plain: no cards, no tabs, no interactivity. */
+A.views['print'] = function () {
+  var out = [];
+  var h = function (t, lvl) { return '<h' + lvl + ' style="margin:22px 0 10px">' + esc(t) + '</h' + lvl + '>'; };
+  var para = function (t) { return t ? '<p class="mut" style="margin-bottom:10px">' + md(t) + '</p>' : ''; };
+
+  out.push('<div class="row no-print" style="margin-bottom:18px">' +
+    '<button class="btn pri" data-act="print">Print / save as PDF</button>' +
+    '<a class="btn ghost" href="#/settings">Back</a>' +
+    '<span class="tiny dim">Everything below prints as one document. Expect 80+ pages.</span></div>');
+  out.push('<h1 style="font-size:32px">YT Studio OS - the complete guide</h1>');
+  out.push('<p class="lede">A per-video production playbook, five channel concepts, research and packaging, distribution, gear, templates, and a 365-day plan. Numbers are directional; verify platform specifics before relying on them.</p>');
+
+  var pb = D.playbook;
+  if (pb) {
+    out.push(h('Part 1 - The Video Playbook', 2));
+    out.push(para(pb.intro));
+    (pb.principles || []).length && out.push(list(pb.principles));
+    (pb.stages || []).forEach(function (s) {
+      out.push(h(s.n + '. ' + s.name, 3));
+      out.push(para(s.goal + ' (' + s.timebox + ')'));
+      out.push('<ol style="padding-left:20px;display:grid;gap:6px">' + (s.steps || []).map(function (st) {
+        return '<li><b>' + md(st.do) + '</b> <span class="tiny dim">(' + esc(st.time) + ')</span><br>' +
+          '<span class="tiny mut">' + md(st.detail) + '</span></li>';
+      }).join('') + '</ol>');
+      (s.checklist || []).length && out.push('<p class="tiny dim" style="margin-top:8px"><b>Gate</b></p>' + list(s.checklist));
+    });
+  }
+
+  var co = D.concepts;
+  if (co) {
+    out.push(h('Part 2 - Five channel concepts', 2));
+    (co.concepts || []).forEach(function (c) {
+      out.push(h(c.rank + '. ' + c.name + ' - ' + c.tagline, 3));
+      out.push(para(c.oneLiner));
+      out.push('<p class="tiny mut">' + esc(c.difficulty) + ' difficulty - ' + esc(c.faceOnCamera) + ' on camera - ' +
+        esc(c.startupCost) + ' - ' + esc(c.timePerVideo) + ' per video - ' + esc(c.cadence) + '</p>');
+      out.push(para(c.whyNow));
+      out.push('<p class="tiny dim"><b>First 10 videos</b></p>' + list((c.first10Videos || []).map(function (v) { return v.title; })));
+    });
+  }
+
+  var X = D.seo;
+  if (X) {
+    out.push(h('Part 3 - Research, SEO and packaging', 2));
+    out.push(list(X.philosophy));
+    out.push(h('Title formulas', 3));
+    out.push(list((X.titleFormulas || []).map(function (f) { return '**' + f.name + '** - ' + f.pattern + ' (e.g. ' + f.example + ')'; })));
+    out.push(h('Thumbnail rules', 3));
+    out.push(list((X.thumbnailRules || []).map(function (r) { return '**' + r.rule + '** - ' + r.why; })));
+  }
+
+  var dd = D.distribution;
+  if (dd) {
+    out.push(h('Part 4 - Distribution', 2));
+    out.push(list(dd.focusDoctrine));
+    (dd.platforms || []).forEach(function (p) {
+      out.push(h(p.name + ' (' + p.role + ')', 3));
+      out.push(para(p.whyItMatters));
+      out.push(list(p.playbook));
+    });
+  }
+
+  var tk = D.toolkit;
+  if (tk) {
+    out.push(h('Part 5 - Gear and toolkit', 2));
+    out.push(list(tk.buyingLaws));
+    (tk.tiers || []).forEach(function (t) {
+      out.push(h(t.tier + ' (' + t.budget + ')', 3));
+      out.push(list((t.items || []).map(function (i) { return '**' + i.cat + '** - ' + i.pick + ' - ' + i.why; })));
+    });
+  }
+
+  var tp = D.templates;
+  if (tp) {
+    out.push(h('Part 6 - Templates', 2));
+    (tp.templates || []).forEach(function (t) {
+      out.push(h(t.name, 3));
+      out.push('<pre class="code">' + A.pre(t.body) + '</pre>');
+    });
+  }
+
+  out.push(h('Part 7 - The 365-day plan', 2));
+  A.PLAN.forEach(function (w) {
+    out.push(h('Week ' + w.week + ' - ' + w.theme, 3));
+    out.push('<p class="tiny mut">' + md(w.goal || '') + ' <b>Milestone:</b> ' + md(w.milestone || '') + '</p>');
+    out.push('<table class="tbl" style="min-width:0"><tbody>' + (w.days || []).map(function (d) {
+      return '<tr><td style="width:52px" class="mono">' + d.day + '<br><span class="tiny dim">' + esc(d.dow) + '</span></td>' +
+        '<td><b>' + esc(d.title) + '</b> <span class="tiny dim">' + esc(d.focus) + ' - ' + d.minutes + 'm</span>' +
+        '<ul style="margin:4px 0 0 16px" class="tiny mut">' +
+        (d.tasks || []).map(function (t) { return '<li>' + md(t.t) + ' (' + t.m + 'm)</li>'; }).join('') + '</ul>' +
+        '<div class="tiny" style="color:var(--gr)">Deliverable: ' + md(d.deliverable || '') + '</div></td></tr>';
+    }).join('') + '</tbody></table>');
+  });
+
+  return out.join('');
+};
+
 })();

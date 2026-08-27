@@ -55,9 +55,9 @@ A.views['video'] = function (params) {
     : '';
 
   var budget = pb.timeBudget ? '<div class="grid g3" style="margin-bottom:18px">' +
-    stat('Beginner', esc(pb.timeBudget.beginner || '-'), 'Your first videos') +
-    stat('Practiced', esc(pb.timeBudget.practiced || '-'), 'Once the system clicks') +
-    stat('Stages', String(stages.length), 'Idea to analysis') +
+    '<div class="note"><b class="t">Beginner</b>' + md(pb.timeBudget.beginner || '-') + '</div>' +
+    '<div class="note tip"><b class="t">Practiced</b>' + md(pb.timeBudget.practiced || '-') + '</div>' +
+    '<div class="note info"><b class="t">' + stages.length + ' stages</b>' + md(pb.timeBudget.note || 'Idea to analysis.') + '</div>' +
     '</div>' : '';
 
   var gatesBy = {};
