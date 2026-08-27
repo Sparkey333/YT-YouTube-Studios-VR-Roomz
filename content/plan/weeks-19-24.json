@@ -1,0 +1,1362 @@
+{
+  "weeks": [
+    {
+      "week": 19,
+      "phase": "Traction",
+      "theme": "Search plays: an evergreen tutorial run",
+      "goal": "Learn the demand engine you have not used yet. Ship one genuinely evergreen tutorial built from a query people actually type, and lock a four-video cluster behind it so the next month of search videos is already chosen.",
+      "milestone": "One evergreen tutorial is live with a query-matched title, chapters written as sub-queries and a cluster playlist, and the next four search videos are locked with a written interlink map.",
+      "kpi": "The share of this video's traffic coming from YouTube search at 7 days, and whether its daily views are flat or rising rather than decaying. Directional only: a search video usually looks like a flop for three to four weeks before the curve turns.",
+      "watchOut": "Judging the tutorial on its first 48 hours and concluding that search does not work for you. The other failure is picking a query so competitive that page one is wall-to-wall channels a hundred times your size, all of whom uploaded last month.",
+      "days": [
+        {
+          "day": 127,
+          "dow": "Mon",
+          "title": "Build a search bank: 30 real queries, filtered down to the six you can actually win",
+          "focus": "Research",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Open YouTube in a private window so your watch history stops skewing suggestions, then type your pillar topic followed by each letter a through z and screenshot the autocomplete each time. Paste every suggestion into a sheet called search bank with columns for query, intent, top result age and top result channel size. Autocomplete is a record of what people typed, not what a tool guessed.",
+              "m": 25
+            },
+            {
+              "t": "For your top 12 queries, run the actual search and record two things per query: how old the top three results are, and roughly how big those channels are. A query where the best answer is four years old, or where page one is full of channels in your own size range, is a query you can take.",
+              "m": 25
+            },
+            {
+              "t": "Cut the list to six survivors. Kill anything where page one is recent uploads from channels a hundred times your size, and kill anything where the searcher obviously wants a two-line written answer. If people can read the answer in ten seconds they will not sit through nine minutes of you.",
+              "m": 20
+            },
+            {
+              "t": "Pick this week's query and write down the exact sentence the searcher wants to hear in the first fifteen seconds. If you cannot get it into one line, you do not understand the query yet and no amount of scripting will hide that.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Run the a-to-z autocomplete sweep and the page-one age and size check in a private window"
+            }
+          ],
+          "lever": "Search demand is written down in public and free to read. Autocomplete gives you the exact words; the age and size of page one tells you whether the query is winnable this year.",
+          "deliverable": "A search bank sheet with 30 queries scored, six survivors marked, and this week's query with its one-line promised answer"
+        },
+        {
+          "day": 128,
+          "dow": "Tue",
+          "title": "Title as the query, thumbnail built for a search row, then script answer-first",
+          "focus": "Package",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Write the title so it contains the query almost verbatim, then add exactly one differentiator after it: the constraint, the timeframe, or the specific outcome. Search titles are not the place for cleverness - the searcher is scanning a list for their own words and yours have to be visible in it.",
+              "m": 15
+            },
+            {
+              "t": "Design the thumbnail for a search results row rather than a browse shelf. In search the title persuades and the thumbnail confirms, so use one legible object plus at most three words, and check it at the size it appears in a phone search list rather than on your monitor.",
+              "m": 20
+            },
+            {
+              "t": "Script backwards from the Day 127 one-line answer. Give the answer inside the first thirty seconds, then spend the rest proving it and extending it. Build the body as four to six sub-questions, each of which is itself something a person would type into search.",
+              "m": 35
+            },
+            {
+              "t": "Write the chapter names now, before recording, phrased as the sub-questions themselves. Chapters written as nouns are a filing system; chapters written as questions are extra entry points into the same footage.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "In browse the thumbnail sells and the title supports. In search that relationship flips. Package for the surface you are actually targeting instead of applying one set of rules to both.",
+          "deliverable": "A query-matched title, a search-legible thumbnail concept, and a full answer-first script with chapters written as sub-queries"
+        },
+        {
+          "day": 129,
+          "dow": "Wed",
+          "title": "Record the tutorial and shoot the proof, not just the explanation",
+          "focus": "Record",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Run the Day 12 five-minute setup drill, start the shoot log, and capture the thumbnail frames before you talk for an hour and your face gets tired.",
+              "m": 10
+            },
+            {
+              "t": "Record the opening: say the query back to the viewer in their own words, give the answer in one sentence, then say what the rest of the video adds on top of it. A searcher who has to wait ninety seconds for the answer goes back to the results page and you never see them again.",
+              "m": 20
+            },
+            {
+              "t": "Shoot the body sub-question by sub-question, stopping cleanly between each one so tomorrow's chapters cut themselves instead of needing to be found.",
+              "m": 45
+            },
+            {
+              "t": "Shoot the proof: the screen recording, the close-up of the thing actually working, the before and after. A tutorial that only tells is a blog post read aloud, and people can read faster than you talk.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Record in the same blocks you will cut in. Stopping cleanly at every chapter boundary turns tomorrow's assembly from a jigsaw into a stack.",
+          "deliverable": "Full footage for the evergreen tutorial including proof shots and clean chapter boundaries"
+        },
+        {
+          "day": 130,
+          "dow": "Thu",
+          "title": "Edit for a stranger who arrived from a results page and owes you nothing",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Radio edit inside the Day 115 template, keeping every chapter boundary intact as a timeline marker.",
+              "m": 40
+            },
+            {
+              "t": "Strip every line that assumes prior context: in-jokes, references to last week's video, phrases like 'as you know', and any channel shorthand. A search viewer has never met you, and every insider line reads as being in the wrong room.",
+              "m": 25
+            },
+            {
+              "t": "Run the retention pass on the first sixty seconds only, targeting the 0:05, 0:15 and 0:30 numbers you started tracking on Day 105. On a search video the fight is the first minute; after that the viewer's own intent carries them.",
+              "m": 20
+            },
+            {
+              "t": "Scrub the timeline and mark every place where the answer is delayed by a setup you enjoyed writing, then cut all of them. Delay is the single most common way a tutorial loses a search viewer who already knows what they came for.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Search traffic is strangers. Every line that assumes they have watched you before is a line that costs you the viewer who found you by accident.",
+          "deliverable": "A stranger-proof cut with chapter markers intact and the first minute rebuilt against your 0:05, 0:15 and 0:30 targets"
+        },
+        {
+          "day": 131,
+          "dow": "Fri",
+          "title": "Build the search metadata layer, then open the cluster playlist before its videos exist",
+          "focus": "Package",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Finish pass at the Day 41 five-fix cap, produce the final thumbnail, export.",
+              "m": 30
+            },
+            {
+              "t": "Write the description so the first two lines answer the query in plain sentences, then paste the chapter list with real timestamps. Add one short paragraph naming the variations people also type, written as prose that a human would read rather than as a pile of keywords.",
+              "m": 25
+            },
+            {
+              "t": "Create a playlist named for the problem rather than for you, add this video, and write the four remaining slots into the playlist description as entries that are coming. A playlist built before its videos exist is a commitment device, and it starts collecting search impressions of its own.",
+              "m": 25
+            },
+            {
+              "t": "Schedule in your usual slot and pre-write the pinned comment as the shortest possible version of the answer, so the person who scrolls to the comments before pressing play still gets served.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Schedule the tutorial with query-answering first lines, real timestamps, and a problem-named cluster playlist created and described"
+            }
+          ],
+          "lever": "Chapters and a problem-named playlist are search surfaces in their own right. The same footage gets several more entry points for twenty minutes of typing.",
+          "deliverable": "The tutorial scheduled with full search metadata, and a cluster playlist created with its four future slots described"
+        },
+        {
+          "day": 132,
+          "dow": "Sat",
+          "title": "Publish, then lock the next four search videos as one linked cluster",
+          "focus": "Publish",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Publish, pin the answer comment, and reply to early comments with the specific extra step rather than with thanks. On a tutorial a good reply becomes part of the page and gets read for years.",
+              "m": 15
+            },
+            {
+              "t": "Lock four of the six Day 127 survivors into the dated schedule, then draw the interlink map: which video links to which, via end screen, card and a line in the description. Each entry should hand the viewer the obvious next question rather than your newest upload.",
+              "m": 30
+            },
+            {
+              "t": "Cut two shorts that each answer one micro-question from the tutorial completely, so the short is useful to someone who never watches the long one. A short that only makes sense as an advert for a ten-minute video is not a short.",
+              "m": 25
+            },
+            {
+              "t": "Find one live thread where someone is literally asking this question and answer it properly in text, with the video linked as supporting evidence rather than as the whole reply.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish, pin the one-paragraph answer, and set the end screen and cards to point at the cluster rather than the newest upload"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post two micro-answer shorts that each stand alone without the long video"
+            },
+            {
+              "p": "Reddit",
+              "a": "Answer a live thread asking this exact question in full text, with the video as supporting evidence"
+            }
+          ],
+          "lever": "A single search video is a lottery ticket. Five interlinked videos on one problem is a machine, because each one hands the viewer the next question instead of dropping them back into the feed.",
+          "deliverable": "The tutorial live, two standalone shorts out, and a dated four-video cluster with a written interlink map"
+        },
+        {
+          "day": 133,
+          "dow": "Sun",
+          "title": "Light day: write the search measurement protocol and refuse to judge this video yet",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Open the traffic source breakdown and note what fraction is search, browse and suggested. Do not compare the raw view count to your browse videos - you are watching a different engine on a slower clock, and the comparison will only make you quit the method.",
+              "m": 15
+            },
+            {
+              "t": "Write the measurement protocol straight into the calendar: an interim look on Day 154 for curve shape only, and the real verdict on Day 161 at 28 days. Between those two dates this video is not allowed to be a subject of thought.",
+              "m": 15
+            },
+            {
+              "t": "Block week 20's sessions and read its theme, because next week runs the opposite engine and it needs a completely different kind of idea to be waiting for it.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "A search video is judged on the shape of its curve, not the height of its first week. Flat or rising at 28 days beats a spike that decays to nothing.",
+          "deliverable": "A written search measurement protocol with dated checks on Day 154 and Day 161, and week 20 blocked in the calendar"
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "phase": "Traction",
+      "theme": "Browse plays: the big swing video",
+      "goal": "Run the other demand engine. Browse and suggested traffic is bought with curiosity rather than query match, so this week you make one deliberately ambitious video whose idea is chosen title-first and whose thumbnail exists before a single line of script does.",
+      "milestone": "One big-swing video is published from a title and thumbnail that both existed before the script, with a written pre-mortem and an hour cap sitting beside it.",
+      "kpi": "Impressions and impressions click-through rate at 7 days, read together rather than separately. Directional only: few impressions points at the idea, many impressions with weak click-through points at the packaging.",
+      "watchOut": "Confusing a big swing with a big budget and spending fifteen hours you do not have. The scope rule this week is roughly one and a half times a normal video, not five times - the genuinely expensive two-week video comes in week 32 and this is not it.",
+      "days": [
+        {
+          "day": 134,
+          "dow": "Mon",
+          "title": "Generate 15 browse ideas title-first and score them on the cold stranger test",
+          "focus": "Research",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Work backwards for once. Write 15 titles for videos that do not exist yet, pulling shapes from the Day 22 swipe file. A browse idea is not a topic, it is a promise interesting enough to interrupt somebody who opened the app looking for something else entirely.",
+              "m": 25
+            },
+            {
+              "t": "Score every title in three columns: is the promise obvious in two seconds, is there a real gap between what is expected and what is offered, and could you genuinely deliver it inside one week. Kill anything that fails the third column. Ambition you cannot finish is just a week deleted.",
+              "m": 20
+            },
+            {
+              "t": "Show the top five titles to two people who do not follow you. Ask which they would click, then ask what they think the video contains. The second answer matters more - a title people misread produces a retention collapse you have not met yet.",
+              "m": 25
+            },
+            {
+              "t": "Pick the swing, then write one sentence explaining why a stranger who has never heard of you would stop scrolling for it. If the honest answer is 'because they already follow me', it is a base hit rather than a swing, so bank it for a normal week.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Search ideas come from what people type. Browse ideas come from what people did not know they wanted, and you will never find that second kind by studying autocomplete.",
+          "deliverable": "15 title-first browse ideas scored and stranger-tested, with one swing chosen and its stopping-power sentence written"
+        },
+        {
+          "day": 135,
+          "dow": "Tue",
+          "title": "Thumbnail before script, then a pre-mortem and a hard effort cap",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Build the thumbnail before you write anything at all. If you cannot make an image that sells this idea, the idea is not ready and you have just saved yourself a week of production. Use two of the three distinct strategies you separated on Day 107, not two colourways of the same one.",
+              "m": 30
+            },
+            {
+              "t": "Run the Day 109 blind three-second test on five people, asking what they think the video is before you ask whether they would click. Comprehension is the honest data; willingness to click is mostly politeness.",
+              "m": 20
+            },
+            {
+              "t": "Only now write the script, and make the video literally deliver what the image promised inside the first ninety seconds. A browse viewer clicked on one specific expectation and leaves the instant it is contradicted or deferred.",
+              "m": 25
+            },
+            {
+              "t": "Write the pre-mortem in two parts: exactly what you will do if this underperforms, and the hard hour cap for the week. Decide both now while you are calm, because you will not be calm reading the numbers on Day 140.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Build the thumbnail first and it becomes a filter rather than a chore. An idea that cannot be drawn is an idea that will not be clicked, and finding that out on Tuesday is cheap.",
+          "deliverable": "A tested thumbnail that existed before the script, a script that pays it off inside 90 seconds, and a written pre-mortem with an hour cap"
+        },
+        {
+          "day": 136,
+          "dow": "Wed",
+          "title": "Shoot the swing with real coverage, because the payoff has to be seen",
+          "focus": "Record",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Setup drill, shoot log started, and a printed one-line reminder of the promise the thumbnail made taped somewhere you cannot avoid looking at it.",
+              "m": 15
+            },
+            {
+              "t": "Record the opening three separate ways using three different patterns from the Day 99 hook library. Big swings live or die in the first fifteen seconds, and one take is not a choice, it is a hope.",
+              "m": 25
+            },
+            {
+              "t": "Shoot the body with more coverage than usual: a second angle or a repositioned camera for the escalation section, and the payoff filmed properly rather than described afterwards from a chair.",
+              "m": 50
+            },
+            {
+              "t": "Shoot the native verticals and any reaction beats while the set is still standing, back up to both locations, and log the elapsed minutes against the cap you set yesterday.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "The extra effort in a big swing belongs in coverage and payoff, not in more talking. Three angles on the moment that matters beats another four minutes of explanation.",
+          "deliverable": "Big-swing footage with three opening takes, extra coverage on the escalation, and the payoff shot properly filmed"
+        },
+        {
+          "day": 137,
+          "dow": "Thu",
+          "title": "Assemble on a story spine instead of a list, and protect the payoff",
+          "focus": "Edit",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Radio edit in the template, but arrange the beats as setup, escalation and payoff rather than as numbered points. A list structure hands viewers a clean exit after point two; a story structure gives them a reason to stay for the end.",
+              "m": 40
+            },
+            {
+              "t": "Place your first open loop before the ninety-second mark - a specific question you say out loud that you will answer later - and check that it is genuinely paid off rather than quietly abandoned when the edit got long.",
+              "m": 25
+            },
+            {
+              "t": "Cut the middle hard. On swings the sag is almost always between minutes three and six, where the excitement of the premise has worn off and the payoff is not close enough yet to pull anyone forward.",
+              "m": 25
+            },
+            {
+              "t": "Watch the first ninety seconds with the thumbnail open on a second screen and check that a clicker would feel the promise being kept rather than postponed. If it is being postponed, move the proof earlier.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Browse viewers arrived on a promise, not on an intention. Story structure keeps them; a list structure offers them a polite exit every ninety seconds.",
+          "deliverable": "A story-spined assembly with a planted and paid open loop, a compressed middle, and a verified thumbnail-to-opening match"
+        },
+        {
+          "day": 138,
+          "dow": "Fri",
+          "title": "Finish the swing, write a description that sells the middle, schedule it",
+          "focus": "Package",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Finish pass at the five-fix cap, export, and produce the final thumbnail properly, including checking it at the smallest size it will appear at on a phone shelf.",
+              "m": 35
+            },
+            {
+              "t": "Write the description as a hook rather than a summary: two opening lines that raise the same curiosity the title did, then the chapter list written as outcomes rather than nouns. Chapters are the only packaging that sells the middle of a video.",
+              "m": 25
+            },
+            {
+              "t": "Set the end screen to your closest-adjacent video rather than your newest one. On a browse play the suggested click you actually control is the one deciding whether this becomes a session or a single visit.",
+              "m": 20
+            },
+            {
+              "t": "Schedule in your normal slot and pre-write the three launch-day posts, so tomorrow is execution rather than composition.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Schedule the big swing with a curiosity-first description, outcome-named chapters, and the end screen pointed at the closest-adjacent video"
+            }
+          ],
+          "lever": "The end screen is the one suggested slot you control outright. Point it at the adjacent video rather than the newest one and single visits start turning into sessions.",
+          "deliverable": "The big-swing video scheduled with a curiosity-first description, outcome chapters, a deliberate end screen, and three launch posts pre-written"
+        },
+        {
+          "day": 139,
+          "dow": "Sat",
+          "title": "Publish, and watch impressions rather than views for the first six hours",
+          "focus": "Publish",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Publish, pin a comment that adds one genuinely useful thing the video had no room for, and reply to the first wave inside the hour.",
+              "m": 15
+            },
+            {
+              "t": "Take a reading at hour two and hour six of impressions, impressions click-through rate and average view duration, and write all three down. On a browse play the first question is not how many people watched, it is whether YouTube is showing it to anyone at all.",
+              "m": 20
+            },
+            {
+              "t": "Post to both satellites in the native shapes you built in week 12, using the clip that shows the payoff moment rather than the setup. Nobody shares a premise; they share a result.",
+              "m": 25
+            },
+            {
+              "t": "Cut and post one short from the strongest ten seconds of the payoff, and write it a hook of its own instead of reusing the long video's opening line.",
+              "m": 25
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish, pin the extra-detail comment, and log impressions and click-through at hour two and hour six"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post one payoff-moment short with its own written hook"
+            },
+            {
+              "p": "Instagram",
+              "a": "Post the vertical native shot on Day 136 with a caption that stands alone without the long video"
+            }
+          ],
+          "lever": "Views are the outcome; impressions are the offer. If impressions never build, the idea did not earn distribution, and no amount of comment replies will change that.",
+          "deliverable": "The swing live, hour-two and hour-six impression readings logged, one payoff short out, and both satellites posted natively"
+        },
+        {
+          "day": 140,
+          "dow": "Sun",
+          "title": "Light day: diagnose the swing and put its numbers beside the search video",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read impressions, click-through and average view duration together, then write one paragraph naming which of the three is the constraint. Low impressions is an idea problem, low click-through is a packaging problem, low duration is a video problem, and you can only usefully fix the one that is actually broken.",
+              "m": 15
+            },
+            {
+              "t": "Put the week 19 tutorial and this swing side by side and write down that they run on different clocks. If the swing beat the tutorial this week and the tutorial passes it by day 90, both facts are true and neither is a verdict on you.",
+              "m": 15
+            },
+            {
+              "t": "If the swing underperformed, open the Day 135 pre-mortem and do exactly what it says without renegotiating it tonight. Then block week 21, which is a deliberately lighter production week.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Big swings fail more often than base hits, and that is the arithmetic of swinging rather than evidence about you. The pre-mortem exists so that tonight's mood does not get a vote.",
+          "deliverable": "A written diagnosis naming which of impressions, click-through or duration was the constraint, and week 21 blocked out"
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "phase": "Traction",
+      "theme": "Collaboration and borrowed audiences",
+      "goal": "Get in front of audiences you did not build. Send ten real pitches this week and ship a video that borrows attention without needing anyone's permission, because a collaboration pitched on Monday almost never films on Wednesday.",
+      "milestone": "Ten pitches are sent and logged in a tracker, a credited build-on video carrying at least two outside voices is published, and a guest kit exists so that a yes can be converted inside a week.",
+      "kpi": "Reply rate across the ten pitches, and whether any conversation reached an actual date. Directional only: two or three replies from ten cold pitches is a normal outcome, and one of those becoming a filmed thing is a good month.",
+      "watchOut": "Pitching channels fifty times your size and reading the silence as rejection when it is only triage. The other trap is a collaboration that borrows an audience with no reason to care - two people who share a niche is not a format.",
+      "days": [
+        {
+          "day": 141,
+          "dow": "Mon",
+          "title": "Build the collaborator map: 15 channels in three tiers, with what you bring in writing",
+          "focus": "Research",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "List 15 channels serving an audience adjacent to yours, then sort them into three tiers: roughly your size, two to five times your size, and far larger. Spend all your outreach on the first two tiers. Peer collaborations actually happen; messages to channels a hundred times your size get triaged rather than read.",
+              "m": 25
+            },
+            {
+              "t": "For every channel in the first two tiers, watch enough to write one specific line about a gap you could fill or something you can do that they visibly do not. Vague admiration reads as a form letter, and a specific observation is the only proof that you actually watched.",
+              "m": 25
+            },
+            {
+              "t": "Fill in your own trade honestly in one column: what do you have that they want. A skill, a location, access to something, a different opinion worth arguing with, or simply a well-made video they would be glad to appear in. If that column is empty for a whole tier, that tier is not a target yet.",
+              "m": 20
+            },
+            {
+              "t": "Choose a format for each pitch from three options: you appear in theirs, they appear in yours, or you both make separate videos on a shared premise and cross-link. The third is the easiest yes because it costs them no schedule and no editing.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Collaboration is a trade, not a favour. Until you can name what you bring in a single line, you are asking for charity, and people are quietly very good at spotting that.",
+          "deliverable": "A 15-channel collaborator map in three tiers, each row carrying a specific observation, a stated trade, and a chosen format"
+        },
+        {
+          "day": 142,
+          "dow": "Tue",
+          "title": "Write and send ten pitches in one sitting, then build the outreach tracker",
+          "focus": "Business",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Write the pitch skeleton once: one line naming the specific video of theirs you watched and what you noticed, one line proposing something concrete with a date range, one line on why it helps them, and a closing line that makes saying no easy. Under 120 words, no attachments.",
+              "m": 25
+            },
+            {
+              "t": "Personalise and send all ten in one sitting rather than one a day. Batching kills the slow drift where you send three, get no reply, feel foolish, and quietly stop sending any.",
+              "m": 30
+            },
+            {
+              "t": "Build a tracker sheet with columns for channel, date sent, format proposed, reply, and next action date. Set every next action to seven days from today so the follow-ups are already scheduled before the silence starts.",
+              "m": 15
+            },
+            {
+              "t": "Write yourself one honest line about the fact that most of these will not reply, and that this is triage rather than judgement. Read it again on Day 147 when the reply column is mostly empty.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "X",
+              "a": "Send two of the ten pitches as direct messages where that is the channel's stated contact route, keeping the same 120-word structure"
+            }
+          ],
+          "lever": "The pitch that works is short, specific, dated and easy to decline. Every extra paragraph lowers your reply rate, because it raises the cost of reading you.",
+          "deliverable": "Ten personalised pitches sent and an outreach tracker with dated seven-day follow-up actions"
+        },
+        {
+          "day": 143,
+          "dow": "Wed",
+          "title": "Record the build-on video: borrow an audience without needing a yes",
+          "focus": "Record",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Setup drill and shoot log, plus a written line naming exactly whose work you are building on and what you are adding to it. Building on someone's public idea generously is legitimate; restating it with your face on it is not, and viewers can tell the difference.",
+              "m": 15
+            },
+            {
+              "t": "Record the framing: state the original idea fairly, credit its source clearly and by name, then say what you tested, disagreed with or extended. A response video that only agrees has no reason to exist and nobody will share it.",
+              "m": 25
+            },
+            {
+              "t": "Shoot the body, which is entirely your own work: the test you ran, the result you got, the thing you found that the original never covered.",
+              "m": 40
+            },
+            {
+              "t": "Shoot a 40-second vertical version of your central point. This is the asset that travels into other people's comment sections and replies, so it has to make sense with no context at all.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "You do not need permission to enter a public conversation. Adding real work to someone's idea, with credit, borrows their audience and earns their goodwill in the same move.",
+          "deliverable": "Footage for a credited build-on video with your own original test at its centre, plus a standalone vertical of the core point"
+        },
+        {
+          "day": 144,
+          "dow": "Thu",
+          "title": "Assemble the build-on, then get three outside voices into it by email",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Radio edit and retention pass in the template, keeping the credit to the original visible on screen as text rather than buried at the bottom of the description where only you will ever see it.",
+              "m": 45
+            },
+            {
+              "t": "Message five people who genuinely know this subject with one specific question that takes them under two minutes to answer. Ask for a sentence, not an interview. The size of the ask has to be smaller than the goodwill you have, and right now that is not much.",
+              "m": 25
+            },
+            {
+              "t": "Cut whatever replies arrive into the video as quoted inserts with names on screen, or as read-aloud quotes if nobody sent audio. Two outside voices turn a monologue into a piece with reporting in it, which is a different and better thing.",
+              "m": 20
+            },
+            {
+              "t": "Message every quoted person a timestamp of where they appear as soon as it is scheduled. People share things they are in, and that is the entire mechanism you are building here.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The smallest possible ask is the one that gets answered. One sentence from five people is achievable this week; a filmed interview with one person is a month of scheduling.",
+          "deliverable": "A cut build-on video carrying at least two credited outside voices, with each contributor told exactly where they appear"
+        },
+        {
+          "day": 145,
+          "dow": "Fri",
+          "title": "Finish, schedule, and build the guest kit that turns a yes into a filmed thing",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Finish pass, thumbnail, metadata, schedule. Put the names of everyone quoted in the description with links, because it is fair and because it is the reason they will share it.",
+              "m": 35
+            },
+            {
+              "t": "Build a one-page guest kit: what your channel is in one sentence, who watches it, the two or three formats you would film with a guest, your recording setup and how you handle remote audio, your turnaround time, and exactly what you need from them. Save it as a link, never as an attachment.",
+              "m": 30
+            },
+            {
+              "t": "Write the seven-day follow-up message now so Day 147 is copy and paste. Keep it short, drop the guilt entirely, and offer something smaller than the first ask. People routinely decline a format and accept a lighter version of it.",
+              "m": 20
+            },
+            {
+              "t": "Write the reciprocity list: three specific things you will do for anyone who says yes, from delivering a proper edit they can reuse to naming their channel in your outro.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Schedule the build-on video, crediting the original creator and every quoted contributor in the description with links"
+            }
+          ],
+          "lever": "Convert a yes fast or lose it. A guest kit turns two weeks of scheduling back-and-forth into one link and one date.",
+          "deliverable": "The video scheduled with full credit, a one-page guest kit at a shareable link, and the seven-day follow-ups pre-written"
+        },
+        {
+          "day": 146,
+          "dow": "Sat",
+          "title": "Publish, then earn attention in rooms that are not yours",
+          "focus": "Distribute",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Publish and pin a comment that credits the original work again and names the two contributors by name.",
+              "m": 15
+            },
+            {
+              "t": "Spend a timed half hour leaving ten substantive comments on recent videos in your lane, each one adding a fact, a counter-example or an answer to somebody else's question in the thread. Never mention your channel. This is the version of self-promotion that works precisely because it is not self-promotion.",
+              "m": 30
+            },
+            {
+              "t": "Answer two live forum or subreddit questions in full, in text, linking the video only where it genuinely adds more than your written answer already did.",
+              "m": 25
+            },
+            {
+              "t": "Send the link to the creator whose work you built on, framed as a heads-up rather than a request. Say what you added and ask for nothing. About half the value of this week comes from that one message costing them nothing.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish, pin the credit comment, and leave ten substantive non-promotional comments on recent videos in your lane"
+            },
+            {
+              "p": "Reddit",
+              "a": "Answer two live questions in full text, linking the video only where it adds beyond the written answer"
+            },
+            {
+              "p": "X",
+              "a": "Send the built-on creator a heads-up naming what you added, with no ask attached"
+            }
+          ],
+          "lever": "Borrowed audiences arrive through usefulness in other people's rooms. Ten genuinely helpful comments will do more for you this year than a hundred link drops ever will.",
+          "deliverable": "The video live, ten substantive comments left, two forum answers written, and a no-ask heads-up sent to the original creator"
+        },
+        {
+          "day": 147,
+          "dow": "Sun",
+          "title": "Light day: read the outreach tracker without flinching and set the follow-ups running",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Count the replies and write the real number into the tracker even if it is zero or one, then send every seven-day follow-up you drafted on Day 145. Most yeses in outreach arrive on the second message, which is exactly the message almost everybody skips.",
+              "m": 15
+            },
+            {
+              "t": "Check where the build-on video's traffic came from and whether anyone arrived through the original creator's audience. Log it as a signal about whether build-on videos are worth repeating, not as a verdict on this one attempt.",
+              "m": 15
+            },
+            {
+              "t": "Read the line you wrote yourself on Day 142, then block week 22, which turns back inside your own craft after two outward-facing weeks.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The second message is where the yeses live. Sending one pitch and reading the silence as an answer is how most creators decide collaboration does not work for them.",
+          "deliverable": "An honest outreach tracker with the real reply rate logged and every seven-day follow-up sent"
+        }
+      ]
+    },
+    {
+      "week": 22,
+      "phase": "Traction",
+      "theme": "Retention surgery: cuts, pacing, pattern interrupts",
+      "goal": "Take the middle of your videos apart. You have engineered the hook since week 15; this week you learn to fix the sag between minute two and minute six with measured cuts, planned pattern interrupts and open loops you actually pay off.",
+      "milestone": "A personal drop-cause taxonomy exists from a library-wide autopsy, and this week's video was built with interrupts marked in the script before recording and surgery run as two separate edit passes.",
+      "kpi": "Average view duration in seconds and average percentage viewed on this week's video against your last three at equal age, plus the runtime you removed in the silence pass. Directional only: removing eight to fifteen percent of runtime in dead air is a normal first result.",
+      "watchOut": "Confusing pace with noise. Cramming zooms, whooshes and jump cuts into a video where nothing is happening only makes the emptiness louder, and a viewer who feels manipulated leaves faster than a bored one.",
+      "days": [
+        {
+          "day": 148,
+          "dow": "Mon",
+          "title": "Library autopsy: timecode every drop and name your five recurring causes",
+          "focus": "Analyze",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Open the retention graph for your last six videos and, for each one, write down the timecode of every drop steeper than the surrounding slope, plus what is on screen at that moment. Do not interpret anything yet - collection and explanation in the same sitting produces explanations you went looking for.",
+              "m": 30
+            },
+            {
+              "t": "Watch the ten seconds before each marked drop rather than the drop itself. The cause is almost always what happened just before: the point ended, the promise went vague, a tangent started, or your energy fell off a cliff.",
+              "m": 25
+            },
+            {
+              "t": "Cluster the drops into five or six named causes and write them down as your personal taxonomy. Common ones are the unearned tangent, the second introduction, the flat delivery patch, the visual that never changed, and the promise restated instead of paid.",
+              "m": 20
+            },
+            {
+              "t": "Count how many of the six videos share your top cause. Anything appearing in four or more is the habit you are fixing this week, and knowing it is worth more to you than any general editing advice ever written.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Retention drops cluster by habit, not by topic. Naming your own five causes gives you a checklist specific to you, which is the only kind that changes what you actually do.",
+          "deliverable": "A drop-cause taxonomy of five or six named failure modes with the timecodes that produced them, and your top recurring cause identified"
+        },
+        {
+          "day": 149,
+          "dow": "Tue",
+          "title": "Script with an open-loop ladder and mark every pattern interrupt before you record",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Package this week's video quickly using a format that has already worked. The variable under test this week is the edit, not the idea, so do not spend the week's attention here.",
+              "m": 20
+            },
+            {
+              "t": "Write the script with an open-loop ladder: plant a specific question before ninety seconds, pay it off in the middle, plant a second one as you pay the first, and close the last one before the outro. A loop you plant and never pay is worse than none, because it teaches people your promises are decoration.",
+              "m": 30
+            },
+            {
+              "t": "Add a re-hook at every chapter boundary: one sentence naming what is still coming and why it is worth the next two minutes. Boundaries are where people leave, so treat each one as a small hook rather than a signpost.",
+              "m": 25
+            },
+            {
+              "t": "Go through the margin and mark every place a pattern interrupt is needed, naming which one: cutaway, punch-in, on-screen graphic, prop entering frame, location change, or direct address. Aim for something visibly changing roughly every eight to fifteen seconds, and note anything you have to film to make it possible.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Pattern interrupts cannot be added in the edit if you never filmed them. Marking them in the script is the whole difference between planned pacing and scavenged pacing.",
+          "deliverable": "A script with a paid-off open-loop ladder, a re-hook at every chapter boundary, and every pattern interrupt marked and named"
+        },
+        {
+          "day": 150,
+          "dow": "Wed",
+          "title": "Record the A-roll, then deliberately shoot every interrupt the script asked for",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Setup drill, shoot log, and the marked script on a stand where you can actually see the interrupt notes while you talk.",
+              "m": 15
+            },
+            {
+              "t": "Record the A-roll, deliberately lifting your energy by a notch at every re-hook. Flat delivery is a retention cause no edit can repair, and it shows up worst in the fourth and fifth minutes when you are tired and think nobody can tell.",
+              "m": 45
+            },
+            {
+              "t": "Shoot every marked interrupt as its own deliberate item: the cutaways, the prop shots, the second angle, the screen or whiteboard moments. Work down the list and tick each one off rather than improvising, because improvised B-roll is how you end up with six shots of your hands.",
+              "m": 30
+            },
+            {
+              "t": "Shoot two vertical natives, back up to both locations, and log the elapsed minutes.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Energy drops in the fourth minute because you are tired, and the graph shows it every time. Lift a notch at every re-hook while you are still on camera; nothing downstream can put it back.",
+          "deliverable": "A-roll recorded with lifted re-hooks, plus every scripted pattern interrupt shot as its own deliberate item"
+        },
+        {
+          "day": 151,
+          "dow": "Thu",
+          "title": "Surgery pass one: dead air and filler, measured before and after",
+          "focus": "Edit",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Radio edit in the template, then write down the runtime before you cut anything else. You cannot claim an improvement you never measured, and this number is the one you will quote to yourself for months.",
+              "m": 35
+            },
+            {
+              "t": "Run the silence pass: remove every gap longer than roughly four tenths of a second, every breath before a sentence, and every 'so', 'basically' and 'um' that opens a line. Work in five-minute chunks of timeline so it does not become an eight-hour job you abandon halfway.",
+              "m": 35
+            },
+            {
+              "t": "Run the filler-sentence pass, which is a different job: cut whole sentences that restate the previous sentence, announce what you are about to say, or apologise for the video. That is where the real minutes are hiding, not in the pauses.",
+              "m": 25
+            },
+            {
+              "t": "Write the new runtime beside the old one and work out the percentage removed. Then watch two random minutes at normal speed to check you have not clipped word endings or made yourself sound breathless and hunted.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Announcing what you are about to say is the most expensive habit in amateur editing. Cut the announcement, keep the thing, and you get free runtime and free pace in the same edit.",
+          "deliverable": "A radio edit with dead air and filler removed, and the before-and-after runtime with the percentage removed written down"
+        },
+        {
+          "day": 152,
+          "dow": "Fri",
+          "title": "Surgery pass two: place the interrupts on a map, then watch at 1.5x to find the sag",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Lay the pattern interrupts onto the timeline against your Day 149 map, then scan for any stretch longer than about twenty seconds where nothing visual changes. Fill each with the appropriate interrupt rather than the nearest one to hand, because a random cutaway is just noise wearing a costume.",
+              "m": 30
+            },
+            {
+              "t": "Watch the whole cut at 1.5x speed with the sound on. Sag is far easier to feel when sped up, and the sections where you find yourself waiting are precisely the sections a viewer abandons at normal speed.",
+              "m": 25
+            },
+            {
+              "t": "Cut what the fast watch exposed, checking each cut against your Day 148 taxonomy so you are fixing known habits rather than following whatever your taste feels like at 9pm.",
+              "m": 25
+            },
+            {
+              "t": "Finish pass at the five-fix cap, thumbnail, metadata, schedule.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Schedule the video and note in your log which of your named drop causes you specifically edited against this week"
+            }
+          ],
+          "lever": "Watching your own cut at one-and-a-half speed makes sag physically obvious. The parts where you get impatient at 1.5x are the parts real viewers leave at 1x.",
+          "deliverable": "A paced cut with interrupts placed against the map, the sag sections removed, and the video scheduled"
+        },
+        {
+          "day": 153,
+          "dow": "Sat",
+          "title": "Publish, then run the phone-and-a-human test on your own video",
+          "focus": "Publish",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Publish, pin the comment, and reply to the first wave.",
+              "m": 15
+            },
+            {
+              "t": "Watch the video on a phone with another person in the room whose attention is on something else, and note every moment they do not look up. It is crude, but it is an honest proxy for the moments a real viewer would have swiped away.",
+              "m": 20
+            },
+            {
+              "t": "Cut two shorts from the tightest, most interrupt-dense ninety seconds of the video, since that section is already paced for vertical and needs almost no extra work.",
+              "m": 25
+            },
+            {
+              "t": "Post to both satellites, then write one line in your log naming the pattern interrupt you are now overusing. Every editor develops a tic, and the fastest way to find yours is to look for the thing you reached for six times today.",
+              "m": 25
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish and pin the comment"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post two shorts cut from the most interrupt-dense ninety seconds"
+            },
+            {
+              "p": "X",
+              "a": "Post the single clearest 20-second clip with a standalone opening line that works with the sound off"
+            }
+          ],
+          "lever": "Every editor develops a tic. Find the interrupt you used six times today and ration it, because a pattern that repeats has stopped being an interrupt.",
+          "deliverable": "The video live, two shorts out, a phone-test observation logged, and your current editing tic named in writing"
+        },
+        {
+          "day": 154,
+          "dow": "Sun",
+          "title": "Light day: interim search-curve check and the retention numbers side by side",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Run the interim check the Day 133 protocol scheduled for today on the week 19 tutorial, looking only at curve shape. A search video should be flat or gently rising by now while a browse video decays. If it is decaying like a browse video, the query match was probably wrong - but change nothing until Day 161.",
+              "m": 15
+            },
+            {
+              "t": "Put this week's average view duration and average percentage viewed beside your last three uploads at equal age, per the Day 119 rule, and write the runtime you cut in the silence pass beside them. A shorter video holding the same percentage is a worse absolute result, and you need both numbers on the page to see that.",
+              "m": 15
+            },
+            {
+              "t": "Block week 23 and note that shorts stop being a by-product next week, which means a heavier Wednesday and a deliberately cheap long-form video to make room for it.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Average percentage viewed and average view duration can move in opposite directions when you cut runtime. Read them as a pair or you will congratulate yourself for making a shorter video.",
+          "deliverable": "An interim curve-shape note on the week 19 tutorial and this week's retention numbers logged against the last three at equal age"
+        }
+      ]
+    },
+    {
+      "week": 23,
+      "phase": "Traction",
+      "theme": "Shorts engine v2: native shorts, not chopped longs",
+      "goal": "Stop treating shorts as offcuts. Diagnose what your chopped shorts actually did, then design and batch-shoot native verticals, and move to a standing cadence of two to three shorts a week from here on.",
+      "milestone": "Six native shorts are shot in a single batch session, at least three are published, and a written shorts recipe with named formats, an edit cap and a posting cadence replaces the ad-hoc week 9 process.",
+      "kpi": "Average percentage viewed on native shorts against your chopped ones, and the second at which people swipe. Directional only: on a short, whether people finish it matters more than how many started it.",
+      "watchOut": "Expecting shorts to grow your long-form views. They are a discovery surface and a hook gym, and a subscriber who arrived from a 30-second clip often never watches a ten-minute video. Measure them on their own terms or you will quit them for the wrong reason.",
+      "days": [
+        {
+          "day": 155,
+          "dow": "Mon",
+          "title": "Shorts autopsy: build the scoreboard and find the second people swiped",
+          "focus": "Analyze",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Build one scoreboard row for every short you have published since Day 58, with columns for views, average percentage viewed, length in seconds, whether it was chopped from a long video or shot natively, and its first spoken line.",
+              "m": 25
+            },
+            {
+              "t": "Open the retention curve on your four best and four worst shorts and write down the exact second of the biggest drop. On shorts it is nearly always inside the first three seconds, and the cause is nearly always a slow first frame or a hook that was actually an introduction in disguise.",
+              "m": 25
+            },
+            {
+              "t": "Sort the scoreboard by average percentage viewed rather than by views, and read what the top rows have in common. Views tell you what got distributed; completion tells you what deserved to be.",
+              "m": 20
+            },
+            {
+              "t": "Write the one sentence your best shorts share and the one your worst share. Those two sentences are the brief for tomorrow's writing session.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "On shorts, completion drives distribution more than clicks do. Sorting your own library by percentage viewed tells you what to make next; sorting by views only tells you what got lucky.",
+          "deliverable": "A shorts scoreboard sorted by completion, the swipe second identified on eight shorts, and a one-sentence brief drawn from your best and worst"
+        },
+        {
+          "day": 156,
+          "dow": "Tue",
+          "title": "Write six native short scripts against named formats, and package the long video fast",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Name five native short formats you could genuinely make every week - for example the 30-second demo, the mistake you see constantly, the before and after, the myth corrected, and the answer to one specific comment. Then pick three to run for the next month rather than all five.",
+              "m": 20
+            },
+            {
+              "t": "Write six scripts of 20 to 45 seconds. Each gets a spoken hook under three seconds, exactly one idea, no channel introduction, and an ending that either loops back to the opening line or simply stops. Do not end a short by asking for a follow - it kills the loop and buys almost nothing.",
+              "m": 30
+            },
+            {
+              "t": "Write the first frame for each one: what is physically on screen at 0:00 and the three to five words of on-screen text. The first frame is both the thumbnail and half the hook, and a short that opens on your face saying 'hey guys' has already spent its whole budget.",
+              "m": 25
+            },
+            {
+              "t": "Package this week's long-form video in the time left, using your fastest proven format. This is deliberate: the long video is cheap this week so the shorts system gets the attention.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "A native short is one idea, a sub-three-second spoken hook, and a first frame that means something on its own. Anything you would call an introduction is the exact thing being scrolled past.",
+          "deliverable": "Six native short scripts with written first frames against three chosen formats, plus the week's long-form video packaged"
+        },
+        {
+          "day": 157,
+          "dow": "Wed",
+          "title": "One standing set, two shoots: the long video and six verticals with a shot clock",
+          "focus": "Record",
+          "minutes": 115,
+          "tasks": [
+            {
+              "t": "Setup drill, then set the vertical camera position and framing once so you can switch between horizontal and vertical all session without rebuilding anything.",
+              "m": 10
+            },
+            {
+              "t": "Record the long-form video in one pass. It is a proven format on purpose, so shoot it briskly and refuse to gold-plate it today.",
+              "m": 50
+            },
+            {
+              "t": "Shoot all six verticals back to back on a seven-minute shot clock each, changing one visible thing between them - a prop, a jacket, a camera position - so that six clips posted over three weeks do not look like six takes from one afternoon.",
+              "m": 45
+            },
+            {
+              "t": "Back up both locations and log the minutes. This is the heaviest day of your week by design, and tomorrow is deliberately lighter to pay for it.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The set being up is the expensive part. Six verticals filmed in one standing session cost forty-five minutes; six filmed separately cost six setups and therefore usually never happen at all.",
+          "deliverable": "The long-form video and six native verticals shot in a single standing-set session, backed up and logged"
+        },
+        {
+          "day": 158,
+          "dow": "Thu",
+          "title": "Cut three natives inside the vertical template on a twelve-minute clock each",
+          "focus": "Edit",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Cut shorts one to three in the Day 118 vertical template, holding a twelve-minute clock per short. The template exists so this is assembly rather than design; if a short is taking twenty-five minutes, the problem is the script and you should fix it there.",
+              "m": 40
+            },
+            {
+              "t": "Caption all three and check them at phone size with the sound off. Most shorts are watched muted for at least the first second, and unreadable captions lose the viewer before your voice gets a chance to do anything.",
+              "m": 25
+            },
+            {
+              "t": "Write each short's on-screen title text and its posting caption. The caption is a second hook for the person who reads before they listen, not a place to describe what they are already looking at.",
+              "m": 20
+            },
+            {
+              "t": "Watch all three back to back and cut the first half second off any that does not open on movement or on the words that matter. Almost every short is improved by losing its own first breath.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "A twelve-minute cap per short is what makes two to three a week survivable alongside a day job. If it takes longer than that, fix the script rather than working later into the night.",
+          "deliverable": "Three native shorts cut, captioned, titled and timed inside the vertical template"
+        },
+        {
+          "day": 159,
+          "dow": "Fri",
+          "title": "Finish the long video, then build the shorts posting calendar as a standing cadence",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Assemble and finish the long video, running the Day 151 silence pass and the five-fix cap. It is a proven format, so this should be your fastest edit in weeks - note the minutes against your Day 116 template time.",
+              "m": 45
+            },
+            {
+              "t": "Thumbnail, metadata, schedule in the usual slot.",
+              "m": 20
+            },
+            {
+              "t": "Build the shorts calendar: two to three posts a week at fixed days and times, always spaced at least a day apart, with the remaining three natives queued as next week's stock. A queue with three finished shorts in it is what stops the cadence dying in the first bad week.",
+              "m": 25
+            },
+            {
+              "t": "Write the shorts recipe as a single page: the three formats, the script rules, the twelve-minute edit cap, the posting slots. This replaces the week 9 recipe, which was about chopping rather than making.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Schedule the long-form video in the usual slot"
+            }
+          ],
+          "lever": "Cadence survives on inventory, not on discipline. Three finished shorts sitting in a queue is what keeps you posting through the week when everything else goes wrong.",
+          "deliverable": "The long video scheduled, a fixed shorts posting calendar with three natives queued in reserve, and a written shorts recipe v2"
+        },
+        {
+          "day": 160,
+          "dow": "Sat",
+          "title": "Publish the long video, post two natives spaced apart, and read the swipe second",
+          "focus": "Publish",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Publish the long video, pin the comment, and reply to the first wave.",
+              "m": 15
+            },
+            {
+              "t": "Post native short one, then post native short two at least four hours later. Two shorts posted in the same hour compete against each other for the same slice of feed, and the second one usually loses.",
+              "m": 20
+            },
+            {
+              "t": "At the two-hour mark on short one, open its retention curve and write down the exact second of the biggest drop, then set it beside the swipe seconds you logged on Day 155 for the chopped shorts. This single comparison is what the whole week was built for.",
+              "m": 25
+            },
+            {
+              "t": "Upload the third native directly to your other satellite as a native file rather than a cross-post carrying another platform's watermark, and write it a different caption suited to that platform's readers.",
+              "m": 25
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the long video and pin the comment"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post two native verticals at least four hours apart and log the biggest drop second on each"
+            },
+            {
+              "p": "Instagram",
+              "a": "Upload the third native directly with a platform-specific caption rather than cross-posting a watermarked file"
+            }
+          ],
+          "lever": "Space your shorts. Two posted in the same hour compete for the same audience slice, and a watermarked cross-post tells every platform you were somewhere else first.",
+          "deliverable": "The long video live, three native shorts posted across two platforms, and the native swipe seconds logged against the chopped baseline"
+        },
+        {
+          "day": 161,
+          "dow": "Sun",
+          "title": "Light day: the 28-day verdict on the search video and the native-versus-chopped read",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            {
+              "t": "Give the week 19 tutorial the verdict the Day 133 protocol scheduled for today. Read its search share, whether daily views are rising, and whether it is now beating the week 20 swing on views per day. If search traffic never arrived at all, the query was wrong rather than the video - go back to the Day 127 bank and swap a different survivor into the next cluster slot.",
+              "m": 20
+            },
+            {
+              "t": "Put native shorts beside chopped shorts on average percentage viewed. Two or three natives is a small sample and the result is directional at best, but the swipe seconds are usually stark enough to read immediately.",
+              "m": 15
+            },
+            {
+              "t": "Block week 24 and note the two shorts already queued, so next week's distribution sprint is not competing with a shorts scramble on Saturday morning.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Search videos and browse videos run on different clocks. Views per day at 28 days is the number that lets you compare them fairly instead of quietly abandoning the slower one.",
+          "deliverable": "A written 28-day verdict on the week 19 search video and a first native-versus-chopped completion comparison"
+        }
+      ]
+    },
+    {
+      "week": 24,
+      "phase": "Traction",
+      "theme": "Distribution sprint: X and Instagram as real systems",
+      "goal": "Turn your two satellites from places you dump links into a system that runs in half an hour a week. The back catalogue becomes inventory, and every publish fills a row of pre-written assets instead of prompting a blank page on a Saturday.",
+      "milestone": "A distribution sheet exists that turns one video into eight named assets, fifteen posts drawn from the last four videos are written and scheduled, and Saturday's full run was completed and timed at under 30 minutes.",
+      "kpi": "Replies from strangers and saves or shares on each satellite, plus external referral traffic on this week's video. Directional only: referral clicks stay small for a long time, so judge the pipe on whether it produced conversations first.",
+      "watchOut": "Confusing activity with distribution. Twenty posts that nobody replies to is not a system, it is a chore, and the eight-week kill rule you write on Sunday exists precisely so you do not carry a dead platform for a year out of politeness.",
+      "days": [
+        {
+          "day": 162,
+          "dow": "Mon",
+          "title": "Audit both satellites for what actually got a reply, then write the platform doctrine",
+          "focus": "Build",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "List every post you have made on both satellites since week 12 with columns for format, whether it linked out, and whether a stranger replied. Sort by the reply column. Almost always the posts that stand alone with no link outperform the ones that exist to send traffic.",
+              "m": 25
+            },
+            {
+              "t": "Write a one-page doctrine for each platform: what a native post looks like there, what length works, whether links belong in the post or in a reply, and the two formats you will actually repeat. Base it on your own audit rows and on the posts you personally stop to read, not on general advice.",
+              "m": 25
+            },
+            {
+              "t": "Fix both profiles against the doctrine: a bio that says what somebody gets by following, a pinned post that is your best standalone piece rather than a channel advert, and a link that goes to one destination rather than a list of eight.",
+              "m": 20
+            },
+            {
+              "t": "Outline this week's long-form video in the time left, using a proven format. The attention this week goes to distribution, so the video should be a rerun rather than an experiment.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "X",
+              "a": "Rewrite the bio and replace the pinned post with your best standalone piece rather than a channel advert"
+            },
+            {
+              "p": "Instagram",
+              "a": "Rewrite the bio to say what a follower gets, and point the profile link at one destination"
+            }
+          ],
+          "lever": "The posts that earn replies are the ones that stand alone. A link post asks for something; a standalone post gives something, and only then earns the right to ask later.",
+          "deliverable": "A reply-sorted audit of both satellites, a one-page doctrine per platform, both profiles rebuilt, and this week's video outlined"
+        },
+        {
+          "day": 163,
+          "dow": "Tue",
+          "title": "Build the distribution sheet: one video becomes eight named assets",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Build a sheet where each row is a video and each column is a named asset: the thesis post, the numbered breakdown, the single-clip post, the still image with a caption, the vertical native, the carousel or thread, the comment-section answer, and the community post. Eight filled columns is a week of distribution decided in one sitting.",
+              "m": 30
+            },
+            {
+              "t": "Fill this week's row completely, writing the actual text rather than a description of the text. A cell that says 'post a clip' is a decision you will simply have to make again on Saturday, with less time and less patience.",
+              "m": 25
+            },
+            {
+              "t": "Write the two shapes you will reuse forever: the standalone lesson post that never mentions the video at all, and the clip post whose first line works with the sound off. Almost everything else is a variation on those two.",
+              "m": 20
+            },
+            {
+              "t": "Package this week's video: title, thumbnail concept, description skeleton. Fast, proven format, no experiments.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Distribution dies at the blank page, not at the posting step. A filled row of eight written assets turns Saturday from composition into copy and paste.",
+          "deliverable": "A distribution sheet with eight named asset columns, this week's row fully written, and the video packaged"
+        },
+        {
+          "day": 164,
+          "dow": "Wed",
+          "title": "Record the video and film the satellite assets while the set is still up",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Setup drill, shoot log, and the distribution sheet open beside you so you know exactly which extra shots you owe before you strike the set.",
+              "m": 15
+            },
+            {
+              "t": "Record the long-form video in one pass using the proven format.",
+              "m": 45
+            },
+            {
+              "t": "Shoot the satellite assets deliberately: one vertical native for the reel slot that is not a crop of the long video, and one clean still or screen visual that will carry an image post on its own. Both take minutes now and are impossible to fake on Saturday.",
+              "m": 25
+            },
+            {
+              "t": "Record one 20-second piece to camera that is a complete standalone thought with no reference to the video, for the post that gives before it asks for anything.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Shoot the distribution assets inside the recording session, never after it. Every asset you plan to manufacture on launch day is one you will skip the first genuinely busy week.",
+          "deliverable": "The long-form video shot plus a native vertical, an image-post visual, and a standalone 20-second piece to camera"
+        },
+        {
+          "day": 165,
+          "dow": "Thu",
+          "title": "Mine the back catalogue: write fifteen posts from your last four videos and schedule them",
+          "focus": "Distribute",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Open your last four published videos and pull three genuinely useful ideas out of each - a lesson, a mistake, a number, a before and after. Your back catalogue is inventory almost nobody has seen; a video from week 14 is brand new to every person who found you last month.",
+              "m": 30
+            },
+            {
+              "t": "Write fifteen posts from those ideas, each one standing alone with no link. Rewrite each for the platform it is going to rather than pasting one text everywhere - the same sentence needs a different shape on each satellite, and an obvious cross-post reads as absence.",
+              "m": 35
+            },
+            {
+              "t": "Schedule them across the next two weeks on a fixed rhythm, leaving your launch-day slots free. A queue is what keeps the satellites alive through the week you get ill or your day job explodes.",
+              "m": 20
+            },
+            {
+              "t": "Add a column to the distribution sheet naming which video each post came from, so that in a month you can see which videos generate the most reusable material and make more of those.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "X",
+              "a": "Schedule eight standalone posts drawn from videos published in weeks 14 to 22"
+            },
+            {
+              "p": "Instagram",
+              "a": "Schedule seven posts reshaped for the platform rather than cross-posted, each with a caption that works alone"
+            }
+          ],
+          "lever": "Your back catalogue is unseen inventory. A lesson from a video eight weeks ago is new to everybody who found you since, and remaking it in a new shape costs you nothing.",
+          "deliverable": "Fifteen platform-shaped posts written and scheduled across two weeks, each tagged with the video it came from"
+        },
+        {
+          "day": 166,
+          "dow": "Fri",
+          "title": "Finish and schedule the video, then run a timed reply hour in your lane",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Assemble, finish and export inside the template with the Day 151 silence pass and the five-fix cap.",
+              "m": 45
+            },
+            {
+              "t": "Thumbnail, metadata, schedule.",
+              "m": 20
+            },
+            {
+              "t": "Run a timed reply block: find twenty recent posts in your lane across your two satellites and reply to each with something substantive - a specific answer, a counter-example, a number you actually know. Do not mention your channel once. Replies are the cheapest distribution available and the only version of it people welcome.",
+              "m": 30
+            },
+            {
+              "t": "Log how many of your replies got a response, so you can tell by next month whether this block is worth repeating weekly.",
+              "m": 5
+            }
+          ],
+          "platform": [
+            {
+              "p": "X",
+              "a": "Reply substantively to twelve recent posts in your lane without mentioning your channel"
+            },
+            {
+              "p": "Instagram",
+              "a": "Leave eight substantive comments on recent posts from accounts your audience already follows"
+            }
+          ],
+          "lever": "Replies are distribution you do not need an audience to use. Twenty useful replies a week put you in front of more strangers than your own posts do at your current size.",
+          "deliverable": "The video scheduled, twenty substantive replies sent, and a logged response rate for the reply block"
+        },
+        {
+          "day": 167,
+          "dow": "Sat",
+          "title": "Publish and run the whole distribution sheet in one timed pass",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish the long video, pin the comment, reply to the first wave.",
+              "m": 15
+            },
+            {
+              "t": "Run the full distribution row from the sheet - all eight assets, copy and paste, no rewriting allowed. Start a timer before the first one and stop it after the last. The entire point of this week is that the number comes in under thirty minutes.",
+              "m": 30
+            },
+            {
+              "t": "Post the two shorts already queued from Day 159 at spaced times, so the shorts cadence continues without anyone having to scramble for it.",
+              "m": 25
+            },
+            {
+              "t": "Note in the sheet which assets took longer than expected and cut or simplify those columns. A distribution system with eight columns you actually do beats one with twelve you skip.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish, pin the comment, and reply to the first wave"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post the two queued natives at spaced times"
+            },
+            {
+              "p": "X",
+              "a": "Run the full pre-written row - thesis post, clip post and image post - against a timer"
+            }
+          ],
+          "lever": "A distribution run you can time is a distribution run that survives a bad week. Anything you cannot get under thirty minutes will be quietly dropped by autumn without you ever deciding to drop it.",
+          "deliverable": "The video live, all eight distribution assets posted from the sheet with the total run time recorded, and two queued shorts out"
+        },
+        {
+          "day": 168,
+          "dow": "Sun",
+          "title": "Light day: judge the satellites on conversations, then write the eight-week kill rule",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            {
+              "t": "Count three things per platform: replies from strangers, saves or shares, and external referral clicks on this week's video. Rank them in that order. At your size referral traffic is small and misleading, while a stranger replying is the first real evidence that the pipe exists.",
+              "m": 20
+            },
+            {
+              "t": "Write the kill rule with a date attached: if by the end of week 32 one satellite has produced no stranger conversations and no referral traffic, it gets killed and its half hour a week moves to the other one. Put the date in the calendar now, because a rule you write later is a rule you will renegotiate.",
+              "m": 15
+            },
+            {
+              "t": "Read the week 25 theme and sit with the uncomfortable part of it: every audience you have built this quarter is rented, and any platform can change what it shows tomorrow without telling you. Then block the sessions.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Judge a satellite on conversations before traffic. Traffic follows a real audience, and a platform that never produces a single reply is not producing anything that will ever become traffic.",
+          "deliverable": "Ranked satellite numbers, a dated eight-week kill rule in the calendar, and week 25 blocked out"
+        }
+      ]
+    }
+  ]
+}

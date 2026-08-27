@@ -1,0 +1,1375 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "Foundation",
+      "theme": "Choose the lane, name the channel, define the promise",
+      "goal": "Turn a vague urge to start a channel into one written promise: a named person you serve, a named format you can film every week, and a channel name and handle you own. Nothing gets filmed this week.",
+      "milestone": "Your channel exists with a final name, a claimed handle, and a one-sentence promise you have said out loud to another human without cringing.",
+      "kpi": "Lane shortlist cut from 20 candidates to 1, and the identical handle claimed on YouTube plus two other platforms.",
+      "watchOut": "Spending five days on the name and none on the audience. The name is a 90-minute decision; the promise is the whole week.",
+      "days": [
+        {
+          "day": 1,
+          "dow": "Mon",
+          "title": "Dump 20 candidate lanes and score them against the life you actually have",
+          "focus": "Research",
+          "minutes": 75,
+          "tasks": [
+            {
+              "t": "Set a 15-minute timer and list 20 topics you have talked about unpaid in the last year, including the boring ones you answer for friends over text.",
+              "m": 15
+            },
+            {
+              "t": "Add three columns to the list: can I film this in the next 14 days with gear I already own, would I still film it in month 9 when nobody is watching, do strangers already ask me about it. Mark each yes or no.",
+              "m": 20
+            },
+            {
+              "t": "Delete every row with fewer than two yes marks, then read what is left out loud and cross off anything you only enjoy watching rather than making.",
+              "m": 15
+            },
+            {
+              "t": "Type each of the 5-8 survivors into YouTube search and note whether page one is all giant channels or has three or more channels that look small - the second case is a lane with room in it.",
+              "m": 20
+            },
+            {
+              "t": "Save the survivors in a file called lane-shortlist and stop. Do not pick a winner today.",
+              "m": 5
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Search each shortlist topic and screenshot the first row of results to reuse on Day 2"
+            }
+          ],
+          "lever": "You are not choosing what interests you most. You are choosing the overlap between what you will still film in month 9 and what strangers already search for.",
+          "deliverable": "A lane-shortlist file with 5-8 scored candidate lanes and screenshots of their search results"
+        },
+        {
+          "day": 2,
+          "dow": "Tue",
+          "title": "Watch your shortlist like an operator: reverse-engineer three channels per lane",
+          "focus": "Research",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "For each shortlist lane open three channels that look small to mid-sized, sort their videos by Popular, and write down the top three titles from each.",
+              "m": 25
+            },
+            {
+              "t": "Label every logged title with its format in one word: tutorial, tour, review, list, teardown, story, or reaction.",
+              "m": 10
+            },
+            {
+              "t": "Count how many of those winning videos are one person talking to camera versus heavy b-roll versus screen recording. That count is the production cost of the lane.",
+              "m": 15
+            },
+            {
+              "t": "Write one line per lane: the format that keeps winning, and whether you could physically produce that format on a Wednesday evening after work.",
+              "m": 20
+            },
+            {
+              "t": "Kill any lane whose winning format needs a crew, a location fee, or gear you do not own.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Sorting a channel by Popular shows you what the audience rewarded, not what the creator hoped would work.",
+          "deliverable": "A format map listing each surviving lane, its winning format, and its production cost in your real week"
+        },
+        {
+          "day": 3,
+          "dow": "Wed",
+          "title": "Pick the one lane and write the single viewer you are making it for",
+          "focus": "Research",
+          "minutes": 70,
+          "tasks": [
+            {
+              "t": "Rank the surviving lanes on one question: which one can you publish 50 videos about without needing a new skill or a new purchase. Pick it, and move the losers to a parked file.",
+              "m": 20
+            },
+            {
+              "t": "Write a five-line portrait of one specific viewer: their situation, the thing they already tried that failed, what they type into search at 11pm, what they are afraid of wasting, and what winning looks like for them.",
+              "m": 20
+            },
+            {
+              "t": "Send that portrait to one real person who fits it and ask a single question: is this you, and what is missing.",
+              "m": 10
+            },
+            {
+              "t": "Rewrite the portrait using their actual reply. Keep their nouns, drop yours.",
+              "m": 15
+            },
+            {
+              "t": "Name the lane in six words or fewer and put it at the top of the file.",
+              "m": 5
+            }
+          ],
+          "platform": [
+            {
+              "p": "none",
+              "a": "Send the viewer portrait as a plain message to one person who fits it - no public posting yet"
+            }
+          ],
+          "lever": "A channel aimed at everyone is watched by nobody. One named viewer makes every future title decision for you.",
+          "deliverable": "One chosen lane and a five-line viewer portrait written in the viewer's own words"
+        },
+        {
+          "day": 4,
+          "dow": "Thu",
+          "title": "Write the promise sentence and pressure-test it against 10 video titles",
+          "focus": "Build",
+          "minutes": 75,
+          "tasks": [
+            {
+              "t": "Write the promise in this exact shape: I help [specific person] [get specific outcome] by [specific format], every [cadence]. Write it eight times, changing one variable each time.",
+              "m": 20
+            },
+            {
+              "t": "Read all eight out loud and delete any that contain the words tips, content, journey, or everything. Those words are placeholders for thinking you have not done yet.",
+              "m": 10
+            },
+            {
+              "t": "Take the survivor and use it to generate 10 video titles in 15 minutes. If you cannot reach 10, the promise is either too narrow or too vague.",
+              "m": 20
+            },
+            {
+              "t": "Check the 10 titles against the Day 3 viewer portrait and cross out any that person would not click at 11pm.",
+              "m": 15
+            },
+            {
+              "t": "Paste the final promise into a note pinned to your phone home screen and write it on one physical sticky at your desk.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "A promise that cannot generate ten titles in fifteen minutes is not a promise, it is a mood.",
+          "deliverable": "One locked promise sentence plus 10 candidate titles proving the lane has depth"
+        },
+        {
+          "day": 5,
+          "dow": "Fri",
+          "title": "Name the channel and claim the handle everywhere in one sitting",
+          "focus": "Build",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Generate 25 name candidates in three buckets: your own name plus a descriptor, a two-word concrete noun phrase, and a phrase lifted straight out of the promise.",
+              "m": 20
+            },
+            {
+              "t": "Say the top 10 out loud into a voice memo as if reading a channel intro. Delete anything you stumble over or would have to spell for someone.",
+              "m": 15
+            },
+            {
+              "t": "Check the top 5 for existing channels with the same name, obvious trademark conflicts, and bad readings when run together as one lowercase word.",
+              "m": 15
+            },
+            {
+              "t": "Pick one and claim the handle on YouTube plus two other platforms in this same sitting so all three match exactly.",
+              "m": 20
+            },
+            {
+              "t": "Write down one adjacent topic the name still allows you to cover in year two - a name that boxes you into one product or one year is a name you will have to change.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Create the channel and set the handle to your chosen name"
+            },
+            {
+              "p": "X",
+              "a": "Claim the identical handle even though you will not post there for weeks"
+            },
+            {
+              "p": "Instagram",
+              "a": "Claim the identical handle and leave the profile empty for now"
+            }
+          ],
+          "lever": "A name you cannot say out loud without spelling it will cost you a clean mention in every collaboration for the life of the channel.",
+          "deliverable": "Channel created, name final, identical handle claimed on YouTube plus two satellites"
+        },
+        {
+          "day": 6,
+          "dow": "Sat",
+          "title": "Draft the channel description and the three pillars that will feed a year",
+          "focus": "Build",
+          "minutes": 70,
+          "tasks": [
+            {
+              "t": "Write the About text in three parts: the promise sentence, who it is for in one line, and what to expect and how often.",
+              "m": 20
+            },
+            {
+              "t": "Define exactly three pillars - recurring subject buckets, not video ideas - and prove each one can hold at least 15 videos by naming three off the top of your head.",
+              "m": 20
+            },
+            {
+              "t": "Sort the 10 titles from Day 4 into the pillars. Any pillar holding zero titles is decoration; replace it with one that earns its place.",
+              "m": 15
+            },
+            {
+              "t": "Write your cadence as a commitment you could hit in your worst week rather than your best, and name the specific weekday you publish.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Paste the About text into the channel description field and save it"
+            }
+          ],
+          "lever": "Three pillars turn the question what do I film next into which of my three buckets is emptiest.",
+          "deliverable": "Channel About text published and three named pillars with the Day 4 titles sorted into them"
+        },
+        {
+          "day": 7,
+          "dow": "Sun",
+          "title": "Light day: read the week back, book next week's blocks, say the promise to a human",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read the promise, the viewer portrait and the pillars in one sitting and fix any line that drifted during the week.",
+              "m": 12
+            },
+            {
+              "t": "Say the promise out loud to one real person and write down the first question they ask back. That question is a future video.",
+              "m": 10
+            },
+            {
+              "t": "Open your calendar and block the same 90-minute weekday slot for week 2 plus a two-hour Saturday block.",
+              "m": 10
+            },
+            {
+              "t": "Write one sentence about why you are doing this that has nothing to do with subscriber counts. You will need it around week 9.",
+              "m": 8
+            }
+          ],
+          "platform": [],
+          "lever": "The reason that survives the week-9 slump is never the subscriber number. Write it down now while you are still optimistic.",
+          "deliverable": "A locked promise, three pillars, week 2 calendar blocks, and a one-line reason saved where you will find it"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "phase": "Foundation",
+      "theme": "Build the studio: audio, light, camera, room",
+      "goal": "Get a repeatable capture setup that sounds clean, looks deliberate, and can be switched on in under five minutes. Audio comes first because bad audio loses viewers faster than bad video.",
+      "milestone": "You can sit down cold, hit record, and produce two minutes of footage that sounds and looks publishable - judged by someone else, not by you.",
+      "kpi": "Setup time from cold room to rolling, measured on a stopwatch. Target under five minutes by Sunday.",
+      "watchOut": "Buying gear instead of fixing the room. A cheap mic a hand-span from your mouth in a soft room beats an expensive mic across a desk in a bare one.",
+      "days": [
+        {
+          "day": 8,
+          "dow": "Mon",
+          "title": "Audio first: record four mic tests and pick the winner blind",
+          "focus": "Build",
+          "minutes": 75,
+          "tasks": [
+            {
+              "t": "Record the same 30-second paragraph four ways: phone held close, phone at arm's length, any external mic you own placed close, and that same mic placed far.",
+              "m": 20
+            },
+            {
+              "t": "Listen to all four on headphones with your eyes shut and rank them before checking which recording is which.",
+              "m": 15
+            },
+            {
+              "t": "Re-record the winner with your mouth roughly a hand-span from the mic and compare against the original. Closer nearly always wins.",
+              "m": 15
+            },
+            {
+              "t": "Write down the exact setup that won - device, distance, position in the room, input level - and save it as your audio recipe.",
+              "m": 15
+            },
+            {
+              "t": "Clap once and listen for the ring after it. If it rings, mark the two walls that need softening this week.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Distance to the mic is the biggest audio variable you control for free. Halve the distance before you spend a single pound.",
+          "deliverable": "An audio recipe note with the winning device, distance and level, plus the four reference recordings"
+        },
+        {
+          "day": 9,
+          "dow": "Tue",
+          "title": "Kill the echo with blankets before you buy a single acoustic panel",
+          "focus": "Build",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Clap-test three spots in the room, pick the deadest, and prove it by recording 20 seconds of speech in each spot.",
+              "m": 20
+            },
+            {
+              "t": "Hang a duvet, thick curtain or blanket on the wall you face, and put something soft behind the camera. Those two reflections do the most damage.",
+              "m": 25
+            },
+            {
+              "t": "Re-record the same 20 seconds in the treated spot and A/B it against the untreated take from task one.",
+              "m": 15
+            },
+            {
+              "t": "Switch off everything that hums - fridge, fan, air conditioning, laptop under load - and note which ones must be off before every record.",
+              "m": 10
+            },
+            {
+              "t": "Write the room recipe: where you sit, which way you face, what gets switched off, what gets hung up.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Echo comes from the surface facing you and the surface behind the camera. Soften those two and you capture most of the available improvement for nothing.",
+          "deliverable": "A treated recording position, an A/B recording proving the echo dropped, and a written room recipe"
+        },
+        {
+          "day": 10,
+          "dow": "Wed",
+          "title": "Light your face with one main source and prove it with three test shots",
+          "focus": "Build",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Find your biggest soft source - a window in daylight or a lamp bounced off a white wall or ceiling - and sit facing it at roughly 45 degrees.",
+              "m": 20
+            },
+            {
+              "t": "Shoot three 20-second tests with the light in front of you, behind you, and to the side, then compare the stills side by side on one screen.",
+              "m": 20
+            },
+            {
+              "t": "Kill mixed colour: switch off overhead lights that fight your main source, or get everything to roughly the same warmth.",
+              "m": 15
+            },
+            {
+              "t": "Move your chair a metre away from the wall so the background sits darker and slightly softer than your face.",
+              "m": 15
+            },
+            {
+              "t": "Photograph the finished setup from behind the camera so you can rebuild it in 60 seconds on any future shoot day.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "One good soft source at 45 degrees beats three cheap lights fighting each other, and separation from the wall does more than any extra lamp.",
+          "deliverable": "A locked lighting setup, three comparison stills, and a rebuild photo shot from behind the camera"
+        },
+        {
+          "day": 11,
+          "dow": "Thu",
+          "title": "Lock camera settings and frame the shot you will reuse for fifty videos",
+          "focus": "Build",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Set the highest quality your machine can actually edit, then lock exposure and white balance so they cannot drift mid-take, and write both settings on a card.",
+              "m": 20
+            },
+            {
+              "t": "Frame yourself with your eyes on the upper third and a hand-width of headroom, then tape the tripod feet and the chair position to the floor.",
+              "m": 20
+            },
+            {
+              "t": "Shoot a 60-second take talking normally, watch it with the sound off, and ask whether the frame alone reads as deliberate.",
+              "m": 15
+            },
+            {
+              "t": "Fix the background: remove two distracting objects and add one object that says what this channel is about without needing a caption.",
+              "m": 15
+            },
+            {
+              "t": "Record a 10-second reference clip and keep it as the frame every future shoot has to match.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Locking exposure and white balance removes the mid-take brightness shift that makes footage feel unstable even when nothing else is wrong.",
+          "deliverable": "A taped camera position, a written settings card, and a 10-second reference clip for matching future shoots"
+        },
+        {
+          "day": 12,
+          "dow": "Fri",
+          "title": "Build the five-minute setup drill and time it twice",
+          "focus": "Build",
+          "minutes": 75,
+          "tasks": [
+            {
+              "t": "Write the setup as a numbered list of physical actions in order: chair, tripod, mic, light, phone on do not disturb, record a test.",
+              "m": 15
+            },
+            {
+              "t": "Tear the entire setup down, then rebuild it against the checklist with a stopwatch running and write the time down.",
+              "m": 20
+            },
+            {
+              "t": "Cut every step costing more than 30 seconds by either leaving that item permanently in place or pre-setting it the night before.",
+              "m": 15
+            },
+            {
+              "t": "Run the drill again and record the new elapsed time. Aim for under five minutes.",
+              "m": 15
+            },
+            {
+              "t": "Write the checklist on paper and tape it where you sit down to film.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The setup you dread is the setup you skip. Friction, not motivation, is what kills a weekly cadence in month three.",
+          "deliverable": "A taped-up setup checklist and two stopwatch times, the second under five minutes"
+        },
+        {
+          "day": 13,
+          "dow": "Sat",
+          "title": "Shoot a throwaway three-minute video to find what actually breaks",
+          "focus": "Record",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Pick any title from your Day 4 list and talk about it for three minutes unscripted. This footage will never be published, which is the point.",
+              "m": 20
+            },
+            {
+              "t": "Import it, watch it once at full speed, and write down every technical fault: clipping, focus hunting, shadow across the face, hum, drifting framing.",
+              "m": 25
+            },
+            {
+              "t": "Fix the two worst faults physically in the room right now, then reshoot 60 seconds to confirm they are gone.",
+              "m": 25
+            },
+            {
+              "t": "Count your verbal tics on the throwaway take: the ums, the throat clears, the sentences you restart mid-thought.",
+              "m": 10
+            },
+            {
+              "t": "Update the audio, room, light and camera recipes with everything today taught you.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The first real record always exposes a fault the tests hid. Find it now, on footage that does not matter.",
+          "deliverable": "A throwaway three-minute take, a written fault list, and the two worst faults fixed in the room"
+        },
+        {
+          "day": 14,
+          "dow": "Sun",
+          "title": "Light day: blind-test your footage on someone else and set up file handling",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Show the fixed 60-second clip to one person with no explanation and ask what they noticed first. If the answer is a technical fault, that is next week's fix.",
+              "m": 12
+            },
+            {
+              "t": "Create the folder structure you will use all year: one folder per video, with subfolders for footage, audio, art and exports.",
+              "m": 13
+            },
+            {
+              "t": "Set your backup rule now: every source file in two places, one of them not in this room.",
+              "m": 10
+            },
+            {
+              "t": "Check next week's calendar blocks survived contact with real life and move them now if they did not.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "Ask what someone noticed first, never whether they liked it. The first thing noticed is the thing to fix.",
+          "deliverable": "A tested studio setup, a per-video folder template, and a working two-location backup"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "phase": "Foundation",
+      "theme": "Demand research: build a bank of 50 validated ideas",
+      "goal": "Stop inventing ideas out of your own head. Build a bank of 50 ideas pulled from evidence that people already want them, scored so you always know what to film next.",
+      "milestone": "A 50-row idea bank exists in which every row carries a source and a piece of evidence, and videos 1 through 5 are chosen and dated.",
+      "kpi": "Rows in the bank with a named evidence source. Target 50 by Sunday, zero unsourced.",
+      "watchOut": "Collecting ideas you personally find interesting instead of ideas with evidence of demand. If you cannot point at the source, the row does not count.",
+      "days": [
+        {
+          "day": 15,
+          "dow": "Mon",
+          "title": "Mine YouTube autocomplete and build the spine of the idea bank",
+          "focus": "Research",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Create the idea bank as a spreadsheet with these columns: idea, source, evidence, pillar, format, effort 1-5, demand 1-5, score.",
+              "m": 15
+            },
+            {
+              "t": "Type your first pillar keyword into YouTube search and screenshot the autocomplete list, then repeat with the keyword plus each letter a through j.",
+              "m": 25
+            },
+            {
+              "t": "Log every suggestion that is a real question or a real problem rather than a brand name, with the source column set to autocomplete.",
+              "m": 25
+            },
+            {
+              "t": "Run the same keyword with the modifiers how, why, best, worst, cheap, mistake and vs, and log those suggestions too.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Run autocomplete on the pillar keyword plus each letter a-j and screenshot every suggestion list"
+            }
+          ],
+          "lever": "Autocomplete is a free readout of phrases people actually typed, ordered by how often they typed them. That is demand evidence, not inspiration.",
+          "deliverable": "An idea bank with columns set and roughly 15-20 sourced rows harvested from autocomplete"
+        },
+        {
+          "day": 16,
+          "dow": "Tue",
+          "title": "Hunt outlier videos on small channels - the clearest demand signal available to you",
+          "focus": "Research",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Search your five strongest keywords, filter results to This year, and log any video whose view count is obviously far above what that channel's subscriber count would predict.",
+              "m": 25
+            },
+            {
+              "t": "For each outlier write one line on why it worked: the promise in the title, the emotion on the face, or the specificity of the number.",
+              "m": 20
+            },
+            {
+              "t": "Check whether that channel repeated the format afterwards. A repeated format is validated; a one-off may just be luck.",
+              "m": 20
+            },
+            {
+              "t": "Log each outlier into the bank rewritten for your own lane and your own experience so it is yours rather than a copy, with source set to outlier.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Filter searches to This year and screenshot every outlier video with its channel size for the evidence column"
+            }
+          ],
+          "lever": "A video with far more views than its channel has subscribers was carried by demand, not by an existing audience. Demand is the part you can borrow.",
+          "deliverable": "10-15 outlier-derived ideas in the bank, each with a written reason it worked"
+        },
+        {
+          "day": 17,
+          "dow": "Wed",
+          "title": "Harvest real questions from comments, forums and your own inbox",
+          "focus": "Research",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Open the comment sections of the five biggest videos in your lane and copy out every question that got replies or likes.",
+              "m": 25
+            },
+            {
+              "t": "Search your topic on Reddit and one forum, sort by top of the month, and log the complaint that shows up in more than one thread.",
+              "m": 20
+            },
+            {
+              "t": "Search your own messages and email for questions people have already asked you about this topic - you have been doing free research for years.",
+              "m": 15
+            },
+            {
+              "t": "Turn the best 15 questions into idea rows with source set to audience question and the person's exact wording pasted into the evidence column.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "Reddit",
+              "a": "Read top-of-month threads in two subreddits in your lane and log recurring complaints - read only, do not post yet"
+            },
+            {
+              "p": "YouTube",
+              "a": "Copy out liked and replied-to questions from the comments of five big videos in the lane"
+            }
+          ],
+          "lever": "A question asked publicly by one person has usually been typed privately into search by hundreds who never commented.",
+          "deliverable": "15 question-derived ideas with the exact viewer wording saved as evidence"
+        },
+        {
+          "day": 18,
+          "dow": "Thu",
+          "title": "Fill the bank to 50 by multiplying your strongest ideas across formats",
+          "focus": "Research",
+          "minutes": 75,
+          "tasks": [
+            {
+              "t": "Count your rows and work out the exact gap to 50 so you know what today has to produce.",
+              "m": 5
+            },
+            {
+              "t": "Take your 10 strongest ideas and multiply each by format: the tutorial version, the mistakes version, the comparison version, the absolute-beginner version.",
+              "m": 25
+            },
+            {
+              "t": "Add five ideas you could film in your own room tomorrow with zero new gear. These are the reliable fallbacks for weeks that go wrong.",
+              "m": 20
+            },
+            {
+              "t": "Add three ideas that scare you slightly because they are beyond your current skill. Park them, do not delete them - they are your month-six targets.",
+              "m": 15
+            },
+            {
+              "t": "Deduplicate the bank and confirm every row has a source. Delete anything you cannot source.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "One validated topic multiplied by four formats is four videos. Idea scarcity is almost always format blindness.",
+          "deliverable": "A 50-row idea bank, deduplicated, with a source on every single row"
+        },
+        {
+          "day": 19,
+          "dow": "Fri",
+          "title": "Score the bank and lock in videos 1 through 5",
+          "focus": "Analyze",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Score every row for demand 1-5 using only the evidence you logged, not your enthusiasm for the topic.",
+              "m": 25
+            },
+            {
+              "t": "Score every row for effort 1-5 based on gear, travel and edit complexity, where a 5 means you cannot realistically make it this month.",
+              "m": 20
+            },
+            {
+              "t": "Set score equal to demand minus effort and sort the bank descending.",
+              "m": 10
+            },
+            {
+              "t": "Pick video 1 from the top 10 using one extra rule: you must already know the answer without doing new research.",
+              "m": 15
+            },
+            {
+              "t": "Mark that row as video 1 and mark four more rows as videos 2 through 5.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Your first video should be high demand and low effort. Save the ambitious idea for when your process is no longer the bottleneck.",
+          "deliverable": "A scored, sorted idea bank with videos 1 through 5 chosen"
+        },
+        {
+          "day": 20,
+          "dow": "Sat",
+          "title": "Stress-test video 1 against the top three results before committing a week to it",
+          "focus": "Research",
+          "minutes": 70,
+          "tasks": [
+            {
+              "t": "Search the exact topic of video 1 and watch the top three results at double speed, noting what each one leaves out. Expect to feel behind - those creators have hundreds of videos of practice on you, and that is a fact about time served, not talent.",
+              "m": 25
+            },
+            {
+              "t": "Write the one thing your version will do that all three fail to do: a live demo, a real number, a mistake you personally made, or a faster method.",
+              "m": 20
+            },
+            {
+              "t": "Check the upload dates on the top results. If the best one is over two years old and the topic has moved on, being current is your angle.",
+              "m": 15
+            },
+            {
+              "t": "If you cannot find a genuine difference, drop to video 2 on the list and run the same test rather than filming a copy.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Watch the top three results for video 1's topic at 2x and log what each one omits"
+            }
+          ],
+          "lever": "Being second is fine. Being second with nothing added is not. Find the gap before you film, not in the edit.",
+          "deliverable": "A written differentiation line for video 1 and notes on the top three existing videos"
+        },
+        {
+          "day": 21,
+          "dow": "Sun",
+          "title": "Light day: turn the bank into a dated schedule and prune it",
+          "focus": "Analyze",
+          "minutes": 35,
+          "tasks": [
+            {
+              "t": "Assign videos 1 to 5 to specific weeks and write the intended publish date next to each row.",
+              "m": 12
+            },
+            {
+              "t": "Move any idea needing a second person, travel, or a purchase into a parked list with the blocker written next to it.",
+              "m": 10
+            },
+            {
+              "t": "Delete the three rows you already know you will never film. A bank you do not trust is a bank you stop opening.",
+              "m": 8
+            },
+            {
+              "t": "Read the week 4 theme so tomorrow starts warm: packaging comes before scripting, not after.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "An idea bank that is never pruned turns into a guilt list. Deleting three rows a week keeps it a tool.",
+          "deliverable": "Videos 1-5 in dated calendar slots and a parked list with every blocker named"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "phase": "Foundation",
+      "theme": "Packaging school: titles and thumbnails before scripts",
+      "goal": "Learn to design the title and thumbnail before the video exists, so you never again make something that cannot be packaged. By Friday, video 1 is fully packaged and still unfilmed.",
+      "milestone": "Video 1 has a final title of roughly 60 characters or fewer and a finished 1280x720 thumbnail that beat two alternatives in a side-by-side test.",
+      "kpi": "Title variants written for video 1 (target 30 or more) and thumbnail concepts sketched (target 6, produced 3).",
+      "watchOut": "Falling in love with the first title you wrote, and building a thumbnail that only makes sense to someone who has already seen the video.",
+      "days": [
+        {
+          "day": 22,
+          "dow": "Mon",
+          "title": "Build a swipe file of 40 titles and reverse-engineer the formulas underneath",
+          "focus": "Package",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Screenshot 40 titles that genuinely made you want to click, including ones from outside your niche that use a mechanic you could steal.",
+              "m": 25
+            },
+            {
+              "t": "Label each one with its mechanic: number, curiosity gap, contrast, stakes, timeframe, mistake, transformation, or direct answer.",
+              "m": 20
+            },
+            {
+              "t": "Count which mechanics show up most often in the outliers you logged on Day 16 - those are the mechanics your specific lane rewards.",
+              "m": 15
+            },
+            {
+              "t": "Write the six most common mechanics as fill-in-the-blank templates you can reuse every week for the rest of the year.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Titles are not creative writing. They are a small set of repeatable mechanics with your specifics dropped into the blanks.",
+          "deliverable": "A swipe file of 40 labelled titles and six reusable fill-in-the-blank title formulas"
+        },
+        {
+          "day": 23,
+          "dow": "Tue",
+          "title": "Write 30 titles for video 1 and cut to three by cold test",
+          "focus": "Package",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Using the six formulas from Day 22, write 30 titles for video 1 without editing yourself. Quantity first, judgement later.",
+              "m": 30
+            },
+            {
+              "t": "Cut every title longer than roughly 60 characters, and every one where the payoff word falls after the halfway mark, since long titles get clipped in feeds and on phones.",
+              "m": 15
+            },
+            {
+              "t": "Cut every title that requires already knowing who you are, and every one that could sit on any video in your lane.",
+              "m": 15
+            },
+            {
+              "t": "Send the surviving three to three people with one question: which would you click, and what do you expect to see.",
+              "m": 15
+            },
+            {
+              "t": "Log the winner and, more importantly, log what they said they expected. That expectation is the contract the video has to honour.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "none",
+              "a": "Message three people the final three title candidates and ask which they would click and what they expect to see"
+            }
+          ],
+          "lever": "Test what a viewer expects the video to be, not which title sounds best. The gap between expectation and delivery is exactly where retention dies.",
+          "deliverable": "A final title for video 1 plus a written note of what viewers expect it to deliver"
+        },
+        {
+          "day": 24,
+          "dow": "Wed",
+          "title": "Learn thumbnail grammar by testing your own eye at phone size",
+          "focus": "Package",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Screenshot 20 thumbnails from your lane, shrink them to about two centimetres wide, and note which ones still read. That is the real test, not the full-size view.",
+              "m": 20
+            },
+            {
+              "t": "Write down what survived the shrink: one subject, high contrast, three words maximum, a readable face or one unmistakable object.",
+              "m": 15
+            },
+            {
+              "t": "Take three thumbnails that failed the shrink test and write the single change each one needed.",
+              "m": 15
+            },
+            {
+              "t": "Sketch six rough thumbnail concepts for video 1 on paper using boxes and stick figures only. No software today.",
+              "m": 25
+            },
+            {
+              "t": "Photograph your sketches from two metres away and keep only the three that still read at that distance.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "If a thumbnail does not read at thumbnail size, nothing else about it matters. Design at two centimetres, refine at full size.",
+          "deliverable": "Six thumbnail sketches for video 1, narrowed to the three that survive the shrink test"
+        },
+        {
+          "day": 25,
+          "dow": "Thu",
+          "title": "Shoot the thumbnail photo properly - before you shoot the video",
+          "focus": "Package",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Rebuild the Day 10 lighting using your rebuild photo, then shoot 20 frames of yourself with three distinct expressions rather than 20 versions of the same one.",
+              "m": 30
+            },
+            {
+              "t": "Shoot 10 frames of the object, screen or result the video is about on a plain background, leaving empty space on one side for text.",
+              "m": 20
+            },
+            {
+              "t": "Pick the strongest frame of each and cut the subject out from its background.",
+              "m": 25
+            },
+            {
+              "t": "Choose a background colour that does not appear in the top results you logged on Day 20 - you are competing for contrast against the feed, not just inside your own image.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Shooting the thumbnail before the video forces the video to deliver what the image promises, which is the correct order of operations.",
+          "deliverable": "A cut-out subject frame and an object frame, both ready for thumbnail assembly"
+        },
+        {
+          "day": 26,
+          "dow": "Fri",
+          "title": "Assemble three thumbnails and pick the winner inside a row of competitors",
+          "focus": "Package",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Build three full 1280x720 thumbnails from your three surviving sketches, using the same photography with different composition and text.",
+              "m": 35
+            },
+            {
+              "t": "Set the text to three words or fewer, and make those words add information the title does not already say.",
+              "m": 20
+            },
+            {
+              "t": "Place all three in a row beside real competitor thumbnails from your Day 20 search, shrink the whole row, and pick the one your eye lands on first.",
+              "m": 20
+            },
+            {
+              "t": "Export the winner and the runner-up, name them with the video number, and store both in the video 1 folder you created on Day 14.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Judge a thumbnail inside a row of competitors at feed size. Judged alone and full size, every thumbnail looks fine.",
+          "deliverable": "A finished thumbnail for video 1 plus a runner-up, both filed in the video 1 folder"
+        },
+        {
+          "day": 27,
+          "dow": "Sat",
+          "title": "Package videos 2 and 3 while the formulas are still loaded in your head",
+          "focus": "Package",
+          "minutes": 75,
+          "tasks": [
+            {
+              "t": "Write 15 titles each for videos 2 and 3 using the Day 22 formulas, then pick the best two per video.",
+              "m": 30
+            },
+            {
+              "t": "Sketch two thumbnail concepts each for videos 2 and 3. Sketches only - no production work today.",
+              "m": 25
+            },
+            {
+              "t": "For each, write one sentence describing what a viewer expects after seeing that title and thumbnail together.",
+              "m": 15
+            },
+            {
+              "t": "File the packaging next to the matching rows in the idea bank so none of this has to be re-thought later.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "Packaging in a batch runs two to three times faster than packaging one video at a time, because the formulas are already warm.",
+          "deliverable": "Draft titles and thumbnail sketches for videos 2 and 3, filed in the idea bank"
+        },
+        {
+          "day": 28,
+          "dow": "Sun",
+          "title": "Light day: write the packaging rules you will follow all year",
+          "focus": "Analyze",
+          "minutes": 35,
+          "tasks": [
+            {
+              "t": "Write your personal packaging checklist: character limit, thumbnail word limit, one subject, the contrast rule, and no repeating the title in the thumbnail.",
+              "m": 15
+            },
+            {
+              "t": "Pin the final video 1 title and thumbnail where you will see them while scripting tomorrow.",
+              "m": 8
+            },
+            {
+              "t": "Write down the benchmark you will actually use later: your own median click-through rate once you have a handful of videos. Treat any published average as directional only, since it hides wildly different niches and traffic sources.",
+              "m": 7
+            },
+            {
+              "t": "Block the week 5 writing sessions in the calendar.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "Your own median click-through rate is the only benchmark worth chasing. Everyone else's average was measured on a different audience.",
+          "deliverable": "A written packaging checklist and locked video 1 packaging pinned above the desk"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "phase": "Foundation",
+      "theme": "Script and delivery: write your first real script",
+      "goal": "Write a script that delivers exactly what the Day 26 packaging promised, with a hook that earns the first 30 seconds, then rehearse it until it sounds like speech rather than reading.",
+      "milestone": "A finished, timed script for video 1 exists, read aloud at least twice, with a hook you rewrote at least five times.",
+      "kpi": "Hook variants written (target 10) and read-aloud running time against your target length.",
+      "watchOut": "Writing an essay. Scripts that read beautifully on the page usually sound stiff out loud, which is why the read-aloud pass is not optional.",
+      "days": [
+        {
+          "day": 29,
+          "dow": "Mon",
+          "title": "Outline video 1 backwards from the promise the title made",
+          "focus": "Script",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Write the single sentence a viewer should be able to say after watching. That is the payoff, and everything in the script has to serve it.",
+              "m": 15
+            },
+            {
+              "t": "List the four to six beats needed to move someone from not knowing to being able to say that sentence, in order, one line each.",
+              "m": 25
+            },
+            {
+              "t": "Mark each beat with what is on screen: you talking, a demo, a screen recording, a photo. If two beats in a row are just you talking, plan a visual change in the second one.",
+              "m": 20
+            },
+            {
+              "t": "Cut any beat the title did not promise and park it as its own future row in the idea bank.",
+              "m": 10
+            },
+            {
+              "t": "Put a time budget next to every beat and make the budgets add up to your target length.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Write the payoff sentence first. An outline built backwards from the payoff physically cannot wander.",
+          "deliverable": "A beat-by-beat outline for video 1 with on-screen elements and a time budget per beat"
+        },
+        {
+          "day": 30,
+          "dow": "Tue",
+          "title": "Write ten hooks and kill nine of them",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Write 10 different openings for the first 15 seconds using different mechanics: result first, the mistake, the question, the stakes, a cold-open demo, a contradiction.",
+              "m": 30
+            },
+            {
+              "t": "Delete every hook containing hey guys, welcome back, in this video, or an introduction of your own name. None of those earn the first 15 seconds.",
+              "m": 10
+            },
+            {
+              "t": "Read the top three aloud with a timer. If any takes longer than 15 seconds to land, cut words until it lands.",
+              "m": 20
+            },
+            {
+              "t": "Test the winner against the title: it should restate the promise in different words, then either raise the stakes or add one hard specific.",
+              "m": 20
+            },
+            {
+              "t": "Write the beat that comes immediately after the hook so there is no dead air where a viewer decides to leave.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The hook confirms the viewer is in the right place and then makes leaving feel like a loss. Introductions and greetings do neither.",
+          "deliverable": "A final 15-second hook plus the beat that follows it, both timed by reading them aloud"
+        },
+        {
+          "day": 31,
+          "dow": "Wed",
+          "title": "Draft the full script in spoken language rather than written language",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Write the body beat by beat, one paragraph per beat, but dictate each paragraph out loud first and type what you actually said.",
+              "m": 40
+            },
+            {
+              "t": "Replace every sentence longer than roughly 20 words with two shorter ones, and cut every clause that starts with which is basically.",
+              "m": 20
+            },
+            {
+              "t": "Add one concrete specific to each beat: a number, the name of a thing, a time, a cost. Vague beats are where people leave.",
+              "m": 20
+            },
+            {
+              "t": "Write the ending: deliver the payoff sentence, then give one clear next action. No begging, no two-minute outro.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Dictate first and type second. Anything you would not say out loud to a friend does not belong in a talking-head script.",
+          "deliverable": "A complete first-draft script for video 1 with hook, beats, specifics and ending"
+        },
+        {
+          "day": 32,
+          "dow": "Thu",
+          "title": "Read it aloud, time it, and cut fifteen percent of the words",
+          "focus": "Script",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Read the whole script aloud at your natural pace with a timer running, and mark every place you stumbled.",
+              "m": 25
+            },
+            {
+              "t": "Cut 15 percent of the words, starting with the sentences you stumbled over - those are almost always the overwritten ones.",
+              "m": 25
+            },
+            {
+              "t": "Mark the three moments a viewer is most likely to leave and add a pattern interrupt at each: a cut to a demo, a direct question, or a change of framing.",
+              "m": 20
+            },
+            {
+              "t": "Format the script the way you will actually use it while recording: bullet prompts if you improvise well, full text if you read.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "The sentences you stumble over reading are the sentences a viewer stumbles over hearing. Every stumble is an edit signal.",
+          "deliverable": "A cut, timed, record-ready script with three pattern interrupts marked"
+        },
+        {
+          "day": 33,
+          "dow": "Fri",
+          "title": "Build the shot list and stage every prop, screen and B-roll shot",
+          "focus": "Script",
+          "minutes": 75,
+          "tasks": [
+            {
+              "t": "Turn the outline's on-screen column into a shot list ordered by filming convenience rather than story order.",
+              "m": 25
+            },
+            {
+              "t": "Gather every physical object, open every tab and stage every screen the script needs, so nothing interrupts the record.",
+              "m": 20
+            },
+            {
+              "t": "Write the five B-roll shots you must capture and note exactly where each one lands in the timeline.",
+              "m": 20
+            },
+            {
+              "t": "Re-run the Day 12 setup checklist, then charge every battery and clear every card tonight rather than tomorrow morning.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Filming in filming order rather than story order saves you a full teardown and rebuild. The edit puts the story back in order for free.",
+          "deliverable": "A shot list in filming order, staged props and screens, and charged, cleared gear"
+        },
+        {
+          "day": 34,
+          "dow": "Sat",
+          "title": "Rehearse the hook on camera, watch it back, and fix two delivery habits",
+          "focus": "Record",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Record the hook and the first beat five times in a row without stopping to fix anything between takes.",
+              "m": 25
+            },
+            {
+              "t": "Watch all five and pick the one where you sound most like yourself, then write down what was different about that take.",
+              "m": 20
+            },
+            {
+              "t": "Fix the two delivery habits costing you the most - usually speaking to the ceiling, trailing off at the ends of sentences, or losing energy after the first minute.",
+              "m": 25
+            },
+            {
+              "t": "Record the hook once more applying both fixes and keep it as tomorrow's reference for tone and energy.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "You do not need to be a performer. You need to sound like the version of you that is explaining something to a friend who actually asked.",
+          "deliverable": "Five hook takes, one chosen delivery reference, and two named delivery fixes"
+        },
+        {
+          "day": 35,
+          "dow": "Sun",
+          "title": "Light day: final script read, gear laid out, then genuinely stop",
+          "focus": "Rest",
+          "minutes": 30,
+          "tasks": [
+            {
+              "t": "Read the script aloud once more and fix only outright errors. Resist rewriting - a script rewritten the night before is a script you do not know.",
+              "m": 15
+            },
+            {
+              "t": "Physically lay tomorrow's gear out where it will be used so record day starts with zero decisions.",
+              "m": 10
+            },
+            {
+              "t": "Close the laptop and do something unrelated for the rest of the day. Week 6 is the heaviest week so far and you want to arrive at it rested.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "Lock the script the day before the shoot. Editing on shoot morning trades delivery quality for wording nobody will notice.",
+          "deliverable": "A locked script and gear laid out ready for tomorrow's record"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "phase": "Foundation",
+      "theme": "Record and edit video #1 end to end",
+      "goal": "Take the week 5 script through record, assembly, retention pass and export. The point is closing the loop, not producing a masterpiece - video 1 will be the worst thing you publish this year, and that is the correct outcome.",
+      "milestone": "A finished, exported video 1 file sits on disk, watched end to end, in the same folder as the thumbnail you finished on Day 26.",
+      "kpi": "Total elapsed hours from first record to final export. Write the number down - it is the baseline you beat on video 2.",
+      "watchOut": "Perfectionism dressed up as craft. Re-recording the hook eleven times, or hunting for the perfect music track, is how first videos die at 90 percent done.",
+      "days": [
+        {
+          "day": 36,
+          "dow": "Mon",
+          "title": "Record day moved to Monday: shoot the hook and all A-roll in one sitting",
+          "focus": "Record",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Run the Day 12 setup checklist with the stopwatch, shoot 30 seconds of test footage, and actually watch it back before committing to the real takes.",
+              "m": 20
+            },
+            {
+              "t": "Record the hook first, three takes maximum, then move on. You will choose between them on the timeline, not in the room.",
+              "m": 20
+            },
+            {
+              "t": "Record the body beat by beat, restarting at the top of the sentence when you fumble rather than restarting the whole beat.",
+              "m": 45
+            },
+            {
+              "t": "Clap once at the start of every take so you can find cut points fast when the waveform is your only map.",
+              "m": 5
+            },
+            {
+              "t": "Before you strike the set, watch two random 30-second sections checking focus and audio only - not your performance.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Restart at the sentence, not the take. Sentence-level restarts turn a two-hour shoot into a forty-minute one.",
+          "deliverable": "Complete A-roll for video 1 on disk, spot-checked for focus and audio"
+        },
+        {
+          "day": 37,
+          "dow": "Tue",
+          "title": "Shoot B-roll, inserts and pickups, then back everything up before opening the editor",
+          "focus": "Record",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Shoot the five B-roll shots from the Day 33 list, holding each for a full 10 seconds so the edit has room to trim.",
+              "m": 30
+            },
+            {
+              "t": "Capture the demo, screen recording or object insert the script depends on twice, at slightly different angles or speeds.",
+              "m": 25
+            },
+            {
+              "t": "Record pickups for the lines you fumbled yesterday while the lighting still matches exactly.",
+              "m": 15
+            },
+            {
+              "t": "Copy every file into the video 1 folder, rename by scene, and push a second copy to the offsite location you set up on Day 14.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Hold every B-roll shot far longer than feels necessary. The shot you trimmed too tight is always the one the edit demands.",
+          "deliverable": "All B-roll, inserts and pickups shot, renamed by scene, and backed up in two locations"
+        },
+        {
+          "day": 38,
+          "dow": "Wed",
+          "title": "Assembly: build the radio edit before you touch a single transition",
+          "focus": "Edit",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Create the project, set the sequence to your delivery resolution and frame rate, and import everything from the video 1 folder.",
+              "m": 15
+            },
+            {
+              "t": "Lay the chosen hook take down first, then the body beats in script order. Audio-driven only - no B-roll, no music, no titles yet.",
+              "m": 45
+            },
+            {
+              "t": "Cut every silence, restart and um using the waveform. The target is a version that holds up with your eyes closed.",
+              "m": 35
+            },
+            {
+              "t": "Watch the radio edit through once at full speed and write the timecode of every moment you got bored by your own video.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "The radio edit is the whole video. If it does not hold with no visuals, no amount of B-roll or music will rescue it.",
+          "deliverable": "A complete radio edit of video 1 plus a timecoded list of its dead spots"
+        },
+        {
+          "day": 39,
+          "dow": "Thu",
+          "title": "Retention pass: rebuild the first 30 seconds and kill every dead spot you logged",
+          "focus": "Edit",
+          "minutes": 115,
+          "tasks": [
+            {
+              "t": "Rebuild the first 30 seconds until there is no throat-clearing: hook, then straight into beat one, with a visual change inside the first 10 seconds.",
+              "m": 30
+            },
+            {
+              "t": "Fix every timecode from Day 38 by doing exactly one of three things - cut it, cover it with a visual, or tighten the words.",
+              "m": 40
+            },
+            {
+              "t": "Lay B-roll and inserts only where they serve the words. If a shot is there because it looks nice, delete it.",
+              "m": 30
+            },
+            {
+              "t": "Add a jump cut, zoom or shot change roughly every 8-12 seconds in the talking sections, then check it does not feel twitchy on a full watch.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "The largest single drop-off in almost every video is in the opening seconds. Spend a disproportionate share of your edit time there.",
+          "deliverable": "A retention-passed edit with a rebuilt opening and every logged dead spot resolved"
+        },
+        {
+          "day": 40,
+          "dow": "Fri",
+          "title": "Finish pass: audio levels, on-screen text, music, colour, and the phone check",
+          "focus": "Edit",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Level the dialogue so it stays consistent from first word to last and never clips, applying the same treatment to every clip including pickups.",
+              "m": 25
+            },
+            {
+              "t": "Add music at a level that sits clearly underneath your voice, then duck it hard or drop it entirely under the hook.",
+              "m": 20
+            },
+            {
+              "t": "Add only the on-screen text that does work: a term as you say it, a number when it matters. Delete anything decorative.",
+              "m": 25
+            },
+            {
+              "t": "Apply one consistent colour correction across every clip so A-roll and B-roll actually look like the same video.",
+              "m": 20
+            },
+            {
+              "t": "Watch it on your phone at half volume to catch anything unreadable or inaudible on the device most people will use.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Music under the hook competes with the one moment that has to land. Duck it, or drop it entirely for the first 15 seconds.",
+          "deliverable": "A finished edit with levelled audio, matched colour, functional text, and a passed phone check"
+        },
+        {
+          "day": 41,
+          "dow": "Sat",
+          "title": "Export, watch it cold, apply a maximum of five fixes, export final",
+          "focus": "Edit",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Export a full-quality file, name it with the video number and date, and close the project so you stop tinkering.",
+              "m": 20
+            },
+            {
+              "t": "Watch the export end to end without the timeline in front of you and write down a maximum of five fixes.",
+              "m": 25
+            },
+            {
+              "t": "Apply only those five fixes and re-export. Anything not on the list goes into a lessons file for video 2 instead.",
+              "m": 35
+            },
+            {
+              "t": "Put the final file and the Day 26 thumbnail in the same folder so publish week starts with everything in one place.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Cap the fix list at five. Without a cap the first video never ships, it just keeps becoming slightly different.",
+          "deliverable": "A final exported video 1 file sitting beside its finished thumbnail, ready for publishing"
+        },
+        {
+          "day": 42,
+          "dow": "Sun",
+          "title": "Light day: time the loop, write the lessons file, hand off to publish week",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Add up the actual hours video 1 took from Day 36 to yesterday and write the total down. That number is your baseline.",
+              "m": 10
+            },
+            {
+              "t": "Write the three things that cost the most time and the specific fix for each in a lessons file you will reread on Day 43.",
+              "m": 15
+            },
+            {
+              "t": "Show the finished video to one person and note the exact second their attention drifts. Do not explain, do not defend, just write the timecode.",
+              "m": 10
+            },
+            {
+              "t": "Leave the description, tags and publish schedule alone - that is next week's work. Close the laptop.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "Measure the loop once and it stops being mysterious. Every speed improvement for the rest of the year is measured against this number.",
+          "deliverable": "A recorded total production time, a written lessons file, and one outside viewer's drift timecode"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1108 @@
+{
+  "intro": "Read all five cards before you pick, and do not default to rank 1 just because it is first. Each card is a complete starting plan: who watches, how demand reaches you, the first 10 videos, and the specific things that will make it hard. Choose the concept whose difficulty, budget, and on-camera comfort match the week you actually have, not the week you wish you had. Then publish its first 10 videos before you change a single thing about the format.",
+  "howChosen": [
+    {
+      "name": "Demand you can point at today",
+      "why": "Every concept here has a traffic source you can verify before you shoot: a query people type, a shelf of similar videos the browse feed already fills, or a shorts pattern that already moves. If you cannot find 20 existing videos on the topic with real view counts, the idea is not validated, it is just yours."
+    },
+    {
+      "name": "Defensibility after 50 videos",
+      "why": "Anyone can copy one video. The question is what you own at video 50 that a new competitor cannot assemble in a month: physical access, a research method, a query catalog, a named format, or a face people trust. Each card names its moat explicitly so you know what you are building toward."
+    },
+    {
+      "name": "Production load one person can actually carry",
+      "why": "Every concept is scoped for a solo creator with a day job. The time per video is a real shoot-to-publish range, not just editing. If a concept needs a crew, a second location scout, or a 30-hour edit, it did not make the list."
+    },
+    {
+      "name": "More than one path to money",
+      "why": "Ad revenue is slow and thin for a small channel, so each concept had to have at least two other routes: affiliate, sponsorship, memberships, a product, or a service you can sell using the same skill the videos prove. A concept that only pays through ads is a concept that pays you nothing for the first year."
+    },
+    {
+      "name": "Sustainability at 50 videos, not 5",
+      "why": "The most common failure is boredom, not algorithmic punishment. Each card states what the 40th video feels like to make and what the escape valve is - batching, alternating formats, or a lower-effort second lane - so you are not relying on willpower in month 8."
+    }
+  ],
+  "concepts": [
+    {
+      "id": "immersive-roomz",
+      "rank": 1,
+      "name": "Roomz",
+      "tagline": "Real rooms, filmed flat, republished as spaces you can stand in.",
+      "oneLiner": "I help people who obsess over rooms - home studios, sim rigs, workshops, tiny apartments - understand how a space actually works, by publishing a normal flat tour plus a VR180 cut they can stand inside.",
+      "whoItsFor": "A tinkerer who enjoys gear pipelines and file management, has a car and a reason to be inside other people's spaces, and can accept that the immersive layer is the differentiator rather than the audience. If you get annoyed by re-exports, stitch seams, and 40GB source files, pick something else.",
+      "audience": "Home studio and desk-setup builders, sim racing and flight sim hobbyists, small business owners planning a room build (barbers, tattoo artists, coffee shop owners, podcast studios), headset owners actively hunting for anything worth watching in a headset, and the much larger flat-video crowd who simply like seeing inside places they will never visit.",
+      "whyNow": "Two things are true at once and you have to plan for both. First, the flat room-tour audience is large, durable, and buys gear, which is why the flat cut has to carry the channel. Second, the immersive catalog is genuinely thin: most 360 and VR180 uploads are unedited tripod footage with no story, so a person who applies normal editing discipline to immersive capture stands out immediately in a very small pond. Consumer 180 and 360 cameras are now good enough that one person can shoot a room in an hour, and phones that capture spatial video mean your viewers increasingly have something to play it back on. Treat immersive as the reason people remember you and flat as the reason they find you.",
+      "difficulty": "Medium",
+      "faceOnCamera": "Optional",
+      "startupCost": "$450-$1,400",
+      "timePerVideo": "6-10 hours",
+      "cadence": "One long-form every 10 days plus 2 shorts a week. Add the immersive cut to only your best 1 in 3 shoots so a slow week never blocks a publish.",
+      "formatStack": [
+        {
+          "format": "Flat long-form room tour and build breakdown, 9-16 minutes",
+          "share": "55%",
+          "note": "Shoot this first, on a phone or a normal camera. Rule: the video has to work with the immersive cut deleted. Structure is problem, constraint, cost, reveal, what I would change."
+        },
+        {
+          "format": "VR180 companion cut, 4-8 minutes",
+          "share": "20%",
+          "note": "Same room, published as a separate video the day after the flat one, with the flat video pointing to it in the first 30 seconds and the end screen. Keep it short - headset sessions are short and a re-shoot of 6 minutes is cheap."
+        },
+        {
+          "format": "Shorts reframed from the flat master, 20-45 seconds",
+          "share": "20%",
+          "note": "Cut the three most surprising 15-second moments: the reveal, the price, the mistake. Each short ends on a specific unanswered question the long-form answers, never on a generic subscribe ask."
+        },
+        {
+          "format": "Monthly room clinic livestream, 45 minutes",
+          "share": "5%",
+          "note": "Viewers post a photo of their room, you redraw the layout live on screen. This is where your members, your consults, and your next 5 shooting locations come from."
+        }
+      ],
+      "demandProfile": {
+        "search": "Steady but narrow, and almost never for immersive itself. People search the build problem - acoustic panel placement, desk depth for a 6 foot wall, best 360 camera under 500, how to soundproof a rented room - so put one search-shaped video in every three.",
+        "browse": "This is your main engine. Room reveals read in one glance at thumbnail size, which is exactly what the browse and suggested feed rewards. Expect most of your growth to come from viewers who were watching someone else's setup video ten seconds earlier.",
+        "shorts": "High volume, low intent. A 12-second pan across a striking room travels easily but converts poorly. Use shorts to make the room famous, not to make yourself famous, and always end on the number the long-form explains."
+      },
+      "moat": "After 50 videos you own two things a newcomer cannot assemble quickly. Access: a list of 50 real rooms and owners who let you in, half of whom referred you to the next one. Pipeline: a dual-master workflow where one shoot produces a flat edit, an immersive cut, and three shorts, which took you 30 videos to make fast and will take anyone else the same 30. Add to that a searchable back catalog of specific spaces, which is the thing people link when someone asks what a 10x10 studio actually looks like.",
+      "first10Videos": [
+        {
+          "title": "I Turned a 6x8 Closet Into a Real Studio for Under $700",
+          "type": "Browse",
+          "angle": "Full build with a running cost counter on screen and every wrong purchase left in.",
+          "why": "Cheapest possible first video because the room is yours, and the budget number gives the thumbnail its hook. Showing the mistakes is what separates you from a showroom tour."
+        },
+        {
+          "title": "VR180 or 360? Pick Wrong and You Reshoot the Whole Room",
+          "type": "Search",
+          "angle": "Side by side of the same corner shot both ways, with the specific failure cases for each.",
+          "why": "A real query with thin, mostly outdated answers. It also establishes early that you know the format, which matters when you later ask a business owner to let you film."
+        },
+        {
+          "title": "Stand Inside My Studio (VR180)",
+          "type": "Browse",
+          "angle": "Your first immersive companion cut, 5 minutes, one seated position and one standing position.",
+          "why": "Publish this early so you learn the true export, upload, and processing time before you promise it to anyone else. Judge it on comments and repeat viewers, not on view count."
+        },
+        {
+          "title": "The Cheapest 360 Camera That Does Not Look Cheap",
+          "type": "Search",
+          "angle": "Three price tiers, same room, same light, with the stitch line deliberately shown.",
+          "why": "Gear queries carry buying intent, which is where your affiliate income starts. Showing the stitch line honestly is the thing viewers remember."
+        },
+        {
+          "title": "What a Working Podcast Room Looks Like When You Stand In It",
+          "type": "Browse",
+          "angle": "First borrowed room. Flat tour first, immersive cut second, with the owner explaining one decision they regret.",
+          "why": "Proves you can get access to a space that is not yours, which is the whole growth constraint for this channel."
+        },
+        {
+          "title": "Your Desk Is Against the Wrong Wall",
+          "type": "Search",
+          "angle": "Four common room shapes, four layouts, drawn on screen with a tape measure in shot.",
+          "why": "A cheap, no-travel video you can shoot in an afternoon when a location falls through. It also gives your clinic livestream its recurring framework."
+        },
+        {
+          "title": "5 Rooms, 5 Budgets: $200 to $5,000",
+          "type": "Browse",
+          "angle": "Compilation of the spaces you have already shot, ordered by cost, with one takeaway each.",
+          "why": "Recycles existing footage into a high-ceiling browse video and makes your back catalog binge-able. Publish it once you have five rooms in the bank."
+        },
+        {
+          "title": "I Filmed The Same Room Flat and in VR180 - Here Is What Changes",
+          "type": "Browse",
+          "angle": "Split screen of both masters, with the honest cost: the extra 90 minutes, the storage, the seam.",
+          "why": "This is your thesis video. It tells viewers exactly what your channel is and it is honest about the friction, which builds the trust the immersive cuts need."
+        },
+        {
+          "title": "This Whole Studio Is 6 Feet Wide",
+          "type": "Shorts",
+          "angle": "One slow pan, tape measure on screen at second 3, cut at the reveal.",
+          "why": "The constraint is the hook. A measurable limit outperforms a nice room every time in a feed."
+        },
+        {
+          "title": "The $19 Fix That Killed the Echo in This Room",
+          "type": "Shorts",
+          "angle": "Before and after audio in the same shot, no talking over it.",
+          "why": "Audio before-and-after is one of the few things that works with the sound off and on. It sends viewers to the full build video for the rest of the list."
+        }
+      ],
+      "titleFormulas": [
+        "I Turned a [SMALL SPACE] Into a [FUNCTION] for Under $[BUDGET]",
+        "What a [ROOM TYPE] Looks Like When You Stand In It",
+        "[NUMBER] Rooms, [NUMBER] Budgets: $[LOW] to $[HIGH]",
+        "Stand Inside [SPACE NAME] (VR180)",
+        "Your [OBJECT] Is In The Wrong [PLACE]"
+      ],
+      "thumbnailSystem": "One wide shot taken from a corner at chest height so the room geometry reads at phone size, never a straight-on wall. Push the exposure on exactly one light source - a lamp, a window, an LED strip - so the eye lands there first. Lock one accent color per series: warm orange for build videos, cold cyan for immersive companion cuts, so a viewer can see at a glance which master they are clicking. Text is 2 to 4 words and always a number or a constraint: 6 FEET WIDE, $700 BUILD, NO WINDOWS. Face is optional; if you include yourself, keep it lower third and under about 20 percent of frame height so the room stays the subject.",
+      "monetization": [
+        {
+          "stream": "Gear affiliate links",
+          "unlockAt": "As soon as you have 10 videos and a pinned, per-video gear list",
+          "realism": "Directional: this is usually your first real money and it arrives before ad revenue does, because setup and camera content carries buying intent. Expect it to be small and lumpy - a handful of purchases per video - until your library is deep enough to earn on old videos.",
+          "note": "Link only things you filmed yourself using. One dishonest recommendation costs you the access relationships that make this channel possible."
+        },
+        {
+          "stream": "Ad revenue",
+          "unlockAt": "1,000 subscribers plus 4,000 valid public watch hours in 12 months, or the shorts-views equivalent. Thresholds are set by YouTube and can change, so confirm the current rule before you plan around it.",
+          "realism": "Directional: the slowest line here. For most one-person channels the first year of ad revenue does not cover the camera. Treat it as evidence the format works rather than income.",
+          "note": "Tech and setup topics tend to attract better advertiser demand than general entertainment, but never quote yourself a specific rate; watch your own numbers for 90 days before you forecast anything."
+        },
+        {
+          "stream": "Paid room consults and clinic memberships",
+          "unlockAt": "After your third clinic livestream, once viewers start sending you photos unprompted",
+          "realism": "Highest revenue per hour of anything on this list in year one, because you are selling a 45-minute call to someone about to spend real money on their room. A handful of consults a month beats your ad revenue for a long time.",
+          "note": "Price it as a flat fee for a call plus a marked-up layout drawing. Do not offer to do the build."
+        },
+        {
+          "stream": "Immersive shoots for local businesses",
+          "unlockAt": "Once your immersive pipeline is repeatable, realistically around video 20",
+          "realism": "The sleeper income. The same rig and workflow that produces your VR180 cuts sells to gyms, climbing walls, venues, salons, and real estate as a walkthrough deliverable. One booking a month can outearn everything else combined.",
+          "note": "Your channel is the portfolio. Every borrowed room you shoot for free is also a live sales demo, so hand the owner a copy of the footage for their own listing."
+        },
+        {
+          "stream": "Gear brand sponsorships",
+          "unlockAt": "Once you have a predictable view floor across 10 consecutive videos, commonly somewhere in the low thousands of subscribers",
+          "realism": "Directional: brands buy consistency, not peaks. Expect your first deals to be product-only, then small flat fees. Do not take a deal for a camera you have not shot with.",
+          "note": "Build a one-page media kit that shows your median views, not your best video, and your audience geography."
+        }
+      ],
+      "risks": [
+        {
+          "risk": "The immersive audience is genuinely small. Headset viewing is a minority of a minority, and your VR180 cuts will routinely earn a fraction of the flat version's views.",
+          "mitigation": "Flat-first is a hard rule, not a preference. Every shoot must produce a flat video that works if the immersive cut is deleted. Publish immersive on your best 1 in 3 shoots and judge it on comments, repeat viewers, and consult inquiries rather than views."
+        },
+        {
+          "risk": "Capture cost and friction. Stitching, horizon leveling, and 5.7K-plus files eat storage and export time, and a bad stitch through your subject is unfixable in post.",
+          "mitigation": "Buy one camera, not a rig, and shoot every room flat on your phone at the same time so no trip is wasted. Before you record, physically stand where the seam will fall so you know which half of the room is safe. Keep immersive takes under 8 minutes so a reshoot costs an hour, not a day. Budget a 2TB external drive on day one."
+        },
+        {
+          "risk": "Access dries up. After your own room and two friends' rooms you run out of spaces, and the channel stalls at video 6.",
+          "mitigation": "Build the access engine in month one. Keep a spreadsheet of 20 local candidates - makerspaces, tattoo studios, recording rooms, model shops, tiny homes, sim rig owners on local forums - and contact two a week. End every video with one specific ask: if your room is weird, reply with a photo. Always offer the owner the raw footage for their own use."
+        },
+        {
+          "risk": "You fall in love with the format and forget the story, so the videos become tours with nothing at stake.",
+          "mitigation": "Write the flat script as if immersive did not exist: a problem, a hard constraint, a real cost, a reveal, one regret. Read it aloud with the screen off. If it does not hold as audio, no headset will save it."
+        }
+      ],
+      "milestones": {
+        "day30": "8 videos live: your own room, 2 borrowed rooms, 2 search-shaped gear or layout videos, 3 shorts, and one VR180 companion cut published so you have measured your true export and upload time. A 20-name location spreadsheet with 8 people contacted.",
+        "day90": "20 to 24 long-form videos, 10 or more distinct rooms shot, a shoot-to-publish pipeline you can run in 6 hours, and at least 3 owners who contacted you first. You should be able to name your best thumbnail pattern from your own data rather than taste.",
+        "day365": "50 to 60 long-form videos, a packaging system a stranger could recognize, ad revenue switched on, one paid immersive shoot delivered for a local business, and a monthly clinic stream with regulars who quote your layout rules back to you."
+      },
+      "pickIf": "You already own or genuinely want a 360 or VR180 camera, you enjoy fiddly technical pipelines, and you can name at least 5 interesting rooms you could physically get inside in the next 90 days.",
+      "skipIf": "You need income within 6 months, you hate file management and re-exports, or the only space you can access is a plain bedroom you are not allowed to change."
+    },
+    {
+      "id": "ten-minute-fix",
+      "rank": 2,
+      "name": "The 10-Minute Fix",
+      "tagline": "Answer the exact question people type, in under ten minutes.",
+      "oneLiner": "I help people stuck mid-task on one specific tool get unstuck in under ten minutes, by answering the exact question they typed with a screen recording that ends in a working result.",
+      "whoItsFor": "Someone with real working knowledge of one unglamorous tool or system and no desire to be a personality. If you already answer the same question for coworkers three times a month, that question is your first video. This is the lowest-variance concept on the list and the one most compatible with a full-time job.",
+      "audience": "Adults mid-task with a deadline. They are not browsing, they are annoyed, they typed something specific, and they will leave the moment they get their answer. Small business owners, office staff, freelancers, and hobbyists who bought a tool and hit a wall.",
+      "whyNow": "Search intent on YouTube is the most durable traffic there is, because it does not depend on being recommended. What has changed is which queries survive: chat assistants have absorbed the simple, text-answerable questions, so aim at the ones where the viewer has to watch someone click - menu paths, error states, multi-step setup, anything with a physical or visual step. Those queries are getting more valuable, not less, and most of the videos answering them are five years old with a stale interface.",
+      "difficulty": "Low",
+      "faceOnCamera": "Optional",
+      "startupCost": "$0-$250",
+      "timePerVideo": "1.5-3 hours",
+      "cadence": "2 videos a week for the first 12 weeks to build query coverage fast, then 1 a week plus 2 shorts.",
+      "formatStack": [
+        {
+          "format": "Screen-recorded answer video, 4-9 minutes",
+          "share": "60%",
+          "note": "Show the working result in the first 15 seconds, then rewind and do it slowly. No intro, no channel bumper, no story about your weekend."
+        },
+        {
+          "format": "Full setup walkthrough, 15-25 minutes",
+          "share": "20%",
+          "note": "One per month. These earn the long watch time that gets you to the ad revenue threshold and they become the video people bookmark and share internally at work."
+        },
+        {
+          "format": "Shorts: one step, one keystroke, 20-40 seconds",
+          "share": "15%",
+          "note": "Screen recording only, zoomed to 200 percent, with the result on screen by second 5. Caption every step because most viewers have the sound off."
+        },
+        {
+          "format": "Re-cuts of your top 5 videos when the interface changes",
+          "share": "5%",
+          "note": "Schedule this quarterly. An outdated top video bleeds views for months before you notice."
+        }
+      ],
+      "demandProfile": {
+        "search": "This is the whole business. Around 80 percent of your views should arrive from search and from suggested placement next to other search results, and your videos should still be earning views 6 and 12 months after publishing.",
+        "browse": "Weak by design, and that is fine. You buy some browse exposure once a month with a rebuild-a-real-business video, which is the only format here that a non-searcher will click.",
+        "shorts": "Useful as a top-of-funnel sampler, not a growth engine. A shortcut short converts well because the viewer immediately imagines using it at work tomorrow."
+      },
+      "moat": "Query coverage plus maintenance. After 50 videos you cover a map of one domain that a newcomer would need a year to rebuild, and your playlists become the thing people link in forums and internal wikis when a colleague is stuck. The second half of the moat is that almost nobody updates: when the interface changes and every competing video goes stale, the person who re-records inherits the traffic.",
+      "first10Videos": [
+        {
+          "title": "Why Your VLOOKUP Keeps Returning #N/A (3 Real Causes)",
+          "type": "Search",
+          "angle": "Reproduce all three failures live in one file, fix each in under 90 seconds.",
+          "why": "A high-frequency, high-frustration query where most existing answers explain the function instead of the error. Naming the count in the title makes it feel finite and clickable."
+        },
+        {
+          "title": "Build a Small Business Invoice Tracker in 12 Minutes",
+          "type": "Search",
+          "angle": "Start from an empty file and end with a working tracker, with the finished file linked free.",
+          "why": "Long watch time, clear outcome, and the free file is the start of your email list and later your template product."
+        },
+        {
+          "title": "Stop Your Spreadsheet Breaking Every Time Someone Sorts It",
+          "type": "Search",
+          "angle": "Show the break happening first, then the two structural fixes that prevent it.",
+          "why": "Targets a pain people cannot name precisely, which means the title itself does the diagnosing. Those queries have weak competition."
+        },
+        {
+          "title": "The Fastest Way to Clean a Messy Client Export",
+          "type": "Search",
+          "angle": "One real, ugly export file, cleaned start to finish, timer visible.",
+          "why": "Universal task across every job in your niche. The timer gives a boring topic a stake."
+        },
+        {
+          "title": "Pivot Tables Explained With One Real Sales File",
+          "type": "Search",
+          "angle": "No abstractions and no toy data - one file, four questions a manager would actually ask.",
+          "why": "Enormous evergreen query where nearly every existing video uses fake data. The real file is your entire differentiation."
+        },
+        {
+          "title": "Split One Column Into Three Without Writing a Formula",
+          "type": "Search",
+          "angle": "Three methods, ranked by how likely they are to survive the next person who edits the file.",
+          "why": "Short to produce, precise query, and the durability angle gives you something to say that the older videos do not."
+        },
+        {
+          "title": "Automate Your Weekly Report So It Runs Without You",
+          "type": "Search",
+          "angle": "Build the whole scheduled report end to end, including what happens when it fails.",
+          "why": "Higher-value query that attracts the viewers who later buy templates or hire you. The failure case is the part nobody else covers."
+        },
+        {
+          "title": "I Rebuilt a Real Bakery's Spreadsheet From Scratch",
+          "type": "Browse",
+          "angle": "A genuinely broken file from a real small business, rebuilt on screen, with the owner's reaction at the end.",
+          "why": "Your one monthly browse play. It gives searchers a reason to subscribe rather than leave, and it proves you work on real problems."
+        },
+        {
+          "title": "#REF! Means Exactly One Thing",
+          "type": "Shorts",
+          "angle": "Show the error, show the cause, show the fix, in three cuts.",
+          "why": "Error-code shorts perform because the viewer has literally just seen that string on their own screen."
+        },
+        {
+          "title": "The Shortcut That Saves 20 Minutes Every Monday",
+          "type": "Shorts",
+          "angle": "Do the task the slow way for 4 seconds, then the fast way, side by side.",
+          "why": "Before-and-after speed is the most reliable short format in utility content because the value is visible with the sound off."
+        }
+      ],
+      "titleFormulas": [
+        "Why Your [FEATURE] Keeps [ERROR] ([NUMBER] Real Causes)",
+        "How to [TASK] in [NUMBER] Minutes",
+        "[FEATURE] Explained With One Real [FILE OR OBJECT]",
+        "Stop [COMMON FAILURE] Once and For All",
+        "The Fastest Way to [TEDIOUS TASK]"
+      ],
+      "thumbnailSystem": "Screenshot first, always. Crop the actual interface element the video fixes and enlarge it until it fills about 60 percent of the frame - a real red error string beats any illustration. Add exactly one marker, an arrow or a circle, never both. Text is 3 to 5 words and repeats the noun from the query so the searcher recognizes their own problem: VLOOKUP #N/A, PIVOT TABLE, MESSY EXPORT. No face is needed; if you use one, make it a small corner cutout with a flat, competent expression rather than a shocked one, because your viewer is irritated and shopping for calm.",
+      "monetization": [
+        {
+          "stream": "Ad revenue",
+          "unlockAt": "1,000 subscribers plus 4,000 valid public watch hours in 12 months, or the shorts-views equivalent. Confirm the current thresholds before planning around them.",
+          "realism": "Directional: business-software topics tend to sit at the higher end of advertiser demand, and search traffic keeps paying on old videos, so this compounds better here than on any other concept in this list. It is still unlikely to be meaningful money before your library passes roughly 40 videos.",
+          "note": "Because the traffic is evergreen, your month-12 income depends far more on how many videos exist than on how well this month's video did."
+        },
+        {
+          "stream": "Template and file downloads",
+          "unlockAt": "After 15 videos, once the same file has been requested in comments repeatedly",
+          "realism": "The most reliable early income here. You are selling the finished version of the thing they just watched you build, to someone who already believes it works.",
+          "note": "Give the basic file free in exchange for an email, and sell the version with the automation, the dashboard, and the documentation."
+        },
+        {
+          "stream": "Setup and cleanup consulting",
+          "unlockAt": "Whenever you are ready - you can offer this from video 5",
+          "realism": "Highest hourly rate available to you in year one. A handful of small business clients a quarter, each a few hours of work, will outearn ads for a long time.",
+          "note": "Put one plain line in the description: if you want this done for you, here is the link. No pitch inside the video."
+        },
+        {
+          "stream": "Software affiliate and sponsorship",
+          "unlockAt": "Once your median views are stable across 10 videos",
+          "realism": "Directional: tool companies pay for high-intent utility audiences, but expect small flat fees at first rather than a percentage of anything. Do not promote a tool you have not used on a real client file.",
+          "note": "A 30-second read placed after the fix, never before it. Interrupting an annoyed searcher costs you the retention that feeds your search ranking."
+        }
+      ],
+      "risks": [
+        {
+          "risk": "The software changes its interface and your five best videos silently go stale and lose their traffic.",
+          "mitigation": "Put a recurring 2-hour block in your calendar every quarter to check your top 5 by watch time and re-record any where the menus have moved. Keep every project file and script so a re-record costs 45 minutes, not 3 hours."
+        },
+        {
+          "risk": "Pure search channels plateau. You keep the traffic, but the subscriber count and the ceiling stay flat because nobody subscribes to a channel that solved one problem.",
+          "mitigation": "Publish one browse-shaped video a month - rebuilding a real business's setup, or a ranked breakdown of how people misuse the tool - and end every search video with a single sentence naming the next problem the viewer is about to hit, plus the playlist that solves it."
+        },
+        {
+          "risk": "Chat assistants absorb your simplest queries, so short factual how-tos stop earning.",
+          "mitigation": "Bias your topic list toward queries with visual, multi-step, or error-state answers, where watching someone do it is faster than reading. Ask of every idea: could a paragraph of text fully replace this video? If yes, make it a short instead of a long-form."
+        },
+        {
+          "risk": "You get bored, because this is the least expressive concept on the list and video 40 is still a screen recording.",
+          "mitigation": "Batch. Record 4 videos in one 3-hour Saturday session with the same lighting and mic setup, edit them across the week, and schedule them out. Keep a running ideas list from your own comments so you never start from a blank page."
+        }
+      ],
+      "milestones": {
+        "day30": "8 to 10 videos live, all aimed at named queries you wrote down before shooting, plus a spreadsheet of 40 more queries harvested from comments, forums, and autocomplete.",
+        "day90": "26 or more videos and, more importantly, at least 3 videos still earning views 30 days after publishing. That is your proof the search engine has picked you up - it matters more than your subscriber count.",
+        "day365": "70 to 90 videos, a monthly income floor from ads plus templates that does not depend on this month's upload, two or three paying consulting clients that came from the description link, and a top-5 re-record habit you actually keep."
+      },
+      "pickIf": "You already know one boring tool deeply, you have under 8 hours a week, and you want visible traction inside 90 days rather than a lottery ticket.",
+      "skipIf": "You want to build a personal brand, you find screen recording tedious, or you have no domain where people already ask you the same question repeatedly."
+    },
+    {
+      "id": "teardown-desk",
+      "rank": 3,
+      "name": "Teardown",
+      "tagline": "Take one thing apart on screen until it finally makes sense.",
+      "oneLiner": "I help curious people understand how a product, price, or everyday system actually works, by taking one apart on screen with public documents, purpose-built diagrams, and my own voice - no face, no interviews, no stock montage.",
+      "whoItsFor": "A strong writer and researcher who is comfortable narrating but does not want to be recognized in public. You need patience for source-hunting and enough motion graphics ability to build a clear diagram. This is the highest hours-per-video of the low-cost concepts, and it rewards people who genuinely enjoy the research more than the filming.",
+      "audience": "Curious adults roughly 25 to 45 watching at lunch, on a commute, or while cooking. They read but would rather watch. Overlaps heavily with people who like business explainers, engineering breakdowns, and consumer-economics writing.",
+      "whyNow": "Faceless no longer means low-effort. The bar moved: stock footage over synthetic narration is now background noise, and viewers can spot it in five seconds. That shift is the opportunity, because the remaining gap is exactly what a careful writer with a decent microphone can fill alone - real sourcing, original diagrams, and a human voice. Record your own narration; it is the cheapest possible signal that a person made this.",
+      "difficulty": "Medium",
+      "faceOnCamera": "Not needed",
+      "startupCost": "$60-$300",
+      "timePerVideo": "8-14 hours",
+      "cadence": "One video a week, and do not start publishing until you have a 3-video buffer built, because research weeks vary wildly.",
+      "formatStack": [
+        {
+          "format": "Narrated teardown, 10-16 minutes",
+          "share": "65%",
+          "note": "One object or system per video. Structure: the familiar thing, the number that does not add up, the mechanism, the consequence, the thing you will now notice forever."
+        },
+        {
+          "format": "Single-mechanism explainer, 6-9 minutes",
+          "share": "20%",
+          "note": "Explain one recurring concept - shrinkflation, loss leaders, planned obsolescence, subsidy - so you can reference it in later videos instead of re-explaining it. These become your most-linked videos."
+        },
+        {
+          "format": "Shorts: one chart, one claim, 30-45 seconds",
+          "share": "10%",
+          "note": "Build the chart on screen while you narrate. Never post a clip lifted from the long-form; a short needs its own complete arc."
+        },
+        {
+          "format": "Index video linking every teardown in one category",
+          "share": "5%",
+          "note": "Publish quarterly. It turns loose videos into a series and lifts the older ones off the shelf."
+        }
+      ],
+      "demandProfile": {
+        "search": "Meaningful but secondary. People search product and brand names, plus why questions - why are printers cheap, where does recycling actually go - so pick at least one video a month with a query in the title.",
+        "browse": "Your primary source. Curiosity titles with a clean object thumbnail are exactly what the suggested feed serves next to other explainer content, and a strong first 30 seconds is what decides whether it keeps serving you.",
+        "shorts": "Moderate. Charts and single surprising numbers travel well, and because your face is not the draw, shorts carry less subscriber conversion penalty here than they do for a personality channel."
+      },
+      "moat": "A research method and a visual language, both of which take a year to build and cannot be cloned from watching. After 50 videos you have a repeatable sourcing process, a library of your own diagrams and motion templates that make each new video faster, and a back catalog that recommends itself as a set because video 40 builds on the mechanism you explained in video 9. Your voice and your structural signature do the work a face would do elsewhere.",
+      "first10Videos": [
+        {
+          "title": "What You Actually Pay For in a $6 Coffee",
+          "type": "Browse",
+          "angle": "Break the price into its parts on screen, largest to smallest, and let the biggest slice be the surprise.",
+          "why": "Universally familiar object, a number everyone has personally paid, and a structure you can reuse for 20 more videos."
+        },
+        {
+          "title": "The Real Reason Printers Are So Cheap",
+          "type": "Search",
+          "angle": "Follow the business model rather than the hardware, and end on how to tell if you are buying into one.",
+          "why": "An existing query with genuine curiosity behind it, and it lets you introduce the loss-leader mechanism you will reference for years."
+        },
+        {
+          "title": "How a Gym Makes Money When Nobody Shows Up",
+          "type": "Browse",
+          "angle": "Model one location's costs and capacity on screen using publicly published pricing.",
+          "why": "Counterintuitive framing in the title does all the click work, and building the model on screen is your visual signature."
+        },
+        {
+          "title": "What Happens to a Package You Send Back",
+          "type": "Browse",
+          "angle": "Trace one return through each handling stage and cost it out.",
+          "why": "Nearly everyone has returned something and nobody knows the answer. Journey structures hold retention because the viewer wants the destination."
+        },
+        {
+          "title": "Why Grocery Stores Are Built to Slow You Down",
+          "type": "Search",
+          "angle": "Overlay a store floor plan you draw yourself and walk the path decision by decision.",
+          "why": "Original diagram work instead of stock footage, on a topic with steady search volume and a lot of thin competition."
+        },
+        {
+          "title": "Who Actually Owns the Water in a Bottle of Water",
+          "type": "Browse",
+          "angle": "Trace the chain from source to shelf using public filings and permits.",
+          "why": "Establishes you as source-driven rather than opinion-driven, which is the trust you need before you do anything more contested."
+        },
+        {
+          "title": "Why Almost Every Price Ends in 99 Cents",
+          "type": "Search",
+          "angle": "Show the pricing research history and then the cases where it stops working.",
+          "why": "High-volume evergreen query. Adding the counterexamples is what makes yours better than the ten existing videos."
+        },
+        {
+          "title": "The Cheapest Part of Your Phone Is the Part You Pay Most For",
+          "type": "Browse",
+          "angle": "Cost breakdown of components versus retail price, with the gap explained rather than editorialized.",
+          "why": "Curiosity gap title, familiar object, and a chart that works perfectly as your first shorts test."
+        },
+        {
+          "title": "One Chart Explains Why Ink Costs More Than the Printer",
+          "type": "Shorts",
+          "angle": "Draw the chart live in 25 seconds with narration and no music.",
+          "why": "Feeds the printer long-form and proves whether your chart style holds attention in a feed before you invest in more of them."
+        },
+        {
+          "title": "Every Teardown, Ranked by How Much It Ruined Something For Me",
+          "type": "Browse",
+          "angle": "Index video across your first nine, each with a 40-second recap and a link.",
+          "why": "Converts casual viewers into binge viewers and gives your older videos a second life on the suggested shelf."
+        }
+      ],
+      "titleFormulas": [
+        "What You Actually Pay For in a $[PRICE] [PRODUCT]",
+        "The Real Reason [EVERYDAY THING] Is [SURPRISING STATE]",
+        "How [BUSINESS TYPE] Makes Money When [OBVIOUS PROBLEM]",
+        "What Happens to a [OBJECT] After [EVENT]",
+        "Who Actually Owns [FAMILIAR THING]"
+      ],
+      "thumbnailSystem": "One object, cut out cleanly on a flat single-color background, lit from the top left, with a single annotation - an arrow, a bracket, or a price tag - pointing at the specific part the video is about. Two colors plus white, never more. Text is 2 to 4 words and must open a gap rather than summarize: THE $4 PART, NOT THE INK, WHERE IT GOES. No face, no hands, no clutter. Consistency is the entire brand here, because you have no face to be the recognizable element, so keep the background color and the type identical across every upload.",
+      "monetization": [
+        {
+          "stream": "Ad revenue",
+          "unlockAt": "1,000 subscribers plus 4,000 valid public watch hours in 12 months, or the shorts-views equivalent. Check the current rules before planning.",
+          "realism": "Directional: business and consumer-economics topics tend toward stronger advertiser demand than general entertainment, and 12-minute videos accumulate watch hours faster than 6-minute ones. Still expect the first meaningful month to arrive somewhere after video 30, not video 10.",
+          "note": "Longer videos here are justified by the research, not padded to hit a runtime. Padding shows up in your retention graph within a week."
+        },
+        {
+          "stream": "Sponsor reads",
+          "unlockAt": "Once your median views hold steady across 10 consecutive videos",
+          "realism": "Faceless is no obstacle to sponsorship - your voice is the trust vehicle. Expect small flat fees at first that scale with your median, not your best video.",
+          "note": "Place the read at a natural chapter break around the one-third mark, and script it in your own voice rather than reading supplied copy."
+        },
+        {
+          "stream": "Paid membership for sources and early access",
+          "unlockAt": "After roughly 20 videos, when comments start asking where you got a number",
+          "realism": "Small but very sticky. A modest fraction of a research audience will pay for the source documents, the spreadsheet, and the video a few days early.",
+          "note": "Deliver the actual sources file every single time. This tier dies instantly if the promised extra becomes optional."
+        },
+        {
+          "stream": "A paid written companion",
+          "unlockAt": "Once you have a repeatable weekly research routine, not before",
+          "realism": "You are already doing the work; the newsletter is the byproduct. It monetizes the readers who will never watch a 14-minute video, and it is the one asset you own outright.",
+          "note": "Only start this if writing energizes you. If it feels like a second job, skip it and put the hours into video 51."
+        }
+      ],
+      "risks": [
+        {
+          "risk": "A research error is your one real reputational risk. Faceless channels are held to a document standard, and a single confidently wrong number gets clipped and circulated.",
+          "mitigation": "Two-source rule for every number that appears on screen, with the source and date shown in the corner as it appears. Keep a public sources document per video. When you are wrong, pin a correction comment within 24 hours and open the next video by naming it."
+        },
+        {
+          "risk": "No face means weak parasocial pull, so viewers watch a video and never think about you again.",
+          "mitigation": "Build recognizability out of structure instead of a face: the same cold open (the object on the table, one sentence, no music), the same closing question, the same three-note motif, the same chart style. Say I and my when you have an opinion so there is a person in the room."
+        },
+        {
+          "risk": "This has the highest hours per video of the low-cost concepts, and a research rabbit hole can eat a whole week with nothing to publish.",
+          "mitigation": "Time-box the pipeline hard: 90 minutes research, 90 minutes script, 60 minutes narration, 5 to 8 hours assembly. When research runs past its box, publish what you have as a shorter explainer and move on. Maintain a 3-video buffer at all times."
+        },
+        {
+          "risk": "Copyright and footage sourcing. Using other people's video, photos, or broadcast clips to fill your visuals will get the channel struck.",
+          "mitigation": "Build your own visuals from the start: motion graphics, screen recordings of public documents, and simple objects shot on your own desk. A distinctive homemade look is a moat anyway, so this constraint is a gift."
+        }
+      ],
+      "milestones": {
+        "day30": "4 videos published, 3 more scripted and in the buffer, one reusable motion-graphics template built, and a sources document routine you have actually followed 4 times.",
+        "day90": "12 to 14 videos, an identifiable thumbnail and cold-open system, and at least one video whose retention holds above your channel median past the halfway mark. That video's structure is now your template.",
+        "day365": "45 to 50 videos, one index video per category, ad revenue and at least one sponsor active, a members tier delivering sources every week, and a research pipeline that gets a video from idea to published in a single week without heroics."
+      },
+      "pickIf": "You write well, you enjoy chasing a source for an hour, and you would rather build a diagram than point a camera at your own face.",
+      "skipIf": "You want fast feedback loops, you dislike scripting, or you are not prepared to double-check every number that goes on screen."
+    },
+    {
+      "id": "hard-mode",
+      "rank": 4,
+      "name": "Hard Mode",
+      "tagline": "One person, one impossible rule, one honest scoreboard.",
+      "oneLiner": "I entertain people who like watching someone genuinely try, by attempting one legible self-imposed challenge against an optimized system, keeping a visible scoreboard, and publishing the failures unedited.",
+      "whoItsFor": "Someone with high energy, a strong stomach for editing, and the emotional tolerance to spend two weeks on a video that might not land. This is the highest-ceiling and highest-variance concept here. Pick it only if you can judge yourself on 10 videos rather than 3, and only if you have income that does not depend on it.",
+      "audience": "People who watch entertainment on a TV or in a feed with no particular goal. Skews younger than the other concepts, extremely low patience for setup, and completely indifferent to your credentials. They subscribe to the premise first and to you second.",
+      "whyNow": "Cheap stunt content has been strip-mined, and viewers can now smell a staged or budget-inflated challenge instantly. What still works, and what one person can uniquely make, is a challenge with real constraints and an honest result - including the losses. The specific 2026 angle worth mining: a human going up against an optimized or automated system, where the scoreboard is objective and the outcome is genuinely unknown. It costs almost nothing to stage and it cannot be faked convincingly, which is exactly why it reads as real.",
+      "difficulty": "High",
+      "faceOnCamera": "Optional",
+      "startupCost": "$150-$800",
+      "timePerVideo": "12-25 hours",
+      "cadence": "One long-form every 2 weeks plus 3 shorts a week harvested from the same shoot. Do not attempt weekly long-form; the quality drop is visible immediately.",
+      "formatStack": [
+        {
+          "format": "Challenge long-form, 12-20 minutes",
+          "share": "60%",
+          "note": "Rules on screen in the first 20 seconds, scoreboard visible throughout, result never spoiled. If you cannot state the rules in one sentence, the premise is too complicated to travel."
+        },
+        {
+          "format": "Shorts cut from the attempt",
+          "share": "25%",
+          "note": "Three per attempt, each a self-contained moment with its own beginning and end. This is also your cheapest way to test a premise before committing two weeks to it."
+        },
+        {
+          "format": "Rules video or viewer-attempt reaction",
+          "share": "10%",
+          "note": "Low-cost desk episode that keeps you publishing during a bad shoot week and turns the format into something viewers can participate in."
+        },
+        {
+          "format": "Livestreamed attempt",
+          "share": "5%",
+          "note": "Occasional, and only for challenges with a real clock. Live proves the challenge is not staged, which is worth more than the stream's own view count."
+        }
+      ],
+      "demandProfile": {
+        "search": "Effectively zero, and you should stop looking for it. Nobody searches for your premise, which means every view is earned by packaging.",
+        "browse": "The entire engine. Your title and thumbnail have to make the promise legible in under a second on a TV screen across a room. Watch time on the first 30 seconds decides everything downstream.",
+        "shorts": "Very high volume and your main discovery mechanism early. Treat shorts as premise testing: if a 30-second version cannot make people care, the 15-minute version will not either."
+      },
+      "moat": "A named format with rules viewers can quote. After 50 videos you own an escalating series with continuity, a scoreboard people track, and a back catalog that binges because episode 22 calls back to episode 4. Nobody can copy that without copying your rule set, and copying a rule set is visible and embarrassing. Your second moat is the archive of attempts: the losses are what make the eventual win mean anything.",
+      "first10Videos": [
+        {
+          "title": "I Tried to Beat a Delivery App at Its Own Route",
+          "type": "Browse",
+          "angle": "Paper map and local knowledge against an optimized route, same stops, timer running.",
+          "why": "One-sentence premise, objective scoreboard, and it costs a tank of gas. This is the cheapest possible test of whether the format works."
+        },
+        {
+          "title": "I Cooked a Restaurant Meal Using Only Gas Station Ingredients",
+          "type": "Browse",
+          "angle": "Hard rules stated up front, a real cook grading the result blind at the end.",
+          "why": "Absurd constraint plus a genuine standard to be judged against. The blind grade is what makes the outcome uncertain instead of self-declared."
+        },
+        {
+          "title": "Can You Out-Shop a Price Tracking Bot?",
+          "type": "Browse",
+          "angle": "Same shopping list, one week, human instinct against automated price tracking, receipts shown.",
+          "why": "The human-versus-system spine of the channel, made with nothing but receipts and a spreadsheet on screen."
+        },
+        {
+          "title": "24 Hours Using Only Things I Found on the Street",
+          "type": "Browse",
+          "angle": "Strict start-from-nothing rules, timestamp on screen throughout, no cuts that skip a failure.",
+          "why": "Time-limit formats are instantly legible and give you a natural three-act structure without writing one."
+        },
+        {
+          "title": "I Rebuilt a $400 Gadget for $40",
+          "type": "Browse",
+          "angle": "Build it, then test both side by side on the same objective measure.",
+          "why": "The price gap in the title is the whole hook, and the head-to-head test at the end is a clean, unarguable payoff."
+        },
+        {
+          "title": "I Let a Random Number Generator Plan My Entire Week",
+          "type": "Browse",
+          "angle": "Pre-commit to the rules on camera before the first roll so you cannot back out.",
+          "why": "Cheap, funny, and the pre-commitment is what makes the audience trust that you did not cheat."
+        },
+        {
+          "title": "I Fixed My Own Car Using Only Free Information",
+          "type": "Browse",
+          "angle": "No paid manuals and no mechanic, with a real mechanic inspecting the result at the end.",
+          "why": "Real stakes, a genuine possibility of failure, and an external verdict. Failure here is a better video than success."
+        },
+        {
+          "title": "I Gave 3 Strangers My Rules and Watched Them Fail",
+          "type": "Browse",
+          "angle": "Same challenge, three attempts, one leaderboard.",
+          "why": "Converts your format into something other people can play, which is what turns a channel into a series with recurring characters."
+        },
+        {
+          "title": "Hour 3 and the Map Is Already Wrong",
+          "type": "Shorts",
+          "angle": "One unbroken 30-second stretch of the attempt going badly, no narration added afterward.",
+          "why": "Unvarnished failure is the most trustworthy footage you own and the best possible advertisement for the long-form."
+        },
+        {
+          "title": "The Rule That Ruined This Whole Challenge",
+          "type": "Shorts",
+          "angle": "State the rule, show the moment it broke everything, cut.",
+          "why": "Tests whether your rule sets are interesting on their own. If this short flops, your premises are too complicated."
+        }
+      ],
+      "titleFormulas": [
+        "I Tried to Beat [OPTIMIZED SYSTEM] With [PRIMITIVE TOOL]",
+        "[TIME LIMIT] Using Only [CONSTRAINT]",
+        "Can You [GOAL] Without [OBVIOUS RESOURCE]?",
+        "I Rebuilt a $[HIGH] [THING] for $[LOW]",
+        "I Let [RANDOM PROCESS] Decide [IMPORTANT THING]"
+      ],
+      "thumbnailSystem": "Two zones with a hard vertical or diagonal split: the goal on one side, the handicap on the other, so the whole premise reads in a glance from across a room. One saturated background color per season so an episode is recognizable in a sidebar. Exactly one number on frame - the budget, the clock, or the rule. Text is 2 to 3 words maximum. Face is optional; if you use it, shoot mid-effort and mid-action rather than a mouth-open reaction, because your promise is the attempt, not the surprise. Never put the result in the thumbnail.",
+      "monetization": [
+        {
+          "stream": "Ad revenue",
+          "unlockAt": "1,000 subscribers plus 4,000 valid public watch hours in 12 months, or the shorts-views equivalent. Confirm the current thresholds yourself.",
+          "realism": "Directional: entertainment content generally sits at the lower end of advertiser rates compared with business or tech topics, so you need considerably more views for the same money. The upside is that the view ceiling here is far higher than anywhere else on this list.",
+          "note": "Long-form watch time is what pays. Shorts will get you discovered long before they get you paid."
+        },
+        {
+          "stream": "Brand deals",
+          "unlockAt": "Once you have a predictable view floor and one format a sponsor can understand in a sentence",
+          "realism": "The largest realistic income for this concept, and it arrives in steps rather than a curve. Brands buy formats, not subscriber counts, so a repeatable premise is worth more than a spike.",
+          "note": "Refuse any deal that changes the rules of a challenge. The moment the audience suspects a sponsor set the constraint, the format is dead."
+        },
+        {
+          "stream": "Merch tied to the rule set",
+          "unlockAt": "Once viewers quote your rules back at you in comments without prompting",
+          "realism": "Only works when the phrase already exists in the audience's mouth. Selling a logo before that happens converts near zero.",
+          "note": "Print the rule, not the channel name. People wear an inside joke; they do not wear a brand they have watched for six weeks."
+        },
+        {
+          "stream": "Memberships for raw attempt footage",
+          "unlockAt": "After roughly 10 long-form attempts",
+          "realism": "Small and steady. The people who care about whether you cheated are the same people who will pay to watch the uncut version, and the uncut version costs you nothing to produce.",
+          "note": "Upload the unedited attempt with no commentary. Its whole value is that it is boring and complete."
+        }
+      ],
+      "risks": [
+        {
+          "risk": "Very high effort per video with very high variance. A flop costs you two weeks and there is no search traffic to catch you.",
+          "mitigation": "Pre-validate every premise as a 30-second short before you shoot. If the short does not move within 48 hours, kill the idea and keep the rule for later. This one habit is the difference between 26 shots on goal a year and 12."
+        },
+        {
+          "risk": "The escalation trap. Each video is expected to top the last, budgets creep, and by video 20 you cannot afford your own format.",
+          "mitigation": "Escalate difficulty, never spend. Write your rule ladder for videos 1 through 20 in advance and cap the per-video budget at a number you would happily lose. Harder rules are free; bigger prizes are not."
+        },
+        {
+          "risk": "Safety, permission, and legal exposure. Challenges push people into private property, traffic, and physical risk.",
+          "mitigation": "Get written permission before filming on anyone's property, never build a challenge whose failure mode is injury or a fine, and tell someone your route and check-in time before any solo overnight attempt. Cut any rule you would not explain to a police officer."
+        },
+        {
+          "risk": "This is the least reliable concept here for the first six months and the most likely to make you feel like a failure.",
+          "mitigation": "Set the review point at 10 published attempts, not 3, and write it down now. Keep your income entirely separate from the channel for the first year. Track median views per video rather than the last video, so one flop does not read as a trend."
+        }
+      ],
+      "milestones": {
+        "day30": "3 long-form attempts published and 12 shorts, with at least 6 of those shorts being premise tests for future attempts. One rule ladder written out for the next 10 episodes.",
+        "day90": "9 or 10 attempts, one format you can name in a sentence, and a clear read on which of your premises outperform your own median. Stop making the other kind.",
+        "day365": "24 to 26 attempts, a scoreboard or season structure viewers reference, at least one video that substantially outperforms your median, and one sponsor conversation started. Treat the breakout as a goal to work toward, not an expectation to plan a budget around."
+      },
+      "pickIf": "You have 15-plus hours a week, real editing stamina, financial runway that does not depend on this, and a premise you can state in one sentence.",
+      "skipIf": "You need predictable results, you dislike editing, or a video that underperforms would make you quit the channel."
+    },
+    {
+      "id": "field-notes",
+      "rank": 5,
+      "name": "Field Notes",
+      "tagline": "I go somewhere real and tell you what actually happened.",
+      "oneLiner": "I help viewers who are tired of staged content feel like they went somewhere, by spending a day inside one specific small world and narrating honestly what I found there, including what I got wrong.",
+      "whoItsFor": "Someone who is easy with strangers, can hold a conversation while running a camera, and is willing to be the recognizable face of the channel. You need narrative instincts and the patience to cut 4 hours of footage into 15 minutes. This is the slowest of the five to show traction and the hardest to hand off to anyone else, because you are the product.",
+      "audience": "Adults who watch long-form on a TV, often in the evening, and who like documentary and human-interest storytelling. They come for a subject and stay for your judgment. Highly loyal once converted, which is why this concept has the strongest membership economics on the list.",
+      "whyNow": "Volume of polished, competent, impersonal video has never been higher, which makes anything visibly unrepeatable more valuable, not less. One person physically going somewhere and filming a real conversation is the thing that cannot be mass-produced. The practical unlock is that a single modern camera or phone plus one wireless mic now gets you a look that would have needed a small crew, so the constraint is access and nerve rather than gear.",
+      "difficulty": "High",
+      "faceOnCamera": "Required",
+      "startupCost": "$300-$1,200",
+      "timePerVideo": "10-20 hours",
+      "cadence": "One video every 2 weeks, alternating a travel-out shoot with a desk-based episode so you are never scheduling two hard weeks back to back.",
+      "formatStack": [
+        {
+          "format": "First-person mini-documentary, 12-25 minutes",
+          "share": "65%",
+          "note": "One subject, one location, one day. Open in the middle of a scene, not with your introduction. The viewer should hear another human voice inside the first 60 seconds."
+        },
+        {
+          "format": "Shorts: one scene, one line",
+          "share": "20%",
+          "note": "Pull the single moment where a subject says something you could not have written. Never cut a short from your own narration - it has to be someone else talking."
+        },
+        {
+          "format": "Sit-down follow-up or what I got wrong",
+          "share": "10%",
+          "note": "Your low-cost episode. Shot at a desk, it protects your cadence on weeks when a shoot falls through and it builds more trust than any polished video will."
+        },
+        {
+          "format": "Q and A livestream",
+          "share": "5%",
+          "note": "Monthly, unedited, one hour. This is where memberships get sold, and it costs you nothing but the hour."
+        }
+      ],
+      "demandProfile": {
+        "search": "Small but real, and worth targeting deliberately. People search place names, job titles, and disappearing things, so put the searchable proper noun in the title whenever the subject has one.",
+        "browse": "Your main source. Documentary content is served heavily in the suggested feed next to other documentary content, and a human face in real light is one of the strongest thumbnail signals available.",
+        "shorts": "Good reach, mediocre conversion, unless the short contains a real person saying something surprising. Shorts of scenery convert nobody; shorts of people convert well."
+      },
+      "moat": "You, plus access, plus the archive. After 50 videos your viewers subscribe to your judgment rather than to any single subject, which is the most durable position on this list and the one that survives format changes. Underneath that sits your relationship network: 50 subjects who trusted you and who will vouch for you to the next person, which is exactly the thing a well-funded newcomer cannot buy quickly.",
+      "first10Videos": [
+        {
+          "title": "I Worked a Night Shift at a 24-Hour Diner",
+          "type": "Browse",
+          "angle": "You actually work the shift rather than observing it, and the staff talk to you as a coworker.",
+          "why": "Doing the job instead of interviewing about it is the whole differentiation, and a night shift gives you natural light changes and a built-in clock."
+        },
+        {
+          "title": "The Last Video Rental Store Near Me",
+          "type": "Search",
+          "angle": "One owner, one afternoon, the accounts on the counter and why they keep going.",
+          "why": "Disappearing-thing stories carry inherent stakes and the proper noun makes it findable. Also an easy first ask, because the owner wants the attention."
+        },
+        {
+          "title": "I Spent a Day With the People Who Clean Up After Everyone Leaves",
+          "type": "Browse",
+          "angle": "After a large public event, from load-out to sunrise.",
+          "why": "Invisible-labor stories are reliably strong and require no permission beyond the contractor's. It sets your channel's tone in one video."
+        },
+        {
+          "title": "What It Takes to Run a One-Person Farm",
+          "type": "Browse",
+          "angle": "Follow the whole day and put the real numbers on screen with the owner's permission.",
+          "why": "Combines a human story with concrete economics, which widens the audience beyond documentary viewers to people who like business breakdowns."
+        },
+        {
+          "title": "The Guy Who Fixes the Machines Nobody Else Can",
+          "type": "Browse",
+          "angle": "One repair, start to finish, with his hands doing most of the talking.",
+          "why": "A single-character portrait is the cheapest documentary you can make and the best test of whether you can hold attention with one person."
+        },
+        {
+          "title": "I Tried to Find Every Payphone Left in My City",
+          "type": "Browse",
+          "angle": "A quest structure with a running count on screen and whoever you meet at each one.",
+          "why": "A visible counter gives a wandering film a spine, and you can shoot it alone across several weekends with no permissions."
+        },
+        {
+          "title": "The Sunday Chess Club That Has Met Here for Decades",
+          "type": "Browse",
+          "angle": "Sit down and lose a game, then let the regulars explain the rules of the room.",
+          "why": "A small closed world with its own etiquette, filmable in one afternoon, and it puts you on camera as a participant instead of a host."
+        },
+        {
+          "title": "I Was Wrong About the Night Shift",
+          "type": "Browse",
+          "angle": "Desk episode revisiting your first video with what you missed and what a viewer corrected.",
+          "why": "Cheap to make, builds enormous trust, and it is the format that turns casual viewers into members."
+        },
+        {
+          "title": "He Has Done This Job Longer Than I Have Been Alive",
+          "type": "Shorts",
+          "angle": "35 seconds of the subject talking, one caption, no music, no narration.",
+          "why": "A real person saying something unwritable is the only short in this concept that reliably converts to a subscriber."
+        },
+        {
+          "title": "What 4am Sounds Like Inside a Diner",
+          "type": "Shorts",
+          "angle": "Ambient audio and one slow shot, timestamp on screen.",
+          "why": "Atmosphere shorts travel wide and cost you nothing extra, and they teach you which of your locations photograph well before you build a full episode around one."
+        }
+      ],
+      "titleFormulas": [
+        "I Spent a Day With [OVERLOOKED GROUP]",
+        "The Last [DISAPPEARING THING] in [PLACE]",
+        "What It Takes to Run a [ONE PERSON OPERATION]",
+        "I Worked a [DIFFICULT SHIFT] at [PLACE]",
+        "I Was Wrong About [EARLIER SUBJECT]"
+      ],
+      "thumbnailSystem": "One human face in real available light, photographed at the location, filling roughly a third of the frame, with enough environment behind it to place the story. Never a studio backdrop and never a green screen. Apply a fixed treatment - slight desaturation and a warm lift - to every thumbnail so they read as a set on your channel page. Text is 2 to 4 words in small caps, placed in dead space, and should raise a question rather than summarize: THE LAST ONE, NOBODY STAYS, 4AM. Your own face appears in about half of them; when the subject is more interesting than you are, give them the frame.",
+      "monetization": [
+        {
+          "stream": "Memberships",
+          "unlockAt": "After 8 to 10 videos, once the same commenters appear on every upload",
+          "realism": "The strongest early income for this concept and the reason to accept the slow start. Story audiences pay for access to the person, and a small number of committed members can outpace ad revenue for a long time.",
+          "note": "Offer the extended cut and the monthly livestream, not a badge. Deliver something every single month or it unwinds fast."
+        },
+        {
+          "stream": "Ad revenue",
+          "unlockAt": "1,000 subscribers plus 4,000 valid public watch hours in 12 months, or the shorts-views equivalent. Verify the current thresholds before forecasting.",
+          "realism": "Directional: long documentary videos accumulate watch hours quickly, so you may cross the watch-hour half of the gate well before the subscriber half. Rates for this kind of content tend to sit mid-range, better than pure entertainment and below business topics.",
+          "note": "Do not shorten episodes to chase upload frequency. Depth is the only reason this audience is here."
+        },
+        {
+          "stream": "Commissioned local video work",
+          "unlockAt": "Whenever your first 5 videos exist - the channel is the portfolio",
+          "realism": "Reliable and immediate. The exact skill you are demonstrating - showing up alone and making a real place look good in 15 minutes - is what local businesses and nonprofits pay for.",
+          "note": "Every subject you film is a potential client and a referral. Leave them a usable copy of the footage, without being asked."
+        },
+        {
+          "stream": "Sponsorship",
+          "unlockAt": "Once your median views are stable and your subject matter is predictable enough to describe in advance",
+          "realism": "Directional: slower to arrive here than for entertainment channels, because advertisers cannot tell in advance what a given episode will be about. When it does arrive it pays well, because the audience trusts you personally.",
+          "note": "Take only sponsors you would mention with the camera off. One mismatched read undoes the trust the whole format runs on."
+        }
+      ],
+      "risks": [
+        {
+          "risk": "Access and consent. You are filming real people whose jobs, safety, or privacy can be affected by what you publish.",
+          "mitigation": "Explain exactly what you are making before you turn the camera on, record a verbal consent on camera, and carry a one-page paper release. If someone asks to be cut after seeing it, cut them without arguing. Never publish a subject's exact home location or employer without asking twice."
+        },
+        {
+          "risk": "Burnout. This is the most emotionally and physically expensive concept here, and the travel weeks stack.",
+          "mitigation": "Alternate every field episode with a desk episode, keep a 2-video buffer, and block one full day per month where you do nothing for the channel. Set a hard rule that you do not shoot on consecutive weekends."
+        },
+        {
+          "risk": "Slow early growth. Story channels usually need one breakout before anything compounds, and your first 15 videos may look flat.",
+          "mitigation": "Make the first 10 subjects unusually specific rather than broadly appealing - a specific store, a specific shift, a specific count - because a narrow subject is what gives the browse feed something to latch onto. Judge yourself on watch time and comment quality for the first 90 days, not subscribers."
+        },
+        {
+          "risk": "Cost and safety of solo shooting in unfamiliar places at odd hours.",
+          "mitigation": "Cap travel spend per episode before you leave and shoot local for the first 10 episodes. Tell one person your location and check-in time for every night shoot. Carry a second battery and a backup card; a lost card is a lost month."
+        }
+      ],
+      "milestones": {
+        "day30": "3 videos published, all filmed within an hour of home, plus a written list of 15 local subjects with a first contact made on 5 of them. One recorded consent process you have now used three times.",
+        "day90": "8 to 9 videos, at least one desk episode, and a thumbnail set that visibly matches. You should have a repeatable cut structure - cold open, arrival, the turn, the honest ending - that you no longer have to invent from scratch.",
+        "day365": "22 to 26 videos, memberships live with a monthly livestream you have never skipped, one paid commissioned job that came from a subject or viewer, and at least three subjects who introduced you to your next story."
+      },
+      "pickIf": "You are comfortable asking strangers for access, you can edit long footage into a story, and you can accept 6 months of flat numbers before anything moves.",
+      "skipIf": "You are shy about being on camera, you have no transport or free daylight hours, or you need visible growth in the first 90 days to stay motivated."
+    }
+  ],
+  "chooser": {
+    "intro": "Answer all six honestly about the person you are today, not the person you plan to become in March. Score each concept as you go and take the top two, then read only those two cards side by side. If two concepts tie, pick the one with the lower time per video - finishing 20 videos of a decent idea beats abandoning 4 of a perfect one.",
+    "questions": [
+      {
+        "q": "How do you feel about appearing on camera?",
+        "options": [
+          {
+            "label": "I would rather never show my face.",
+            "points": {
+              "teardown-desk": 3,
+              "ten-minute-fix": 2,
+              "immersive-roomz": 1,
+              "hard-mode": 1,
+              "field-notes": 0
+            }
+          },
+          {
+            "label": "Voice and hands are fine; my face occasionally is okay.",
+            "points": {
+              "ten-minute-fix": 3,
+              "immersive-roomz": 3,
+              "teardown-desk": 2,
+              "hard-mode": 2,
+              "field-notes": 0
+            }
+          },
+          {
+            "label": "I am comfortable on camera and happy talking to strangers.",
+            "points": {
+              "field-notes": 3,
+              "hard-mode": 3,
+              "immersive-roomz": 2,
+              "ten-minute-fix": 1,
+              "teardown-desk": 0
+            }
+          }
+        ]
+      },
+      {
+        "q": "What can you spend on gear in the next 60 days without wincing?",
+        "options": [
+          {
+            "label": "Under $100. I am using what I already own.",
+            "points": {
+              "ten-minute-fix": 3,
+              "teardown-desk": 3,
+              "hard-mode": 1,
+              "field-notes": 0,
+              "immersive-roomz": 0
+            }
+          },
+          {
+            "label": "$100 to $500.",
+            "points": {
+              "ten-minute-fix": 3,
+              "teardown-desk": 3,
+              "hard-mode": 2,
+              "field-notes": 2,
+              "immersive-roomz": 1
+            }
+          },
+          {
+            "label": "$500 to $1,500.",
+            "points": {
+              "immersive-roomz": 3,
+              "field-notes": 3,
+              "hard-mode": 2,
+              "teardown-desk": 1,
+              "ten-minute-fix": 1
+            }
+          },
+          {
+            "label": "Over $1,500. Gear is not my blocker.",
+            "points": {
+              "immersive-roomz": 3,
+              "field-notes": 3,
+              "hard-mode": 3,
+              "teardown-desk": 1,
+              "ten-minute-fix": 0
+            }
+          }
+        ]
+      },
+      {
+        "q": "How many hours a week can you genuinely give this, every week, alongside everything else?",
+        "options": [
+          {
+            "label": "Under 5 hours.",
+            "points": {
+              "ten-minute-fix": 3,
+              "teardown-desk": 1,
+              "immersive-roomz": 1,
+              "hard-mode": 0,
+              "field-notes": 0
+            }
+          },
+          {
+            "label": "5 to 10 hours.",
+            "points": {
+              "ten-minute-fix": 3,
+              "immersive-roomz": 2,
+              "teardown-desk": 2,
+              "hard-mode": 1,
+              "field-notes": 1
+            }
+          },
+          {
+            "label": "10 to 20 hours.",
+            "points": {
+              "immersive-roomz": 3,
+              "teardown-desk": 3,
+              "field-notes": 2,
+              "hard-mode": 2,
+              "ten-minute-fix": 2
+            }
+          },
+          {
+            "label": "Over 20 hours. This is close to a second job.",
+            "points": {
+              "hard-mode": 3,
+              "field-notes": 3,
+              "immersive-roomz": 3,
+              "teardown-desk": 2,
+              "ten-minute-fix": 1
+            }
+          }
+        ]
+      },
+      {
+        "q": "Fast payoff or high ceiling?",
+        "options": [
+          {
+            "label": "I need visible traction within 90 days or I will stop.",
+            "points": {
+              "ten-minute-fix": 3,
+              "teardown-desk": 2,
+              "immersive-roomz": 1,
+              "hard-mode": 0,
+              "field-notes": 0
+            }
+          },
+          {
+            "label": "I want steady compounding, not a lottery ticket.",
+            "points": {
+              "teardown-desk": 3,
+              "ten-minute-fix": 3,
+              "immersive-roomz": 2,
+              "field-notes": 1,
+              "hard-mode": 0
+            }
+          },
+          {
+            "label": "I will trade 12 slow months for a shot at something big.",
+            "points": {
+              "hard-mode": 3,
+              "field-notes": 3,
+              "immersive-roomz": 2,
+              "teardown-desk": 1,
+              "ten-minute-fix": 0
+            }
+          }
+        ]
+      },
+      {
+        "q": "Which of these is closest to a skill you already have?",
+        "options": [
+          {
+            "label": "I know one tool or system better than almost everyone around me.",
+            "points": {
+              "ten-minute-fix": 3,
+              "teardown-desk": 2,
+              "immersive-roomz": 1,
+              "hard-mode": 0,
+              "field-notes": 0
+            }
+          },
+          {
+            "label": "I research carefully and write clearly.",
+            "points": {
+              "teardown-desk": 3,
+              "ten-minute-fix": 2,
+              "field-notes": 2,
+              "immersive-roomz": 1,
+              "hard-mode": 1
+            }
+          },
+          {
+            "label": "I am handy with cameras, rigs, and physical spaces.",
+            "points": {
+              "immersive-roomz": 3,
+              "field-notes": 2,
+              "hard-mode": 2,
+              "ten-minute-fix": 1,
+              "teardown-desk": 0
+            }
+          },
+          {
+            "label": "I am good with people and I tell stories well out loud.",
+            "points": {
+              "field-notes": 3,
+              "hard-mode": 3,
+              "immersive-roomz": 1,
+              "teardown-desk": 1,
+              "ten-minute-fix": 0
+            }
+          }
+        ]
+      },
+      {
+        "q": "How much editing are you actually willing to do per video?",
+        "options": [
+          {
+            "label": "Minimal. Cut the mistakes, add captions, publish.",
+            "points": {
+              "ten-minute-fix": 3,
+              "immersive-roomz": 2,
+              "field-notes": 1,
+              "teardown-desk": 0,
+              "hard-mode": 0
+            }
+          },
+          {
+            "label": "Moderate. Two or three hours of assembly is fine.",
+            "points": {
+              "immersive-roomz": 3,
+              "ten-minute-fix": 3,
+              "teardown-desk": 2,
+              "field-notes": 2,
+              "hard-mode": 1
+            }
+          },
+          {
+            "label": "High. I enjoy building diagrams and motion graphics from scratch.",
+            "points": {
+              "teardown-desk": 3,
+              "hard-mode": 2,
+              "immersive-roomz": 2,
+              "field-notes": 1,
+              "ten-minute-fix": 1
+            }
+          },
+          {
+            "label": "Very high. I will spend 10-plus hours cutting one story.",
+            "points": {
+              "hard-mode": 3,
+              "field-notes": 3,
+              "teardown-desk": 3,
+              "immersive-roomz": 2,
+              "ten-minute-fix": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

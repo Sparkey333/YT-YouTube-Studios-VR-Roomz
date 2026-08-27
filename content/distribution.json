@@ -1,0 +1,915 @@
+{
+  "intro": "Distribution is not a second job. It is the harvest of the video you already made, pointed at a small number of places on purpose. The rule that runs this whole module is **focus**: YouTube long-form is home, you pick at most two satellites, and every other platform is deliberately ignored until a date you set in advance. That is not modesty, it is arithmetic. You have a day job and maybe 5 hours a week outside filming and editing; five feeds fed badly beat nothing, but two feeds fed well beat five feeds fed badly every single time. Read the doctrine, run the picker once, write your two satellites on a sticky note stuck to your monitor, and then work the weekly grid below. The grid costs about 4.5 to 5 hours a week including comment replies, and none of it requires filming anything new.",
+  "focusDoctrine": [
+    "One home platform, and it is YouTube long-form. Home is where the depth lives, where a stranger becomes a returning viewer, and where the money eventually comes from. Every satellite post exists to put a person in front of a 10-minute video or on your email list. If a post cannot do either, do not write it.",
+    "Two satellites maximum. Not three because one is easy, not four because you already had the account. Pick two with the picker below, write them down with the date you picked them, and treat the list as closed until that date plus 90 days.",
+    "Posting everywhere is the most common beginner failure, and it looks like productivity while it happens. Six accounts each get 20 percent of the effort a feed needs to compound, none of them build a recognizable pattern, the long-form cadence slips because the hours went somewhere, and around week 6 you quit all six at once. The person who posted one video every two weeks and cut three shorts from it is ahead of you by then.",
+    "Your email list is owned infrastructure, not a satellite. It costs 30 to 45 minutes a week, it is the only audience you keep if a feed changes its mind about you, and it does not count against your two. Start collecting addresses from video one even if you send nothing for a month.",
+    "Everything not on your list gets ignored on purpose, with no guilt and no half-measures. Do not open the account, do not cross-post to it, do not check it. If you want the handle, register it, log out, and delete the app.",
+    "You may add a third satellite only when all three are true: your long-form cadence has not slipped for 8 straight weeks, one existing satellite now runs on templates in under 30 minutes a week, and you can say in one sentence what specific job the third platform does that the first two cannot. Boredom is not a job.",
+    "Kill rule, applied at 90 days: if a satellite has produced neither measurable clicks to your channel or list nor five real conversations with people in your niche, delete the posting slot from your week. Deleting a satellite is a win, not a failure, because it hands the hours back to the video."
+  ],
+  "picker": {
+    "intro": "Find the row that matches what you make or what you are trying to get out of this. Home is YouTube long-form in every row, because that is the doctrine, not a preference. Take the two satellites in your row, write them and today's date on a sticky note, and do not revisit the choice for 90 days. If two rows both fit, take the one that matches your goal rather than your topic, because the goal is what pays you.",
+    "rules": [
+      {
+        "if": "You answer questions people literally type into a search bar: fix-it, how-to, software walkthroughs, buying decisions",
+        "home": "YouTube long-form, 8 to 14 minute tutorials that answer one query per video",
+        "satellites": ["Reddit", "YouTube Shorts"],
+        "why": "Your audience is already describing its problem in forum threads, in the exact words you should be using as titles. Reddit gives you those words and gets you in front of people at the moment they have the problem. Shorts is the cheapest second satellite you will ever run because it lives on the same platform and every clip comes out of a video you already made."
+      },
+      {
+        "if": "You film spaces, builds, interiors, rooms, or anything with a strong before and after",
+        "home": "YouTube long-form, 10 to 16 minute walkthroughs with a clear reveal",
+        "satellites": ["Pinterest", "Instagram"],
+        "why": "Visual planning searches keep working months after you post, so Pinterest pins from stills you already shot keep sending people back. Instagram takes the same stills as a carousel and the same vertical clips as reels, so both satellites feed off one export session instead of two."
+      },
+      {
+        "if": "You take things apart, explain how an industry or a technology actually works, or argue a position",
+        "home": "YouTube long-form, 12 to 20 minute teardowns with one thesis per video",
+        "satellites": ["X", "YouTube Shorts"],
+        "why": "An argument travels as text before it travels as video, and the people who will quote you, hire you, or sponsor you read text feeds. Shorts carries the single most surprising 40 seconds of the teardown to people who would never read a thread."
+      },
+      {
+        "if": "You are on camera as a person: challenges, documentary, field trips, anything where the appeal is you and the story",
+        "home": "YouTube long-form, 12 to 20 minute narrative episodes",
+        "satellites": ["TikTok", "Instagram"],
+        "why": "Face and story move on vertical feeds better than any other format, and both platforms accept the same 9:16 master with burned-in captions, so your second satellite costs about 10 extra minutes a week. Export the master once, upload it twice, write two different first lines."
+      },
+      {
+        "if": "Your viewers are professionals and your goal is clients, sponsors, or a job: B2B, software, career, money for grown-ups",
+        "home": "YouTube long-form, 10 to 16 minutes, one decision or tradeoff per video",
+        "satellites": ["LinkedIn", "X"],
+        "why": "The people who write checks in this niche read both feeds and almost never search YouTube for you first. Post the lesson from the video as text, not the link, and let the video be where the longer version lives. Your email list matters more here than in any other row, so set it up in week one."
+      },
+      {
+        "if": "You have under 3 hours a week for everything outside filming and editing, or your last three uploads slipped",
+        "home": "YouTube long-form, one video every two weeks, published at a fixed day and hour",
+        "satellites": ["YouTube Shorts", "None until the 90 day review"],
+        "why": "One satellite is a legitimate answer and it beats two done badly. Shorts costs no new account, no new audience to learn, and no new app, and every clip is cut from a video that already exists. Spend the hours you saved on comment replies for the first 3 hours after publish, which does more for a small channel than any second feed."
+      }
+    ]
+  },
+  "platforms": [
+    {
+      "id": "youtube-long",
+      "name": "YouTube long-form",
+      "role": "Home",
+      "bestFor": "Depth, search demand that keeps paying months later, and the only place a stranger reliably turns into someone who watches you again next month.",
+      "worstFor": "Fast feedback. A video can take 2 to 6 weeks to find its audience, so it is a terrible place to test whether a joke lands or a hook works.",
+      "whyItMatters": "It is the only asset here that compounds three ways at once: it keeps getting found through search and suggested feeds, it builds a subscriber who returns, and it is the thing sponsors and buyers actually evaluate. Every other platform in this module is a road, and this is the destination. If a satellite post does not eventually put someone in front of a video here or on your email list, cut the post.",
+      "cadence": "One video per week if you genuinely have 10 to 14 free hours; one every two weeks if you have 5 to 7. Pick the slower cadence and never miss it, because a missed slot costs more than a shorter video.",
+      "timeCost": "60-90 min/week of distribution work on top of production: packaging review, description and chapters, pinned comment, and comment replies in the first 3 hours after publish.",
+      "payoff": "High",
+      "specs": [
+        { "asset": "Video frame", "spec": "16:9, 1920x1080 minimum. Shoot and edit 16:9 and crop your verticals out of it later. Only go 4K if your machine edits it without stuttering, because a slow edit is the thing that kills cadence." },
+        { "asset": "Thumbnail", "spec": "16:9 at 1280x720. Test it at 10 percent size on a phone: 3 to 5 words maximum, one face or one object, one high-contrast idea. Verify the current file size limit before you export." },
+        { "asset": "Title", "spec": "Aim for 45 to 60 characters so it does not truncate on a phone feed, and front-load the noun a person would actually type. Verify current character limits rather than trusting a fixed number." },
+        { "asset": "Length", "spec": "8 to 14 minutes for tutorials, 12 to 20 for stories and teardowns. Cut to the shortest length that still keeps the promise. Padding to hit an arbitrary minute count shows up as a cliff in your retention graph." },
+        { "asset": "Description", "spec": "The first 2 lines are the only ones most viewers see: one sentence restating the promise, one link. Then chapters as timestamps starting at 0:00. Verify current description length limits before you write a long one." },
+        { "asset": "Captions", "spec": "Upload or correct a caption file rather than shipping raw auto-captions. Auto transcription mangles product names and jargon, so fix those specific lines. Budget 10 minutes per video." }
+      ],
+      "playbook": [
+        "Write the title and sketch the thumbnail before you write the script. If you cannot draw a thumbnail a stranger would click, the idea is not ready and you have saved yourself 12 hours.",
+        "Publish at a fixed day and hour, every time, so returning viewers learn the slot. Pick a time 2 to 4 hours before your audience's evening so the video is sitting there when they sit down.",
+        "Upload as scheduled or private 12 to 24 hours early so processing to full resolution and the high-res thumbnail are finished before it goes live.",
+        "Paste a pinned comment within 5 minutes of publishing that asks one specific question tied to the video, not a generic request for thoughts. Specific example: ask which of the three methods in the video they would use and why.",
+        "Reply to every comment for the first 3 hours, then once a day for 3 days. Answer in the language of the video, and turn any question you cannot answer in two lines into a note for a future video.",
+        "Add the video to a playlist that continues the topic, and set the end screen to the one video that answers the obvious next question, not to your newest upload.",
+        "At day 7, write down the timestamp of the first big retention drop and one specific change for the next video. Fix that one thing, not five things.",
+        "Never delete or reupload an underperforming video. If impressions are healthy and click-through is low while the title still reads well, change the thumbnail once between day 7 and day 14 and leave everything else alone."
+      ],
+      "hooks": [
+        "State the finished result in your first sentence, then the cost: this took six hours and forty dollars, and here is the order I did it in.",
+        "Open on the failure state the viewer recognizes from their own house or job, then promise the fix by a named minute in the video.",
+        "Repeat the exact question from your title within the first 10 seconds so a searcher knows they landed in the right place, then show 3 seconds of the end result.",
+        "Skip the animation, the greeting, and your name. Start on the thing, and introduce yourself at minute two if at all.",
+        "Say the advice everyone in your niche repeats, then say what you found instead, then say what you will prove in the next 10 minutes."
+      ],
+      "pitfalls": [
+        "Changing format every upload, so nobody can tell what subscribing gets them next time.",
+        "Asking for the subscribe in the first 20 seconds, before you have delivered anything worth subscribing for.",
+        "Titles that describe the video to you rather than promising something to a stranger: episode 4, my journey, an update.",
+        "Chasing a topic outside your channel's promise because it worked for someone else. The view spike does not stick and the next video lands on an audience that no longer matches."
+      ],
+      "kpis": [
+        "Click-through rate on impressions. Directionally, roughly 4 to 8 percent is a common band for a small channel, but the trend across your last 10 videos tells you far more than any single number, and this is not a guarantee.",
+        "Average percentage viewed, with special attention to the first-30-second drop. Aim to hold more than half the people who start past that point, directionally.",
+        "Returning viewers per video. This is the number that separates a channel from a run of lucky uploads.",
+        "Videos published on schedule out of the last 8. A process metric you control completely, and the best early predictor of everything else."
+      ]
+    },
+    {
+      "id": "youtube-shorts",
+      "name": "YouTube Shorts",
+      "role": "Satellite",
+      "bestFor": "Cheap reach on the platform your home already lives on, and testing whether a hook works in 30 seconds instead of waiting 3 weeks for a long-form to report back.",
+      "worstFor": "Producing viewers who will sit through a 14-minute video. Treat any subscriber spike from a short as unproven until those people show up in a long-form video's returning-viewer count.",
+      "whyItMatters": "It is the only satellite that costs you no new account, no new audience to understand, and no new app on your phone. Every clip is a cut from footage you already paid for, and the hook you test here is the hook you can reuse in a long-form opening next month.",
+      "cadence": "2 to 4 per week, all cut from the long-form you already published. Do not film a short as a separate production for at least the first 90 days.",
+      "timeCost": "45-75 min/week for 3 shorts once you have a saved caption and text template.",
+      "payoff": "Medium",
+      "specs": [
+        { "asset": "Frame", "spec": "9:16, 1080x1920. Crop from your 16:9 master and check on an actual phone that you did not cut off the top of your head or the thing you are pointing at." },
+        { "asset": "Safe zone", "spec": "Keep all text out of roughly the top 15 percent and bottom 25 percent of the frame where interface elements sit. Verify the current safe area by opening one of your own posts on a phone before you commit to a template." },
+        { "asset": "Length", "spec": "Under one minute is the durable habit; verify the current maximum before you plan anything longer, because it has changed more than once. 30 to 45 seconds is the sweet spot for a clip that has to stand alone." },
+        { "asset": "Hook text", "spec": "3 to 6 words on screen at 0:00, large, high contrast, positioned in the middle third. It should still make sense with the sound off." },
+        { "asset": "Captions", "spec": "Burned in, one or two lines at a time, never more than 6 words on screen at once. Correct the transcription for names and jargon before you render." }
+      ],
+      "playbook": [
+        "Cut from the transcript, not the timeline: find the 30 to 45 seconds that makes complete sense to someone who has never seen the video, with no setup needed.",
+        "Put the payoff in the first 2 seconds. Show the finished thing, the broken thing, or the surprising number first, and explain afterwards.",
+        "Burn in captions and use one saved text template for every short so your clips are recognizably yours in a feed of strangers.",
+        "End on the answer, not on a plug. A clip that resolves gets rewatched; a clip that stops to advertise gets swiped.",
+        "Pin a comment naming the full video by its title so the people who want more can find it without a link hunt.",
+        "Post at least a day apart and batch-schedule the whole week on Sunday in one 45-minute session.",
+        "Keep a running note of which hook style got watched to the end, and use the winner as the opening line of your next long-form."
+      ],
+      "hooks": [
+        "Show the result frame first: 3 seconds of the finished thing before any talking at all.",
+        "Start mid-sentence on the most surprising claim in the whole video, so it feels like you are already talking.",
+        "Put the exact question in on-screen text while your hands are already doing step one underneath it.",
+        "Name the mistake and the audience in five words: stop wiring the switch this way.",
+        "Open on the thing that went wrong, then say the sentence that explains it."
+      ],
+      "pitfalls": [
+        "Filming shorts separately and spending the exact hours your long-form needed.",
+        "Vertical crops that decapitate you or push your text under the interface. Check every export on a phone, not on your monitor.",
+        "Reading a shorts spike as a mandate to change your channel. Shorts reach and long-form demand are two different markets.",
+        "Cutting a clip that only makes sense to someone who watched the full video."
+      ],
+      "kpis": [
+        "Percentage of viewers who reach the end, tracked as a trend across your clips rather than as a target number.",
+        "Shorts published per week that came from existing footage, which should be all of them.",
+        "Comments asking where the full video is, which is the only reliable sign the clip is doing its job."
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "role": "Satellite",
+      "bestFor": "Text-first ideas and arguments, and getting found by the specific people in your industry who will quote you, hire you, or sponsor you.",
+      "worstFor": "Slow-burn evergreen reach. A post has a short life, so nothing you write here works for you three months from now the way a video or a pin does.",
+      "whyItMatters": "For explainer, industry, and opinion channels, the argument travels as text before anyone will give you 12 minutes of video. It is also the fastest place to find out whether a thesis holds up, because people will tell you it does not within the hour.",
+      "cadence": "5 to 10 posts a week plus one short thread on the day your video goes live. Two sessions a week, not all day every day.",
+      "timeCost": "60-90 min/week, hard-capped as two 20 to 30 minute sessions with a timer running. Close the app when it goes off.",
+      "payoff": "Medium",
+      "specs": [
+        { "asset": "Post text", "spec": "Write so the first 200 characters stand alone and are worth reading even if nobody expands or clicks. Verify current character limits for your account type before you plan long posts." },
+        { "asset": "Images", "spec": "16:9 or 1:1 for a single image. One frame from the video with a one-line caption outperforms a collage nobody can read on a phone." },
+        { "asset": "Native video", "spec": "Upload 16:9 or 9:16 directly rather than linking out, and keep it under about 2 minutes. Verify current upload limits for your account before you export something longer." },
+        { "asset": "Thread", "spec": "5 to 7 posts, one idea each, no numbering theatrics. The first post has to work as a standalone post because most people will only see that one." },
+        { "asset": "Links", "spec": "If you include a link, write the post so it is complete without it. Put the link in the final post of a thread or the last line of a single post, never as the whole message." }
+      ],
+      "playbook": [
+        "On video day, post the argument of the video as a 5 to 7 post thread, with the video linked only in the last post.",
+        "Reply to 5 accounts in your niche at the start of every session before you post anything of your own. Replies are how a small account gets read at all.",
+        "Turn the strongest single line from your script into a standalone post with no link and no thread. If it gets quoted, it is your next video title.",
+        "Post the one chart, diagram, or striking frame from the video as an image with a one-line caption stating what it shows.",
+        "Keep a note of every reply that turns into a real conversation, and check it at your 90-day review. Conversations are the payoff here, not follower count.",
+        "Two sessions a week, 20 to 30 minutes each, timer on. Do not open the app between sessions.",
+        "Never argue in replies for more than two exchanges. Write the third reply as a video idea instead."
+      ],
+      "hooks": [
+        "Lead with the conclusion and let the setup come second, or not at all.",
+        "Name a specific number and what it changed about your decision, in one line.",
+        "State the thing everyone in your niche repeats, then say plainly why it stopped being true.",
+        "Open with a concrete scene from the work: I opened the wall and found the previous owner had done this.",
+        "Ask the question you spent six hours answering, then give the answer in the next line."
+      ],
+      "pitfalls": [
+        "Opening the app to post and staying to scroll, which turns a 20-minute job into an evening.",
+        "Posting nothing but links, which trains people to skip you.",
+        "Fighting in replies, which feels productive and produces nothing you can publish.",
+        "Measuring follower count instead of whether anyone in your niche now knows who you are."
+      ],
+      "kpis": [
+        "Profile clicks per week, which is the closest proxy for people deciding to look you up.",
+        "Replies from accounts you actually want to know, counted by hand.",
+        "Referral sessions to your channel or signup page, checked monthly rather than daily."
+      ]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "role": "Satellite",
+      "bestFor": "Visual proof: before and after, finished spaces, close-up craft, and reaching people who will never type your topic into YouTube search.",
+      "worstFor": "Sending people off the platform. Link-out is weak here, so plan on earning a profile visit rather than a click.",
+      "whyItMatters": "It takes two exports from a video you already made, a 9:16 clip and a set of stills, and turns them into two different post types. For anything with a visible result, it is the cheapest way to prove the result exists to people outside your niche.",
+      "cadence": "2 to 3 posts a week: one reel, one carousel, and stories on publish day. Skip a week rather than posting filler.",
+      "timeCost": "60-90 min/week once you have a caption template and a saved carousel layout.",
+      "payoff": "Medium",
+      "specs": [
+        { "asset": "Reel", "spec": "9:16, 1080x1920, same master you cut for shorts with the platform watermark absent. Keep text out of the top and bottom bands where interface sits; verify safe areas on a real phone." },
+        { "asset": "Feed image", "spec": "4:5 gives you the most vertical space in the feed; 1:1 is the safe fallback if your composition needs it. Export the crop yourself instead of letting the upload decide." },
+        { "asset": "Carousel", "spec": "4:5 slides, 6 to 8 of them. Slide one is the hook with 4 to 6 words of text, the middle slides are one step each, the last slide names the full video. Verify the current maximum slide count." },
+        { "asset": "Caption", "spec": "Only the first 100 to 125 characters show before truncation in most placements, so put the useful sentence there and the context after. Verify the current truncation length rather than trusting the number." },
+        { "asset": "Cover frame", "spec": "Choose the frame deliberately: it becomes the tile on your profile grid, which is what a new visitor scans in 3 seconds." }
+      ],
+      "playbook": [
+        "Post the same 9:16 master you used for shorts, exported clean without another platform's watermark on it.",
+        "Build one carousel per video from stills of each step, 4 to 6 words per slide, with the before image as slide one.",
+        "Use stories on publish day to show the part that did not make the edit, not to ask people to go watch. Process earns the profile visit.",
+        "Write the first line of the caption as a complete useful sentence, because that is the only line most people read.",
+        "Answer every question in your DMs with a real answer, and keep the good ones as video ideas.",
+        "Keep your profile grid legible: someone should be able to tell what you make from the top nine tiles alone.",
+        "Post the reel and the carousel on different days so one video produces two touches instead of one."
+      ],
+      "hooks": [
+        "Slide one is the before photo with four words of text and nothing else.",
+        "First frame of the reel is the finished result, held for 2 seconds, before any explanation.",
+        "Open the caption with the specific number: forty dollars and one afternoon.",
+        "Start the reel on the mistake, in close-up, with the on-screen text naming it."
+      ],
+      "pitfalls": [
+        "Reposting a file that still carries another platform's watermark, which reads as recycled and gets treated that way.",
+        "Treating the grid as a portfolio museum and posting nothing that teaches anything.",
+        "Captions that only make sense if you already watched the video.",
+        "Posting stories every day out of obligation until the whole platform starts to feel like a chore you resent."
+      ],
+      "kpis": [
+        "Saves and shares per post, which matter more here than likes for anything instructional.",
+        "Profile visits and link taps per week.",
+        "DM questions per week, counted because each one is a free video idea."
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "role": "Satellite",
+      "bestFor": "Cold reach to people who have never heard of you, and testing five hooks in a week to find out which one an audience actually stops for.",
+      "worstFor": "Converting anyone into a long-form viewer or an email subscriber. Assume the reach stays where it happened unless your own numbers prove otherwise.",
+      "whyItMatters": "It is the fastest hook laboratory available to a solo creator. A clip that dies here in 200 views taught you something in one day that a long-form video would have taken a month to tell you, and the winners get reused as your next video opening.",
+      "cadence": "3 to 5 posts a week if it is one of your two satellites, all cut from existing footage. Post consecutive days rather than dumping five at once.",
+      "timeCost": "45-70 min/week when the clips are already cut for shorts and you are only rewriting the first line and the caption.",
+      "payoff": "Medium",
+      "specs": [
+        { "asset": "Frame", "spec": "9:16, 1080x1920, exported clean with no other platform's watermark burned into the corner." },
+        { "asset": "Safe zone", "spec": "Keep text and important action out of the right edge and the bottom third where the interface sits. Verify the current safe area by viewing one of your posts on a phone." },
+        { "asset": "Length", "spec": "15 to 45 seconds for a clip that has to stand alone. Longer is allowed, but verify current limits and do not use the extra room to add setup." },
+        { "asset": "Hook window", "spec": "You get 1 to 2 seconds. The first frame must contain either a face mid-sentence, a result, or a visible problem. A logo or a title card spends the whole window on nothing." },
+        { "asset": "Captions", "spec": "Burned in and correct, since a large share of viewing happens with sound off or in a noisy room." }
+      ],
+      "playbook": [
+        "Upload the same clean 9:16 master you posted as a short, with a different first line of on-screen text so you learn which framing wins.",
+        "Number a series when the content genuinely has parts, and deliver every part. Numbering something that has no part two trains people to distrust you.",
+        "Reply to a good comment with a new clip when the answer is visual. That is the cheapest content you will ever make.",
+        "Post at consistent times on consecutive days rather than dropping a week of clips in one evening.",
+        "Keep the niche narrow. A clip that goes wide outside your topic brings followers who will never watch anything else you make.",
+        "Give a slow clip a full week before you write it off, and never delete a post to try again with the same file."
+      ],
+      "hooks": [
+        "First frame is the broken thing in close-up with three words of text naming it.",
+        "Start mid-action so it looks like the viewer walked in on something already happening.",
+        "Name the audience in the first two words: if you rent, this one is for you.",
+        "State the price or the time up front: this cost forty dollars and one afternoon."
+      ],
+      "pitfalls": [
+        "Chasing a trend that has nothing to do with your niche, which buys views and costs you the audience you were building.",
+        "Deleting posts that underperform in the first day, which teaches you nothing and loses the ones that wake up later.",
+        "Letting the feed decide your channel direction because one unrelated clip did well."
+      ],
+      "kpis": [
+        "Percentage of the clip watched, compared across your own posts rather than against anyone else's.",
+        "Comments that ask a real question about your topic, which is the signal you reached the right people.",
+        "Clips posted from existing footage per week, which should be all of them."
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Email newsletter",
+      "role": "Owned",
+      "bestFor": "Keeping the audience you already earned, and reaching them without asking a feed for permission.",
+      "worstFor": "Discovery. Nobody finds you through email. It grows only from the attention you already have somewhere else.",
+      "whyItMatters": "It is the one list you own outright. Feeds change what they show and to whom, and the day that happens the only people you can still reach are the ones who gave you an address. It also pays: when you eventually sell something, the list is where it sells. This does not count against your two satellites, so start it in week one even if you send nothing for a month.",
+      "cadence": "One send per published video, or one every two weeks if that is your upload cadence. Same day of the week every time.",
+      "timeCost": "30-45 min/week to write and send, plus 5 min to add new signups if your tool does not do it automatically.",
+      "payoff": "Slow burn",
+      "specs": [
+        { "asset": "Subject line", "spec": "Aim for roughly 30 to 50 characters so it survives truncation on a phone inbox, and name the outcome rather than the video. Verify how your own inbox truncates by sending yourself a test." },
+        { "asset": "Body format", "spec": "Plain text or near-plain. Three blocks: the one useful thing, the link to the video, one line about what is coming next. No banner image, no columns." },
+        { "asset": "Links", "spec": "One link per send. Two links halve the clarity and the third one is why nobody clicks any of them." },
+        { "asset": "Signup offer", "spec": "Offer a specific artifact: the parts list, the checklist, the template you used in the video. Never offer updates, because nobody wants updates." },
+        { "asset": "Sending identity", "spec": "Send from a name a human recognizes, with a real reply-to address you actually read. Replies are the point." }
+      ],
+      "playbook": [
+        "Put the signup offer in one line of the video around the point where you use the thing you are giving away, and in the first two lines of the description.",
+        "Send within 24 hours of publishing, while the video is still the thing you were most recently thinking about.",
+        "Write it as a note to one person: what you learned making the video, the part you cut, and why the video is worth 12 minutes.",
+        "Ask one question at the bottom and read every reply. The replies are your best source of titles.",
+        "Keep a single saved template with the three blocks so writing is filling in slots, not starting a blank page.",
+        "Never buy or import addresses you were not given, and give people an obvious way out in every send.",
+        "If you miss a week, skip it silently. Do not open the next send with an apology for the gap."
+      ],
+      "hooks": [
+        "Subject names the outcome, not the video: the wiring job, cut from three hours to forty minutes.",
+        "Open with the single most useful sentence from the video, before any preamble about what you have been up to.",
+        "Lead with the thing you got wrong in the video and what it cost you.",
+        "Start with the one question you got asked most since the last send, then answer it in three lines."
+      ],
+      "pitfalls": [
+        "Waiting until you have an audience to start collecting addresses, which means you lose every early viewer permanently.",
+        "Sending a bare notification that says a new video is up, which trains people to stop opening.",
+        "Adding three links and a sponsor block to a list of forty people.",
+        "Writing it like a company instead of like the person who was just on camera."
+      ],
+      "kpis": [
+        "New subscribers per published video, tracked as a trend line rather than against any target.",
+        "Replies per send, which is the only engagement number here that means anything early.",
+        "Click rate on the one link, compared only against your own previous sends."
+      ]
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "role": "Satellite",
+      "bestFor": "Learning the exact words people use to describe the problem you solve, and reaching a niche that despises being marketed to.",
+      "worstFor": "Promotion. Dropping links cold gets your post removed, your account flagged, and sometimes you banned from the one place your audience gathers.",
+      "whyItMatters": "It is a research instrument first and a distribution channel a distant second. The top-voted phrasing of a question in your niche is a better title than anything you will invent, and a full answer written in a comment builds more trust in five minutes than a month of posting links.",
+      "cadence": "3 to 5 substantive comments a week across 2 or 3 subreddits. Post your own content only where rules explicitly allow it, and only after you have comment history.",
+      "timeCost": "45-60 min/week, split into two sessions of about 25 minutes.",
+      "payoff": "Medium",
+      "specs": [
+        { "asset": "Rules check", "spec": "Read the sidebar and rules of each subreddit before your first comment, and check the self-promotion ratio rule specifically. Verify current rules per community, because they differ everywhere and change without notice." },
+        { "asset": "Title", "spec": "The title is the entire hook. There is no thumbnail to save you. Write it as the question a member would ask, not as a headline." },
+        { "asset": "Text post", "spec": "2 to 6 short paragraphs with the answer in the first one. Line breaks between paragraphs; walls of text get skipped." },
+        { "asset": "Images and video", "spec": "Upload natively where the community allows it rather than linking out, and put the explanation in the comments yourself." },
+        { "asset": "Account history", "spec": "Build comment history for at least 2 to 3 weeks before posting anything of your own. Many communities filter new or link-heavy accounts automatically." }
+      ],
+      "playbook": [
+        "Spend your first 3 weeks answering questions with no links at all, in full, as if you had no channel.",
+        "Write the complete answer in the comment. Never say you made a video about this and leave it there, which reads as bait everywhere.",
+        "Keep a note file of top-voted question phrasings and turn them into video titles verbatim.",
+        "Sort by new in your two target subreddits and answer the questions nobody has answered yet, because that is where a full reply gets read.",
+        "When a community's rules allow sharing, post the video only after your comment history makes you a recognizable member.",
+        "If a mod removes something, apologize once, do not repost, and read the rule again. One argument with a mod can cost you the audience permanently.",
+        "Do not maintain more than three subreddits. Depth in one beats presence in six."
+      ],
+      "hooks": [
+        "Title it as the exact question, in the words a member would use, with no clever framing.",
+        "Open the comment with the answer in one sentence, then explain underneath for the people who want the reasoning.",
+        "Lead with the specific thing you tested and the result, then the caveat.",
+        "Start with what went wrong for you, because a confession gets read where a claim gets challenged."
+      ],
+      "pitfalls": [
+        "Dropping a link with no context, which is the fastest way to a ban.",
+        "Treating it as broadcast rather than conversation, which every community detects instantly.",
+        "Arguing with moderators, which converts a warning into a permanent loss.",
+        "Copying the same comment into five subreddits, which is visible and gets you filtered."
+      ],
+      "kpis": [
+        "Whether your comments get upvoted in your target subreddits, which is your proxy for being welcome.",
+        "Video ideas harvested per month from real question phrasing.",
+        "Clicks to your channel in the months where rules allowed you to share, checked but never optimized for."
+      ]
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "role": "Satellite",
+      "bestFor": "B2B, software, career, and money topics where the viewer is a professional and the payoff is a client, a sponsor, or a job offer.",
+      "worstFor": "Hobby, entertainment, teenage audiences, and anything whose appeal is fun. The tone mismatch is obvious and it costs you credibility in both directions.",
+      "whyItMatters": "For professional niches, the people who write checks read this feed and will never search YouTube for you first. One text post per video, written as a lesson rather than an announcement, does more here than any amount of clipping.",
+      "cadence": "2 to 3 text posts a week, one of them tied to the video. Tuesday to Thursday mornings in your audience's timezone.",
+      "timeCost": "45-60 min/week for three posts, once you stop rewriting them five times.",
+      "payoff": "Medium",
+      "specs": [
+        { "asset": "Text post", "spec": "Only the first 2 to 3 lines show before the expand link, so the hook must fit there. Verify the current truncation length by looking at your own posts on a phone." },
+        { "asset": "Formatting", "spec": "Short lines with blank lines between them. Dense paragraphs go unread on this feed regardless of quality." },
+        { "asset": "Native video", "spec": "Upload directly, 1:1 or 9:16, with burned-in captions, and keep it under about 3 minutes. Verify current upload limits before exporting longer." },
+        { "asset": "Document post", "spec": "A multi-page PDF works as a carousel here. 1:1 pages, one idea per page, 8 to 10 pages, large type." },
+        { "asset": "Link placement", "spec": "Write the post so it is complete without the link, then put the link in the last line or the first comment. Verify nothing about reach; just make the post work either way." }
+      ],
+      "playbook": [
+        "Post the lesson from the video, not the link: the decision you made, the tradeoff, and what it cost.",
+        "Open with a specific outcome in past tense from your own work, in one line, before any context.",
+        "Write in short lines with white space, and keep the whole post under about 150 words.",
+        "Post Tuesday to Thursday in the morning for a working audience, and never post the same text you put on another feed without reformatting it.",
+        "Reply to every comment with a real sentence rather than thanks, because the comment thread is where the professional read happens.",
+        "Once a month, post the thing that failed and what you changed. It outperforms wins and it is true.",
+        "Keep your profile headline describing what you make for whom, since a good post sends people straight there."
+      ],
+      "hooks": [
+        "Open with the outcome in past tense: I cut a two-day process to four hours by changing one step.",
+        "State a number and the decision behind it in the first line.",
+        "Name the mistake you made and what it cost, before you explain anything.",
+        "Ask the question your clients actually ask you, then answer it in five lines."
+      ],
+      "pitfalls": [
+        "Writing in corporate voice, which nobody believes from a one-person channel.",
+        "Engagement bait, which the audience you want here specifically dislikes.",
+        "Cross-posting text written for a casual feed with the formatting intact.",
+        "Posting only when you want something, which is visible over a few months."
+      ],
+      "kpis": [
+        "Profile views per week, which is the closest thing to intent on this platform.",
+        "Inbound messages about work, sponsorship, or collaboration, counted by hand.",
+        "Connection requests from the specific roles you want watching you."
+      ]
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "role": "Satellite",
+      "bestFor": "Visual niches with planning intent: rooms, builds, recipes, style, organization. Traffic arrives weeks and months after you post and keeps arriving.",
+      "worstFor": "Immediate feedback, personality-led talking-head content, and anything that does not produce a striking still image.",
+      "whyItMatters": "It behaves like a visual search engine rather than a social feed, so the work compounds instead of expiring. For a channel that films spaces or builds, a batch of pins made once keeps sending people to a video long after the upload week is over.",
+      "cadence": "3 to 5 pins a week, all stills from footage you already shot. Batch 20 to 30 pins in one 45-minute session once a month instead.",
+      "timeCost": "20-30 min/week when batched monthly. This is the lowest-cost satellite on the list for visual niches.",
+      "payoff": "Slow burn",
+      "specs": [
+        { "asset": "Pin image", "spec": "2:3, 1000x1500, which is the durable vertical ratio here. Verify current recommended sizes before you build a template." },
+        { "asset": "Text overlay", "spec": "Put 3 to 6 words in the top third where they stay readable in a crowded grid, in a font large enough to read at thumbnail size." },
+        { "asset": "Title and description", "spec": "Write the search phrase a planner would type, in plain words, at the front. Verify current character limits rather than trusting a number." },
+        { "asset": "Boards", "spec": "Name boards after searches, not after your channel sections. One board per topic cluster, 5 to 8 boards total to start." },
+        { "asset": "Destination", "spec": "Point every pin at the video or the page where the checklist lives, and use a different frame and different text for each pin from the same video." }
+      ],
+      "playbook": [
+        "Make 3 to 5 pins per video from different frames with different overlay text, because one video should occupy several searches.",
+        "Build a single pin template in your design tool and change only the photo and the text.",
+        "Write descriptions as the phrase someone planning the project would type, not as a caption about your video.",
+        "Batch monthly: pull 30 stills, make 30 pins, schedule them across four weeks in one sitting.",
+        "Check what got saved after 60 days and make more pins that look like the ones that worked.",
+        "Do not expect anything in month one. Judge this satellite at the 90-day review, not before."
+      ],
+      "hooks": [
+        "Overlay the outcome and the constraint: small bathroom, forty dollars.",
+        "Use the before image as the pin with three words of text naming the problem.",
+        "State the number of steps in the overlay so it reads as a plan, not a photo.",
+        "Name the room or object plainly, because plain nouns are what people search here."
+      ],
+      "pitfalls": [
+        "Pinning your thumbnail, which is 16:9 and disappears in a vertical grid.",
+        "Writing descriptions for your existing audience instead of for a search phrase.",
+        "Quitting at week 6 because nothing happened, which is exactly when this platform has not started yet.",
+        "Making one pin per video and calling it covered."
+      ],
+      "kpis": [
+        "Outbound clicks per month, checked monthly and never daily.",
+        "Saves per pin, which predict the pins worth making more of.",
+        "Traffic arriving from pins older than 60 days, which is the whole reason to run this satellite."
+      ]
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "role": "Optional",
+      "bestFor": "Low-friction text reuse if you already post to Instagram and your audience overlaps, at close to zero marginal cost.",
+      "worstFor": "Being your only text feed, or being anyone's first satellite. It does not do a job your other choices cannot do.",
+      "whyItMatters": "It is the cheapest optional add on this list because you can repost text you already wrote elsewhere with no new writing. That is also exactly why it is optional: cheap is not the same as useful, and adding it while you already have two satellites violates the doctrine that makes this whole module work.",
+      "cadence": "Zero posts a week until you pass the third-satellite test in the doctrine. After that, 3 to 5 reused posts a week.",
+      "timeCost": "10-15 min/week, reused text only. If it costs more than that, you are writing for it, which is not allowed.",
+      "payoff": "Low",
+      "specs": [
+        { "asset": "Post text", "spec": "Short-form text similar in length to other text feeds. Verify the current character limit before you plan anything long." },
+        { "asset": "Images", "spec": "1:1 or 4:5, reused directly from what you already exported for other feeds." },
+        { "asset": "Reply chains", "spec": "Continue an idea in replies to your own post rather than editing one long block." },
+        { "asset": "Source material", "spec": "Every post here is a copy of something you already published elsewhere, reformatted only for line length." }
+      ],
+      "playbook": [
+        "Only post text you already wrote for another feed. Zero new writing, ever, while this is optional.",
+        "Reuse the standalone claim posts, never the threads, because threads need adaptation and adaptation costs time you did not budget.",
+        "Cap the app at 15 minutes a week with a timer, then close it.",
+        "Do not open it as a satellite until your long-form cadence has held for 8 straight weeks and one existing satellite runs on templates.",
+        "If you cannot name the job it does that your two satellites cannot, close the account and do not reopen it.",
+        "At your 90-day review, apply the kill rule here first, because optional platforms are where the hours leak."
+      ],
+      "hooks": [
+        "Reuse the exact standalone claim that already worked on your text satellite.",
+        "Open with the observation, not the announcement of a video.",
+        "Ask the question you are about to answer in your next video and read the replies as research."
+      ],
+      "pitfalls": [
+        "Opening it as a third satellite before the doctrine allows it, because it feels free.",
+        "Writing original posts for it, which quietly makes it a full satellite.",
+        "Checking it daily for a payoff it is not designed to give you."
+      ],
+      "kpis": [
+        "Minutes spent per week, which must stay under 15 or the account gets closed.",
+        "Replies from real people in your niche, counted by hand."
+      ]
+    },
+    {
+      "id": "community-discord",
+      "name": "Community server",
+      "role": "Owned",
+      "bestFor": "Your first 20 to 100 genuine fans, honest feedback on titles and thumbnails before you publish, and a place members-only value can live later.",
+      "worstFor": "Growth. A server does not bring you new people; it holds the ones you already have and it will happily eat your production hours doing it.",
+      "whyItMatters": "Its real value is as a research instrument. Post two thumbnail options on Thursday and get honest answers by Friday morning, from exactly the people who would click. That single loop is worth more than any satellite post you will write this week, and it costs 5 minutes.",
+      "cadence": "2 to 3 short posts a week, plus one 30-minute presence window on publish day. Do not promise daily availability.",
+      "timeCost": "45-60 min/week, and it grows if you let it. Cap it deliberately and stop when the timer goes.",
+      "payoff": "Slow burn",
+      "specs": [
+        { "asset": "Timing", "spec": "Do not open a server until people ask where they can talk to you. An empty room signals a dead channel to the people you invited into it." },
+        { "asset": "Channel count", "spec": "Start with 5 channels maximum: announcements, general, feedback, work-in-progress, and one topic channel. Empty channels look worse than missing ones." },
+        { "asset": "Rules post", "spec": "One pinned post with 5 plain rules and the consequence for breaking them, written before the first invite goes out." },
+        { "asset": "Invites", "spec": "Invite through your pinned comment and your newsletter, not through a satellite post to strangers. You want viewers, not passers-by." },
+        { "asset": "Your hours", "spec": "State when you are present, for example the first 30 minutes after each upload, and keep to it rather than being sporadically available forever." }
+      ],
+      "playbook": [
+        "Wait until at least a handful of people have asked for a place to talk. Until then, use the pinned comment as your community.",
+        "Post your two thumbnail options 48 hours before publish and ask which one and why. Act on the why, not the vote count.",
+        "Share the mistake from this week's edit. Behind-the-scenes failure is what makes a server feel like a room instead of a mailing list.",
+        "Set office hours and say them out loud, so silence between them is expected rather than disappointing.",
+        "Recruit one or two moderators from the people who answer other people's questions unprompted.",
+        "Cap your own time with a timer. When it goes off, close the app, even mid-conversation.",
+        "If it goes quiet for a month, say so plainly, archive it, and put the hours back into the video. That is a legitimate outcome."
+      ],
+      "hooks": [
+        "Post the two thumbnails with one question: which one and what made you pick it.",
+        "Share the shot that did not make the cut and ask whether it should have.",
+        "Ask what you should film next, with three specific options rather than an open question."
+      ],
+      "pitfalls": [
+        "Opening it in month one, when nobody has a reason to show up and an empty room does the damage.",
+        "Letting it consume the hours the video needed, which is the most common way a server hurts a channel.",
+        "Moderating alone with no written rules until the first argument forces you to invent them.",
+        "Promising a daily presence you cannot keep with a day job."
+      ],
+      "kpis": [
+        "Messages from more than 5 different people in a week, which is the threshold where it stops feeling empty.",
+        "Thumbnail or title votes collected per upload, which is the concrete output.",
+        "Your own hours spent, kept under 60 minutes a week on purpose."
+      ]
+    },
+    {
+      "id": "podcast",
+      "name": "Podcast feed",
+      "role": "Optional",
+      "bestFor": "Audio-first depth and long conversations, reaching people during commutes and chores when video is not an option.",
+      "worstFor": "Growth from a standing start. Discovery is weak here, and it is a poor choice as anyone's first satellite.",
+      "whyItMatters": "The audio track of your long-form already exists and is already produced. Publishing it as audio costs 15 to 25 minutes a week. Producing a separate show costs a second channel's worth of work. Only the first version is permitted while you still have two satellites, and it is the only reason this is on the list at all.",
+      "cadence": "One episode per long-form video, in the same week, published as that video's audio.",
+      "timeCost": "15-25 min/week to export, normalize, and write show notes. If it ever exceeds 30, stop.",
+      "payoff": "Slow burn",
+      "specs": [
+        { "asset": "Audio file", "spec": "MP3, 44.1 kHz, mono is fine for a single speaker. Verify your host's required bitrate and file size limits before batch exporting." },
+        { "asset": "Loudness", "spec": "Normalize to a consistent target, commonly around -16 LUFS for stereo and -19 for mono, and verify what your host recommends. Consistency between episodes matters more than the exact number." },
+        { "asset": "Cover art", "spec": "1:1, large enough to stay sharp on a phone; 3000x3000 is the durable safe size. Verify current minimums with your host. Legible at the size of a fingernail." },
+        { "asset": "Show notes", "spec": "Three to five lines: what the episode covers, one link, and a line telling listeners the visual version exists. One link only." },
+        { "asset": "Intro patch", "spec": "Record a 15 second spoken intro per episode that supplies the context the video showed visually, and drop it on the front." }
+      ],
+      "playbook": [
+        "Export the finished video's audio and do nothing else to it beyond normalizing loudness.",
+        "Listen once at double speed for moments where you said as you can see, and either patch them with a line of voiceover or cut them.",
+        "Record the 15 second context intro in the same session you record your video, so you never open the microphone twice.",
+        "Publish the same week as the video, using the video title so the two are obviously the same thing.",
+        "Keep show notes to one link, pointing at the video or the checklist.",
+        "Do not buy podcast gear, do not book guests, and do not start a separate show until this feed shows you it is worth more than 25 minutes a week."
+      ],
+      "hooks": [
+        "Open the patched intro by naming what the video showed: today I am standing in a room that has three problems, and here they are.",
+        "State the question the episode answers in the first sentence, before any music.",
+        "Give the single most useful conclusion up front, then say how you got there."
+      ],
+      "pitfalls": [
+        "Recording a separate show, which is a second channel wearing a disguise.",
+        "Publishing video audio full of visual references that make no sense to a listener.",
+        "Buying a microphone chain and a host subscription before anyone has listened to episode three."
+      ],
+      "kpis": [
+        "Downloads per episode as a trend across your own episodes, not against anyone else.",
+        "Minutes it costs you per episode, which must stay under 25 or the feed gets paused."
+      ]
+    }
+  ],
+  "repurpose": {
+    "source": "One published long-form video, 10 to 16 minutes: the master export, the edit timeline with its b-roll bin, the script or a corrected transcript, and the stills you can pull from any frame.",
+    "intro": "Do the harvest in one 90-minute session the day after publish, not scattered across the week in six interruptions. Everything below comes out of footage you already paid for, and nothing on this list requires filming anything new. You will not produce all 15 items in one week and you should not try: make the three that feed your two satellites plus the newsletter, and let the rest wait. The reuseLater column exists because a video keeps paying for months if you go back to it, and going back to an old video always costs less than making a new one.",
+    "outputs": [
+      {
+        "asset": "Vertical short, 30 to 45 seconds",
+        "platform": "YouTube Shorts",
+        "from": "The payoff moment: the reveal, the fix working, or the surprising result",
+        "how": "Find it in the transcript, not by scrubbing. Crop to 9:16, add 4 words of hook text over the first frame, burn in corrected captions, end on the answer with no plug.",
+        "time": "15-20 min",
+        "reuseLater": "Repost the same clean master to your vertical satellite next week with a different first line. Re-cut with a new hook after 90 days rather than filming a new one."
+      },
+      {
+        "asset": "Vertical short, the warning clip",
+        "platform": "TikTok or Instagram Reels",
+        "from": "The segment where you say what not to do, or the mistake you made on camera",
+        "how": "Cut so the mistake is visible in frame one and the correction lands by second 20. Name the audience in the on-screen text.",
+        "time": "15 min",
+        "reuseLater": "Mistake clips age well. Re-post to your second vertical feed a week later, and reuse the hook line as the opening of a future long-form."
+      },
+      {
+        "asset": "Vertical short, the sped-up process",
+        "platform": "Instagram Reels or Shorts",
+        "from": "The middle of the video where you actually do the work",
+        "how": "Speed the working footage 4x to 8x, hold the result at real speed for the last 3 seconds, one line of text naming the total time it took.",
+        "time": "20 min",
+        "reuseLater": "Becomes the b-roll intro for a future compilation video, and the same export works as a story or a silent loop on any feed."
+      },
+      {
+        "asset": "Carousel, 6 to 8 slides",
+        "platform": "Instagram",
+        "from": "The chapter list or the numbered steps in your script",
+        "how": "Export one still per step at 4:5, add 4 to 6 words per slide, use the before image as slide one and name the full video on the last slide.",
+        "time": "25 min",
+        "reuseLater": "Convert the same slides to a 1:1 document post for a professional feed, and to a checklist PDF that becomes your newsletter signup offer."
+      },
+      {
+        "asset": "Thread, 5 to 7 posts",
+        "platform": "X",
+        "from": "The argument spine of the script: your thesis and the three things that support it",
+        "how": "One idea per post, first post written to stand completely alone, video linked only in the last post. No numbering theatrics.",
+        "time": "20 min",
+        "reuseLater": "The best-performing single post becomes a standalone post next month, and the whole thread becomes the outline of a follow-up video."
+      },
+      {
+        "asset": "Standalone claim post",
+        "platform": "X or Threads",
+        "from": "The single strongest sentence in the script",
+        "how": "Post it alone with no link and no thread. Nothing else. If it gets quoted or argued with, that is your next video title.",
+        "time": "5 min",
+        "reuseLater": "Repost verbatim in 90 days. A good claim does not expire, and almost nobody saw it the first time."
+      },
+      {
+        "asset": "Newsletter issue",
+        "platform": "Email newsletter",
+        "from": "The script introduction plus the one thing you cut from the edit",
+        "how": "Three blocks in a saved template: the one useful thing, one link to the video, one line about what is next. Ask one question at the bottom.",
+        "time": "30 min",
+        "reuseLater": "Cut material accumulates. Three cut pieces across three videos become a full standalone video or a members-only post."
+      },
+      {
+        "asset": "Four pins, 2:3",
+        "platform": "Pinterest",
+        "from": "Four different stills: before, mid-process, detail, and finished result",
+        "how": "Same template, four different photos, four different overlay phrases, four different searches. Each points to the video.",
+        "time": "20 min",
+        "reuseLater": "Re-pin the strongest performer to a second relevant board next quarter, and build 3 more pins from the same video if it starts producing clicks."
+      },
+      {
+        "asset": "Lesson post",
+        "platform": "LinkedIn",
+        "from": "The moment in the video where you explain a decision or a tradeoff",
+        "how": "Open with the outcome in past tense, keep it under 150 words in short lines, put the link in the last line. No jargon, no announcement framing.",
+        "time": "15 min",
+        "reuseLater": "The same lesson, rewritten with a different opening line, works again in 6 months. Keep the good ones in a file."
+      },
+      {
+        "asset": "Full written answer",
+        "platform": "Reddit",
+        "from": "The specific how-to segment that answers a question people actually ask",
+        "how": "Find a live unanswered question in your target subreddit and write the complete answer as a comment, with no link unless the rules explicitly allow one.",
+        "time": "15 min",
+        "reuseLater": "Save the answer. It becomes a newsletter section, a video description addendum, and eventually a written guide."
+      },
+      {
+        "asset": "Audio episode",
+        "platform": "Podcast feed",
+        "from": "The whole video's audio track",
+        "how": "Export audio, normalize loudness, patch a 15 second spoken intro over the front to supply the visual context, write three lines of show notes with one link.",
+        "time": "20 min",
+        "reuseLater": "Batch four episodes into a compilation for a slow week, and reuse the intro patch recording style as the cold open of a future video."
+      },
+      {
+        "asset": "Thumbnail test post",
+        "platform": "Community server",
+        "from": "The two thumbnail candidates you made before publishing",
+        "how": "Post both 48 hours before the next upload with one question: which one and why. Read the reasons, not the tally.",
+        "time": "5 min",
+        "reuseLater": "The losing thumbnail is a free swap candidate if click-through is weak at day 7 to 14."
+      },
+      {
+        "asset": "Channel post or poll",
+        "platform": "YouTube channel posts, if your account has them",
+        "from": "The question you could not answer inside the video",
+        "how": "Post it as a plain question to your subscribers with 3 concrete options. Verify what post types your channel currently has access to rather than assuming.",
+        "time": "5 min",
+        "reuseLater": "The winning option becomes a video, and the post itself gets pinned when that video goes live."
+      },
+      {
+        "asset": "Checklist or parts list",
+        "platform": "Owned page or newsletter signup",
+        "from": "The steps and materials you already listed on screen",
+        "how": "One page, plain formatting, the exact steps in order with the specifics you used. This becomes the specific thing people sign up for, replacing the offer of updates.",
+        "time": "30 min",
+        "reuseLater": "One checklist serves every future video on the topic, and a set of them becomes a paid resource or a members-only bundle later."
+      },
+      {
+        "asset": "Labeled b-roll bank entry",
+        "platform": "Internal, no platform",
+        "from": "The footage that did not make the cut",
+        "how": "Drop unused clips into a folder named by subject, with 3 word file names describing what is in frame. Ten minutes now saves an hour on a future edit.",
+        "time": "10 min",
+        "reuseLater": "Feeds every future short, cutaway, and compilation. This is the item most people skip and most regret skipping."
+      }
+    ]
+  },
+  "weeklyGrid": [
+    {
+      "day": "Mon",
+      "total": "40 min",
+      "actions": [
+        { "platform": "YouTube long-form", "what": "Reply to every new comment on the weekend upload, then open retention and write down the timestamp of the first big drop", "time": "25 min" },
+        { "platform": "Text satellite", "what": "Post the single strongest claim from the video as a standalone post, no link", "time": "10 min" },
+        { "platform": "Newsletter", "what": "Add the one idea you will write about on Wednesday to a running note", "time": "5 min" }
+      ]
+    },
+    {
+      "day": "Tue",
+      "total": "35 min",
+      "actions": [
+        { "platform": "YouTube Shorts", "what": "Cut short 1 from the payoff moment, burn captions, schedule it for Wednesday", "time": "25 min" },
+        { "platform": "Second satellite", "what": "Two substantive replies or comments in your niche, no links", "time": "10 min" }
+      ]
+    },
+    {
+      "day": "Wed",
+      "total": "45 min",
+      "actions": [
+        { "platform": "Newsletter", "what": "Write and send the issue from the saved three-block template, one link", "time": "30 min" },
+        { "platform": "Second satellite", "what": "Post the carousel or the pins built from stills you already exported", "time": "10 min" },
+        { "platform": "YouTube long-form", "what": "Comment sweep on the current video", "time": "5 min" }
+      ]
+    },
+    {
+      "day": "Thu",
+      "total": "40 min",
+      "actions": [
+        { "platform": "YouTube Shorts", "what": "Cut short 2 from the mistake or warning segment and schedule it for Friday", "time": "25 min" },
+        { "platform": "Text satellite", "what": "Post the thread or the lesson post built from the argument spine", "time": "10 min" },
+        { "platform": "Community server", "what": "Post the two thumbnail options for Saturday and ask which one and why", "time": "5 min" }
+      ]
+    },
+    {
+      "day": "Fri",
+      "total": "50 min",
+      "actions": [
+        { "platform": "YouTube long-form", "what": "Upload as scheduled for Saturday morning: title, first two description lines, chapters, corrected captions, end screen, thumbnail", "time": "30 min" },
+        { "platform": "YouTube long-form", "what": "Write Saturday's pinned comment and park it in a note so you are not writing it live", "time": "5 min" },
+        { "platform": "Second satellite", "what": "Batch the week's pins or reels from stills, scheduled out", "time": "15 min" }
+      ]
+    },
+    {
+      "day": "Sat",
+      "total": "80 min",
+      "actions": [
+        { "platform": "YouTube long-form", "what": "Video goes live at your fixed hour; paste the pinned comment within 5 minutes", "time": "10 min" },
+        { "platform": "YouTube long-form", "what": "Sit with the video for the first hour and reply to every single comment", "time": "60 min" },
+        { "platform": "Both satellites", "what": "Post one line on each that stands alone and mentions the full version at the end, written this morning not improvised", "time": "10 min" }
+      ]
+    },
+    {
+      "day": "Sun",
+      "total": "30 min",
+      "actions": [
+        { "platform": "YouTube Shorts", "what": "Schedule short 3 for Monday and confirm the week's queue actually posted", "time": "15 min" },
+        { "platform": "YouTube long-form", "what": "Comment sweep, then close analytics for the day", "time": "10 min" },
+        { "platform": "Your notes", "what": "Write next week's title and sketch its thumbnail on paper", "time": "5 min" }
+      ]
+    }
+  ],
+  "launchDay": {
+    "intro": "Publish day is the one day distribution earns its keep, and the whole thing takes about 80 minutes if you prepared on Friday. Everything on this timeline is written in advance except the comment replies. The single most valuable hour is the first one after publish, and you spend it answering people, not refreshing a graph. T+0 is the moment your video goes public.",
+    "timeline": [
+      {
+        "when": "T-24h",
+        "do": "Upload as scheduled or private with the final title, first two description lines, chapters from 0:00, corrected captions, end screen, and thumbnail. Then walk away.",
+        "why": "Processing to full resolution and the high-quality thumbnail take time. A video that goes live still serving a low-resolution version wastes its first hour of impressions on a bad first impression."
+      },
+      {
+        "when": "T-2h",
+        "do": "Open the scheduled video on your phone and check three things: whether the title truncates, whether the thumbnail reads at small size next to other videos, and whether the first two description lines make sense alone.",
+        "why": "Almost everyone will meet this video on a phone screen at the size of a postage stamp. Checking on a monitor tells you nothing about that."
+      },
+      {
+        "when": "T-30m",
+        "do": "Write the pinned comment and both satellite posts into a note file now, finished, so nothing gets improvised later.",
+        "why": "Anything you plan to write in the excitement of publishing gets written badly. A pinned comment asking a specific question sets the tone of the whole comment section, so it deserves 10 calm minutes."
+      },
+      {
+        "when": "T+0",
+        "do": "Video goes public at your fixed hour. Paste the pinned comment within 5 minutes and pin it.",
+        "why": "The first comments shape what everyone else writes. If yours asks a specific question, you get specific answers instead of a section full of emoji."
+      },
+      {
+        "when": "T+15m",
+        "do": "Post to both satellites, each written to stand alone and useful even to someone who never clicks. Do not write that a new video is up.",
+        "why": "An announcement gives the reader nothing, so they scroll. A useful line earns the click as a side effect, which is the only way cross-promotion works without begging."
+      },
+      {
+        "when": "T+1h",
+        "do": "Reply to every comment, in full sentences, in the language of the video. Turn any question you cannot answer briefly into a note for a future video.",
+        "why": "Early replies visibly make the section a place worth participating in, and the questions people ask in hour one are the most reliable source of your next five titles."
+      },
+      {
+        "when": "T+3h",
+        "do": "Close analytics and stop refreshing. Do something else with your evening.",
+        "why": "The first three hours predict very little for a small channel, and watching the number arrive slowly is the fastest way to feel bad about work that is going fine. Check again tomorrow."
+      },
+      {
+        "when": "Day 2",
+        "do": "Send the newsletter: the one useful thing, one link to the video, one line about what is next.",
+        "why": "The list is the only audience you own, and a send the day after publish catches people who never saw the video surface anywhere."
+      },
+      {
+        "when": "Day 3 to 4",
+        "do": "Compare click-through rate against your last 10 videos. If impressions are healthy and click-through is clearly below your own average while the title still reads well, swap the thumbnail once and change nothing else.",
+        "why": "Changing the title and the thumbnail together teaches you nothing about which one was the problem. One change, one lesson."
+      },
+      {
+        "when": "Day 7",
+        "do": "Write down the timestamp of the first big retention drop and one specific change for the next video. Then stop looking at this video.",
+        "why": "One fix per video compounds across ten videos. Five simultaneous fixes are indistinguishable from luck, and rewatching a published video for the eighth time is not work."
+      }
+    ]
+  },
+  "crossPromo": [
+    "Make every satellite post complete on its own. Give away the useful 30 seconds in full, and mention that a longer version exists at the end. A post that withholds the value to force a click gets skipped, and a post that delivers it earns the click as a side effect.",
+    "Never post the words new video is up with a link and nothing else. Post the thing the video taught you, in one or two sentences, then name the video by its actual title.",
+    "Point every road at the destination, never sideways. A satellite post sends people to a video or to your email list. It never sends people to another satellite, because that is motion without progress.",
+    "Move people to email with a specific artifact rather than a promise: the parts list, the checklist, the template you used on screen. Say it once at the moment in the video where you use the thing, and put it in the first two description lines.",
+    "Use the pinned comment as your one link surface on every video and every short. One link, named plainly, so nobody hunts through a description for it.",
+    "Ask for the subscribe once, after you have delivered something, and make it specific: say what the next video is and when it lands. A generic mid-roll subscribe request before you have paid anything is the ask people resent.",
+    "Answer questions where they are asked, in full, without linking. The profile click reliably follows a good answer, and it never follows a redirect.",
+    "When someone asks a question your video already answers, answer it again in two sentences and then name the video. Making them go look it up costs you the person."
+  ],
+  "automation": [
+    {
+      "job": "Scheduling shorts and satellite posts",
+      "approach": "Batch on Sunday in one 45-minute session using each platform's own scheduler, or one scheduling tool if it genuinely supports every platform you use. Queue the whole week at once.",
+      "caution": "Never put comment replies in a queue. The first three hours after publish need a person, and a scheduled reply is visible to everyone as exactly what it is."
+    },
+    {
+      "job": "Cutting vertical clips from long-form",
+      "approach": "Search the transcript for self-contained passages of 30 to 45 seconds, then crop and caption in your editor using a saved template so every clip looks like yours.",
+      "caution": "Automatic clip finders pick moments by loudness and gesture, not by whether the clip makes sense with no setup. Watch the first 2 seconds of every clip yourself before it goes out."
+    },
+    {
+      "job": "Captions and transcripts",
+      "approach": "Auto-generate, then run a find-and-replace list of your recurring product names and jargon. About 10 minutes per video once the list exists.",
+      "caution": "Never publish uncorrected auto-captions on a technical channel. Wrong terminology reads as carelessness and it undermines the search value of the exact words you were trying to rank for."
+    },
+    {
+      "job": "Cross-posting the same clip everywhere",
+      "approach": "Export one clean 9:16 master with burned-in captions and no platform watermark, then upload it by hand to each destination with a different first line of text.",
+      "caution": "App-to-app auto-posting frequently carries a watermark, the wrong aspect ratio, or a truncated caption. Open the first frame of every upload on a phone before you consider it posted."
+    },
+    {
+      "job": "Sending the newsletter",
+      "approach": "One saved template with three blocks: the one useful thing, the one link, the one line about what is next. Filling slots takes 30 minutes; a blank page takes two hours.",
+      "caution": "Do not wire up an automatic feed-to-email that dumps your video title into an inbox. A bare notification trains people not to open, and open rates decay from that quickly in a directional sense."
+    },
+    {
+      "job": "Tracking what actually worked",
+      "approach": "One spreadsheet, one row per video: date, title, thumbnail version, click-through rate, average percentage viewed, subscribers gained, which satellites you used.",
+      "caution": "Do not add more columns than you will genuinely fill every week. An abandoned tracker is worse than no tracker, because you will trust its half-filled rows later."
+    },
+    {
+      "job": "Capturing ideas",
+      "approach": "One note file. Every question from comments, DMs, replies, and forum threads becomes one line, in the asker's own words. Review it when you plan the next batch.",
+      "caution": "Do not automate a dump of every comment into it. The value is that you chose each line, and a file of 4000 auto-imported comments never gets opened."
+    },
+    {
+      "job": "Reviving evergreen clips",
+      "approach": "After 90 days, re-cut a clip that performed well with a different hook and a different first frame, and post it again.",
+      "caution": "Re-cut rather than reuploading the identical file, and never repost inside the same month. Reposting the same file quickly reads as spam to both the audience and the feed."
+    }
+  ],
+  "antipatterns": [
+    {
+      "antipattern": "Opening five accounts in launch week",
+      "why": "Each one needs feeding to compound, and five feeds get 20 percent of the effort each. You will feed all five badly for about six weeks, watch none of them move, and quit all five in the same afternoon. Meanwhile the long-form cadence slipped because that is where the hours came from.",
+      "instead": "Home plus at most two satellites, chosen with the picker. If you want to protect the handles, register them, log out, and delete the apps from your phone."
+    },
+    {
+      "antipattern": "Pushing the same text and the same file to every platform with one button",
+      "why": "Every feed truncates at a different point, crops to a different ratio, and rewards a different opening line. Identical posts read as automated, and they perform worst on the platform you cared most about.",
+      "instead": "One master asset, three exports, three different first lines. Ten minutes of hand-fitting per video is the whole difference."
+    },
+    {
+      "antipattern": "Announcing with new video is up, link below",
+      "why": "It gives the reader nothing to read, so they scroll past. You spent 12 hours making something and 4 seconds telling people why it matters, and the ratio is visible.",
+      "instead": "Post the most useful 30 seconds of the video as text or as a clip, complete and useful on its own, and name the full version at the end."
+    },
+    {
+      "antipattern": "Filming shorts as separate productions before your long-form cadence is stable",
+      "why": "Shorts feel productive because they publish fast, and they cost the exact hours your home platform needed. A channel with five shorts a week and a missed upload is going backwards.",
+      "instead": "For the first 90 days, every single short is a cut from a video that already exists. Revisit only after eight weeks of unbroken cadence."
+    },
+    {
+      "antipattern": "Chasing whatever platform someone told you is exploding right now",
+      "why": "Starting over on a new feed resets the only asset you have, which is a group of people who know what you make. The thread that told you to move was written by someone with different footage, a different niche, and no idea about your week.",
+      "instead": "Your two satellites are written on a sticky note with a date. You revisit that decision on the date plus 90 days, not on the day you read something exciting."
+    },
+    {
+      "antipattern": "Deleting or reuploading a video that underperformed in 48 hours",
+      "why": "You throw away accumulating watch history and search position, and 48 hours is far too short a window to judge anything on a small channel. Videos routinely find their audience weeks later.",
+      "instead": "Leave it up. Between day 7 and day 14, if impressions are fine and click-through is low while the title still reads well, swap the thumbnail once and leave everything else alone."
+    },
+    {
+      "antipattern": "Building a community server before there is demand for one",
+      "why": "An empty room signals a dead channel to the exact people you invited, and moderating it eats hours weekly that the video needed. The people who would fill it do not exist yet.",
+      "instead": "Use the pinned comment as your community until people actually ask where they can talk to you. Then open five channels, not twenty."
+    },
+    {
+      "antipattern": "Measuring satellite follower counts",
+      "why": "Satellite followers are not your audience, they are a road. A satellite with a small following that sends forty people to a video every week is doing its job, and one with ten times the following that sends nobody is decoration.",
+      "instead": "Track profile clicks, referral sessions, and email signups. At 90 days, kill any satellite that produced none of the three and hand the hours back to the video."
+    }
+  ]
+}

@@ -1,0 +1,1326 @@
+{
+  "weeks": [
+    {
+      "week": 31,
+      "phase": "Scale",
+      "theme": "Data deep dive: cohort your library and find patterns",
+      "goal": "Stop guessing which video worked and why. You have enough published videos now that real patterns exist, so this week you pull them into one sheet, cohort them so the comparisons are fair, and finish with a written verdict that decides what weeks 32 to 39 actually get made.",
+      "milestone": "A library sheet exists with one row per published long video, every video older than 28 days fully scored, four cohort cuts run, a one-page verdict naming three findings, three bets and one thing you stop making, and next week is de-risked because your editor already has footage.",
+      "kpi": "Median 28-day views, median CTR and median average view duration per cohort, plus views per production hour. Directional only: a cohort with fewer than three videos is a hint, not a finding.",
+      "watchOut": "Comparing videos of different ages, or letting one lucky video set the average. Use medians, compare only at 28 days, and refuse to conclude anything from a cohort of one - that is how people kill the format that was quietly working.",
+      "days": [
+        {
+          "day": 211,
+          "dow": "Mon",
+          "title": "Build the library sheet: one row per video, fifteen columns, typed by hand",
+          "focus": "Build",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Open your analytics and build a sheet with one row per published long video and these columns: publish date, days since publish, title, length, format tag, topic tag, intent (search, browse or suggested), impressions, CTR, views at 28 days, average view duration, average percentage viewed, subs gained, comments, production hours. Type the numbers in by hand rather than glancing at the dashboard - typing is what makes you notice them.",
+              "m": 30
+            },
+            {
+              "t": "Fill in every video published more than 28 days ago. For anything younger, write pending in the 28-day column and leave the row alone. Half-aged videos contaminate every comparison you are about to make.",
+              "m": 25
+            },
+            {
+              "t": "Write your tag lists first and keep them closed: a maximum of six format tags and eight topic tags. If you invent tags as you go, every video lands in a cohort of one and nothing can be compared.",
+              "m": 20
+            },
+            {
+              "t": "Fill the production-hours column using the pipeline map with real minutes you built on Day 190 and your own timing habit from Day 42. Where you never logged it, estimate honestly and mark the cell as an estimate so you do not later treat a guess as a measurement.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Pull video-level analytics for the last 12 months into the sheet rather than reading it off the dashboard summary"
+            }
+          ],
+          "lever": "Your library only becomes evidence when it is one table. Twenty-five separate analytics pages is memory, and memory keeps whichever video hurt your feelings most.",
+          "deliverable": "A library sheet with one row per long video, fifteen columns, and every video older than 28 days fully scored"
+        },
+        {
+          "day": 212,
+          "dow": "Tue",
+          "title": "Cohort by format and by intent, then compare medians instead of averages",
+          "focus": "Analyze",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Group rows by format tag and compute the median 28-day views, median CTR and median average view duration for each format. Use the median, not the average - one breakout video makes a mediocre format look like your best idea.",
+              "m": 30
+            },
+            {
+              "t": "Re-cohort by intent: search videos, browse videos, and videos that mostly arrived through suggested or the shorts feed. Compare the same three medians. These are different jobs with different maturity curves, and search videos will look worse than they are at 28 days.",
+              "m": 25
+            },
+            {
+              "t": "Write the two sentences the table forces out of you: the cohort with the highest median is X, and the cohort I make most often is Y. When X and Y differ, you have found this quarter's single biggest lever and it costs you nothing but a change of habit.",
+              "m": 25
+            },
+            {
+              "t": "Add a column marking any cohort with fewer than three videos as UNPROVEN. You are allowed to be curious about those; you are not allowed to rebuild your calendar around them.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Medians over averages, cohorts over anecdotes. One breakout does not make a format - three videos with the same shape and similar results does.",
+          "deliverable": "Median views, CTR and AVD per format cohort and per intent cohort, with unproven cohorts flagged"
+        },
+        {
+          "day": 213,
+          "dow": "Wed",
+          "title": "Plot CTR against retention and name every video's failure mode",
+          "focus": "Analyze",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Draw four quadrants on paper with CTR on one axis and average view duration on the other, using your own library median as each dividing line rather than somebody else's benchmark. Place every video by name.",
+              "m": 30
+            },
+            {
+              "t": "Name what each quadrant means in your own words, then write the verdict into a new column: PACKAGING for high click and low watch, CONTENT for low click and high watch on a topic that clearly had demand, DEMAND for low on both, and WORKING for the top-right. Every video gets exactly one word.",
+              "m": 30
+            },
+            {
+              "t": "Pull out the videos marked CONTENT - good watch time, poor clicks. These are the highest-return work in your entire library because the hard part is already done. Copy their titles into a revival list; week 35 repackages them.",
+              "m": 25
+            },
+            {
+              "t": "Cross-check the quadrant map against the five recurring retention causes you named on Day 148. If the same cause shows up in most of your low-watch videos, that single fix pays out across everything you make from here.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "CTR and retention diagnose different diseases. Treating a packaging failure by rewriting your scripts is the most common wasted month in this whole business.",
+          "deliverable": "A four-quadrant map of the whole library, a one-word failure mode per video, and a named revival list for week 35"
+        },
+        {
+          "day": 214,
+          "dow": "Thu",
+          "title": "Mine your own titles and thumbnails for what actually earned the clicks",
+          "focus": "Package",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Tag every title in the sheet with the formula it used, drawing on the swipe file from Day 22 and the packaging rules you wrote on Day 28. Then compare median CTR by formula. Your own channel will disagree with your swipe file on at least one formula, and your channel wins that argument.",
+              "m": 30
+            },
+            {
+              "t": "Grid every thumbnail the way you did on Day 106, but sort the grid by CTR rather than by date this time. Write down the three visual traits shared by your top six and the three shared by your bottom six.",
+              "m": 25
+            },
+            {
+              "t": "Check the confound before you believe any of it: are your highest-CTR thumbnails also your strongest topics? If they are, you have found a topic effect dressed as a thumbnail effect. Note it and stop yourself redesigning a system that was never the problem.",
+              "m": 20
+            },
+            {
+              "t": "Write the four packaging rules your own data actually supports, and delete any rule in your Day 28 list that your library now contradicts. Keep the deleted ones visible with a line through them so you remember what you used to believe.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "General packaging advice gets you to average. A CTR-sorted grid of your own thumbnails is the only document that tells you what works on your face, your topics and your audience.",
+          "deliverable": "Median CTR by title formula, a CTR-sorted thumbnail grid with six named traits, and four rewritten packaging rules"
+        },
+        {
+          "day": 215,
+          "dow": "Fri",
+          "title": "Views per production hour: find the format that is quietly bankrupting you",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Add a column dividing 28-day views by production hours and sort it descending. This is the only number in the sheet that respects the fact that you have a day job and a finite number of evenings.",
+              "m": 25
+            },
+            {
+              "t": "Run the same calculation on your shorts using the scoreboard you built on Day 155, then convert both to hours per thousand views so long videos and verticals can actually be compared on the same line.",
+              "m": 30
+            },
+            {
+              "t": "Find the worst offender - the format with the lowest views per hour that you keep making anyway - and write the honest reason you keep making it. Sometimes the answer is that you enjoy it, which is a legitimate reason to keep one and a terrible reason to keep three.",
+              "m": 20
+            },
+            {
+              "t": "Set the effort budget for the rest of the quarter in writing: hours per long video, hours per short, and the one format you are allowed to overspend on. You will need this number on Day 218 when the 10x video asks for a fortnight.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "A format that wins on views and loses on hours will eat your year without ever looking like a mistake. Views per production hour is the metric of people who have to be at work in the morning.",
+          "deliverable": "A views-per-production-hour ranking across long videos and shorts, plus a written effort budget for the quarter"
+        },
+        {
+          "day": 216,
+          "dow": "Sat",
+          "title": "Publish the last bank video, then shoot the episode your editor will cut",
+          "focus": "Publish",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Publish the fourth and final episode from the week 27 batch. Metadata from the template, thumbnail already made, 25 minutes on a timer. The bank is now empty and you should feel that, because it is the reason for the next task.",
+              "m": 25
+            },
+            {
+              "t": "Outline a comment-driven episode from the slate you locked on Day 203, using the comment buckets you tagged on Day 120 as the questions. Bullets, not a script - this is the one format in your series that works better loose than written.",
+              "m": 15
+            },
+            {
+              "t": "Shoot it in one pass inside the series furniture you built on Day 199 so it still reads as an episode rather than a filler upload. You have the setup drill and the templates now; this is what they were for.",
+              "m": 50
+            },
+            {
+              "t": "Ingest, back up, and send your editor the footage with the brief from Day 205 and a Friday deadline. Next Saturday you are shooting a 10x video, and the upload that week should not depend on you at all.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the final batch episode with template metadata and a pinned comment asking one specific question"
+            },
+            {
+              "p": "Community",
+              "a": "Post one line about the analysis week itself - the work behind a channel is more interesting to people than you think"
+            }
+          ],
+          "lever": "This is what the batch and the editor were both for. A bank buys you an analysis week, and a briefed editor buys you the week after it - neither is a luxury, they are what make a big video possible with a day job.",
+          "deliverable": "The last bank video published, a comment-driven episode shot, and the footage plus brief in your editor's hands with a Friday deadline"
+        },
+        {
+          "day": 217,
+          "dow": "Sun",
+          "title": "Light day: write the one-page verdict that decides the next eight weeks",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            {
+              "t": "Write three findings in one sentence each, and after each one list the row numbers from the sheet that support it. A finding with no rows behind it is an opinion, and opinions do not get to set your calendar.",
+              "m": 15
+            },
+            {
+              "t": "Write three bets for weeks 32 to 39 and one thing you stop making entirely. The stop matters most: your evenings are already full, so something has to leave before the 10x video can fit.",
+              "m": 15
+            },
+            {
+              "t": "Choose the single idea with the highest ceiling out of your three bets and write it at the top of tomorrow's page. Week 32 spends a fortnight on it, and you want that choice made now while the evidence is still open in front of you rather than at 8am on a Monday.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "The point of a data week is one page of decisions, not forty tabs of insight. If the week does not change what you make next, it was entertainment.",
+          "deliverable": "A one-page verdict: three evidenced findings, three bets, one format killed, and the 10x candidate named"
+        }
+      ]
+    },
+    {
+      "week": 32,
+      "phase": "Scale",
+      "theme": "The 10x video: two weeks on one banger",
+      "goal": "Spend two weeks of production time on one video instead of two videos of one week each. The point is not more polish - it is a bigger idea, a real demonstration and a payoff you could never afford on a normal week. This week builds and shoots it; week 33 finishes and launches it.",
+      "milestone": "The 10x video is fully shot with its demonstration safely in the can and backed up twice, packaged with a title and thumbnail you would click in a row of much larger channels, and this week's publish slot was covered by your editor's cut in 30 minutes.",
+      "kpi": "This week you measure effort, not results: hours spent against the 14-hour cap, and shots captured against the shot list. The video's own numbers get read at 28 days, on a date you write down before you shoot.",
+      "watchOut": "Multiplying the wrong axis. Two extra weeks of editing on an ordinary idea is not a 10x video, it is an expensive ordinary video. If you cannot say in one sentence what will be on screen that has never been on your channel, change the idea before you spend a fortnight on it.",
+      "days": [
+        {
+          "day": 218,
+          "dow": "Mon",
+          "title": "Pick the 10x idea by ceiling rather than comfort and write the two-week brief",
+          "focus": "Research",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Take the 10x candidate from yesterday's verdict on Day 217 plus two rivals from the idea bank. For each, write the ceiling in one line: who would send this to somebody who has never heard of you. Comfort ideas have low ceilings, which is precisely why they feel safe.",
+              "m": 25
+            },
+            {
+              "t": "Run the one-sentence test: this video contains X, and X has never been on my channel. If your X is a better script or more research, you do not have a 10x video. Valid answers are a demonstration, an experiment with a real result, access nobody else has, a build, a data set you produced yourself, or a place nobody films.",
+              "m": 25
+            },
+            {
+              "t": "Write the two-week brief on one page: the promise, the thing that will be on screen, the payoff moment, three segments, the most likely way it fails, and a hard cap of 14 total hours. Put the cap in your calendar as a number you will genuinely check on Day 221.",
+              "m": 25
+            },
+            {
+              "t": "Arrange the cadence cover: confirm with your editor that the cut from Day 216 lands by Friday, and get its thumbnail and metadata ready now so Saturday costs you 30 minutes rather than a whole evening.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "A 10x video is ten times bigger on one axis - what is on screen - and normal on all the others. Doubling effort inside your existing format usually buys nothing a viewer can see.",
+          "deliverable": "A one-page two-week brief for the 10x video with the on-screen X named, the failure mode written, and a 14-hour cap"
+        },
+        {
+          "day": 219,
+          "dow": "Tue",
+          "title": "Package above your own standard: 25 titles, three strategies, one row test",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Write 25 titles in one sitting without judging any of them, then cut to five, then to two. On a normal week you write ten. The extra fifteen exist because this video has to survive in a row next to channels far bigger than yours.",
+              "m": 30
+            },
+            {
+              "t": "Build three thumbnail concepts that are strategically different rather than three colour variants of one layout: the payoff object, the human reaction, and the before-and-after. Sketch each on paper first so you are choosing an idea, not a font.",
+              "m": 25
+            },
+            {
+              "t": "Run the row test properly. Mock up a row with your three concepts beside four real thumbnails from channels ten times your size in your lane, shrink it to phone size, and show a human for three seconds. Keep the one they can describe back to you afterwards.",
+              "m": 25
+            },
+            {
+              "t": "Pre-register the win condition and the kill switch in writing: what result at 28 days means make more of these, what result means this was a one-off, and an explicit promise that you will not judge it at 48 hours. Sign it with today's date.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Package before you shoot on a big video, because packaging is the only step that is allowed to tell you to stop. Discovering on day nine that nobody would click it is the most expensive lesson in this format.",
+          "deliverable": "Two finalist titles, one winning thumbnail concept survived the row test, and a signed pre-registered win condition"
+        },
+        {
+          "day": 220,
+          "dow": "Wed",
+          "title": "Build the beat sheet so something visibly happens every 90 seconds",
+          "focus": "Script",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Write the payoff schedule before the script: mark the clock positions where something visibly happens - the reveal, the failure, the result, the turn. If any gap between events runs longer than 90 seconds, either the video is too long or the idea is too thin, and both are cheaper to fix today.",
+              "m": 30
+            },
+            {
+              "t": "Script the demonstration segment in shot-level detail: what the camera sees, what you say over it, and what you do if it does not work. This segment is the video. Everything else is framing for it.",
+              "m": 30
+            },
+            {
+              "t": "Write the opening against the hook patterns you transcribed on Day 99, but show the payoff itself within the first 15 seconds. The bigger the video, the earlier the proof has to arrive - people do not grant patience to strangers.",
+              "m": 25
+            },
+            {
+              "t": "Read the whole thing aloud with a timer running and cut any segment that exists only to explain another segment. Explaining an explanation is how a 12-minute video becomes 19.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Length is earned by events, not by information. A 90-second gap with nothing happening is exactly where a big video quietly turns into a long one.",
+          "deliverable": "A beat sheet with clocked payoff moments, a shot-level demonstration script, and a timed read of the full script"
+        },
+        {
+          "day": 221,
+          "dow": "Thu",
+          "title": "Production design: build, source and stage the thing that makes it 10x",
+          "focus": "Build",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Build or source the on-screen element: the prop, the rig, the data visual, the location permission, the second camera angle. Do it today so that shoot day is execution rather than invention, which is what separates ambitious from chaotic.",
+              "m": 30
+            },
+            {
+              "t": "Rehearse the demonstration off camera, all the way through. Whatever is going to fail will fail now, for free, instead of in take four with the lights on and your evening running out.",
+              "m": 25
+            },
+            {
+              "t": "Write the shot list as a checklist with a tick box per shot, including two safety shots you would regret not having: a wide that proves the whole setup is real, and the payoff captured a second way from another angle.",
+              "m": 20
+            },
+            {
+              "t": "Lay out the set, charge every battery, format the cards, and add up the hours you have spent so far against the 14-hour cap from Day 218. If you are already at seven, the edit is going to have to be disciplined and you should know that now.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "On a big video the gap between amateur and impressive is pre-production, not talent. What you stage on Thursday is the only thing the camera can see on Friday.",
+          "deliverable": "The on-screen element built or sourced, the demonstration rehearsed off camera, and a ticked shot list with two safety shots"
+        },
+        {
+          "day": 222,
+          "dow": "Fri",
+          "title": "Shoot the demonstration first, while the batteries and your nerve are full",
+          "focus": "Record",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Set up and shoot a two-minute test: framing, exposure, audio levels, and one full run of the demonstration's opening move. Watch it back on a real screen before you commit to anything.",
+              "m": 20
+            },
+            {
+              "t": "Shoot the demonstration. Cover it three ways: the wide that proves it is unfaked, the close on the moment itself, and your live reaction as it happens. Do not stop for small mistakes - keep rolling and call out the timecode so the edit can find it.",
+              "m": 45
+            },
+            {
+              "t": "Shoot the payoff and the aftermath, including the version where it does not work. Honest failure footage is frequently the most watched part of a video like this, and you cannot fake having filmed it.",
+              "m": 30
+            },
+            {
+              "t": "Back both cards up to two locations before you strike a single light. Losing the demonstration is not a reshoot, it is the end of the fortnight.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Shoot the irreplaceable thing first. A talking head can be reshot any evening for the next ten years; the demonstration happens once.",
+          "deliverable": "The demonstration, the payoff and the failure version all captured and backed up to two locations"
+        },
+        {
+          "day": 223,
+          "dow": "Sat",
+          "title": "Publish your editor's first cut in 30 minutes, then shoot the A-roll and every insert",
+          "focus": "Record",
+          "minutes": 115,
+          "tasks": [
+            {
+              "t": "Watch your editor's delivered cut against the style bible from Day 205 and the checklist from Day 193. Give a maximum of five notes, fix only what is structural, and publish. The entire point of paying somebody is that you stop re-editing their work into yours.",
+              "m": 30
+            },
+            {
+              "t": "Shoot the A-roll narration in beat-sheet order, now that you know what actually happened yesterday. Narration recorded after the demonstration points at real events instead of hedging around hoped-for ones, and you can hear the difference immediately.",
+              "m": 35
+            },
+            {
+              "t": "Shoot the opening five different ways the way you did on Day 101: cold open on the payoff, question, stakes, in-motion, and one that starts mid-sentence. The hook of a two-week video is worth this half hour on its own.",
+              "m": 30
+            },
+            {
+              "t": "Shoot every insert left on the checklist, then the thumbnail frames - the payoff object and your genuine reaction, both against a clean background so Day 228 has options rather than a rescue job.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the editor-cut episode with prepared metadata and a pinned comment - 30 minutes total"
+            },
+            {
+              "p": "Community",
+              "a": "Post one still from yesterday's demonstration shoot with no explanation at all"
+            }
+          ],
+          "lever": "The first cut an editor returns is never quite yours, and five notes is the discipline that keeps them. Re-editing it yourself costs the exact hours you paid to get back.",
+          "deliverable": "The editor-cut episode published, all A-roll shot, five alternative openings, every insert and both thumbnail frames captured"
+        },
+        {
+          "day": 224,
+          "dow": "Sun",
+          "title": "Light day: ingest, back up, and say out loud whether the footage keeps the promise",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            {
+              "t": "Ingest and rename to your file convention, then actually open the second backup to check it plays. Do not start editing. The temptation on a big video is to begin cutting at 9pm on a Sunday and lose the energy you need for the whole of next week.",
+              "m": 15
+            },
+            {
+              "t": "Watch the selects at double speed and mark exactly three timecodes: the best ten seconds in the whole shoot, the moment the payoff lands, and the weakest segment you will have to solve in the edit.",
+              "m": 15
+            },
+            {
+              "t": "Write one honest paragraph answering whether the footage keeps the promise the title made. If it does not, decide now whether the fix is a pickup shot on Tuesday or a change of title. Both are cheap today and both are expensive on Friday.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "The most expensive edit in the world is the one spent hiding a shoot that did not work. Say it out loud on Sunday, while both of the fixes are still cheap.",
+          "deliverable": "Footage ingested and verified on two drives, three marked timecodes, and one honest written paragraph about the promise"
+        }
+      ]
+    },
+    {
+      "week": 33,
+      "phase": "Scale",
+      "theme": "Live and community: streams, posts, polls",
+      "goal": "Finish and launch the 10x video, and use the launch to build the two audience habits that do not depend on the algorithm at all: a community posting rhythm you can actually keep, and a live stream you can run without panic.",
+      "milestone": "The 10x video is published and you ran a 45-minute live stream from a written run of show, with a community calendar of four recurring post types scheduled three weeks out.",
+      "kpi": "Peak concurrent viewers, average watch time on the stream, and chat messages per ten minutes. Your first numbers will be small and that is normal - the comparison that matters is your next stream, not somebody else's. On the video, watch first-day impressions rather than views.",
+      "watchOut": "Treating the stream as a broadcast. A stream where you answer nobody by name is just a worse video, and the ability to say a person's name out loud is the entire reason to be live. Second risk: scheduling the stream when you are already wrung out from the launch - a flat host is worse than no stream.",
+      "days": [
+        {
+          "day": 225,
+          "dow": "Mon",
+          "title": "Build the community calendar: four recurring post types, twelve posts scheduled",
+          "focus": "Build",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Define four post types you can repeat forever: a question you genuinely want answered, a behind-the-scenes still from the shoot, a poll with two real options, and a one-line lesson pulled from your comments. Write one finished example of each so the format is proven rather than theoretical.",
+              "m": 30
+            },
+            {
+              "t": "Schedule three weeks of them - twelve posts on a fixed rhythm - using the comment buckets you tagged on Day 120 as raw material for the questions. Scheduling in blocks is what stops the community tab from going quiet the moment a week gets busy.",
+              "m": 25
+            },
+            {
+              "t": "Post today's poll and make it decide something real: two options that shape a segment of a future video, so the answers change what you make rather than harvesting a vote you will ignore.",
+              "m": 20
+            },
+            {
+              "t": "Write the reply rule and stick it above your desk: every reply on a community post gets answered within 24 hours for the first week, then triaged. Unanswered replies teach people that posting there is shouting into a wall.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "Community",
+              "a": "Post the two-option poll that decides a segment of a future video, and reply to every response today"
+            },
+            {
+              "p": "Community",
+              "a": "Schedule twelve posts across the next three weeks in the four defined types"
+            }
+          ],
+          "lever": "The community tab is the only place you can talk to your audience without spending a week making a video, and its entire value sits in whether you reply.",
+          "deliverable": "Four defined post types with worked examples, twelve posts scheduled across three weeks, and a live poll running"
+        },
+        {
+          "day": 226,
+          "dow": "Tue",
+          "title": "Assemble the 10x video around the payoff rather than the chronology",
+          "focus": "Edit",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Build the radio edit from the narration first, then lay the demonstration footage against it. Cut it in whatever order makes the strongest video, which is almost never the order in which things happened.",
+              "m": 35
+            },
+            {
+              "t": "Protect the payoff. Watch the two minutes leading into it three times and remove anything that leaks the result early: a stray reaction, a visible outcome in the corner of a wide shot, a line of narration that gives the ending away in passing.",
+              "m": 35
+            },
+            {
+              "t": "Cut the first 30 seconds using the best of the five openings you shot on Day 223, then watch it on your phone with the sound off to check that the payoff still reads visually. If it does not, you are relying on your voice to sell a video people meet on mute.",
+              "m": 20
+            },
+            {
+              "t": "Log the running edit hours against the 14-hour cap from Day 218. If you are already at eleven, decide right now what gets dropped instead of discovering it in a panic on Friday night.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Chronology is a habit, not a structure. The only order worth cutting to is the one that keeps the question open longest.",
+          "deliverable": "A full assembly of the 10x video with the payoff protected and the opening cut from the strongest of five takes"
+        },
+        {
+          "day": 227,
+          "dow": "Wed",
+          "title": "Retention pass and sound design so the big moments actually feel big",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Run the retention pass against the five recurring causes you named on Day 148: cut the dead sentences, tighten every transition, and remove the two segments you personally love that do not serve the payoff. Those two are always the hardest and always the right call.",
+              "m": 35
+            },
+            {
+              "t": "Do a real sound pass for once: room tone under everything so cuts do not click, a deliberate level drop in the seconds before the payoff so the moment has contrast, and music that stops rather than fades where the demonstration begins.",
+              "m": 30
+            },
+            {
+              "t": "Add the on-screen elements the beat sheet promised - the counter, the label, the diagram, the number. On this video they are structural rather than decorative, because they are how a viewer knows the stakes without being told again.",
+              "m": 20
+            },
+            {
+              "t": "Export a draft and watch it on a phone at arm's length, which is how most of your audience will actually meet it. Note fixes but change nothing today.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Taking the sound away before a big moment does more than adding sound to it. Contrast is what makes payoffs land; more music just makes everything the same size.",
+          "deliverable": "A retention-passed cut with real sound design, on-screen structural elements, and a phone-watched draft with noted fixes"
+        },
+        {
+          "day": 228,
+          "dow": "Thu",
+          "title": "Produce the thumbnail, then run a twelve-minute test stream to find the failures",
+          "focus": "Package",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Produce the winning thumbnail concept from Day 219 properly: the payoff object big enough to read at phone size, at most three words of text, and one final check inside a row of larger channels before you commit.",
+              "m": 30
+            },
+            {
+              "t": "Write the description, chapters and pinned comment, and choose the publish time from your own analytics on when your audience is actually watching rather than from general advice about best times to post.",
+              "m": 25
+            },
+            {
+              "t": "Run a twelve-minute private or unlisted test stream. Check audio level, the light on your face, the delay between speaking and the words landing in chat, and whether your upload holds steady. Watch it back and fix the two worst problems only.",
+              "m": 20
+            },
+            {
+              "t": "Write Saturday's run of show: three segments with clock times, the two questions you open with, and a list of five things you can talk about if the chat is completely silent - which for a first stream it will be for a while.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Run a twelve-minute unlisted test stream and check levels, lighting, chat delay and upload stability"
+            }
+          ],
+          "lever": "Live streams almost never fail because of the host. They fail on a level, a light or a lag that nobody tested. Twelve minutes on Thursday buys a calm Saturday.",
+          "deliverable": "The finished thumbnail and metadata, a test stream watched back with two fixes applied, and a written run of show"
+        },
+        {
+          "day": 229,
+          "dow": "Fri",
+          "title": "Final export, schedule, and build the launch runway on the community tab",
+          "focus": "Publish",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Watch the export end to end without touching the keyboard, write down a maximum of five fixes, apply only those, and export final. On a two-week video the urge to keep polishing is the main thing standing between you and shipping it.",
+              "m": 25
+            },
+            {
+              "t": "Upload, schedule, and run the full pre-flight checklist from Day 44: end screen, cards pointing at two related videos, playlist placement, chapters, and the phone check of your thumbnail sitting on your own channel page.",
+              "m": 25
+            },
+            {
+              "t": "Build the runway with exactly two community posts, spaced: one frame from the payoff with no explanation, and the stream announcement with the exact time in it. Two honest posts, not a week of teasing something nobody is waiting for yet.",
+              "m": 25
+            },
+            {
+              "t": "Cut a 30-second vertical trailer from the payoff for tomorrow and write its first line to work with the sound off. This is the single clip most likely to bring strangers to the video.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "Community",
+              "a": "Post one unexplained frame from the payoff, then later the stream announcement with the exact start time"
+            }
+          ],
+          "lever": "A two-week video deserves a runway, and a runway is two honest posts. Extended teasing of something nobody is waiting for reads as noise, not anticipation.",
+          "deliverable": "The 10x video exported, scheduled and pre-flighted, two runway posts live, and a 30-second vertical trailer ready"
+        },
+        {
+          "day": 230,
+          "dow": "Sat",
+          "title": "Publish the 10x video, then go live for 45 minutes on the run of show",
+          "focus": "Publish",
+          "minutes": 115,
+          "tasks": [
+            {
+              "t": "Publish, then run the first-hour actions: a pinned comment asking one specific question, the vertical trailer posted, and both satellites given their post from the distribution sheet you built on Day 163.",
+              "m": 25
+            },
+            {
+              "t": "Set up for the stream and repeat the two-minute check from Day 228: levels, light, chat window where you can actually see it, and a glass of water within reach. Small things, and every one of them ruins a stream when missing.",
+              "m": 15
+            },
+            {
+              "t": "Go live for 45 minutes and run the three segments on the clock: the story behind the video, questions answered by name, and the one thing you would do differently. Read names out loud. End on time even if it is going well - a stream that stops while it is still good is one people come back for.",
+              "m": 55
+            },
+            {
+              "t": "Reply to video comments for a timed 20 minutes, prioritising the ones asking a real question over the ones paying you a compliment. Then stop, whether or not the queue is empty.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the 10x video, pin a question comment, then go live for 45 minutes on the run of show"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post the 30-second payoff trailer with its first line written for sound off"
+            },
+            {
+              "p": "X",
+              "a": "Post the thesis version of the video from this week's distribution sheet row"
+            }
+          ],
+          "lever": "Say people's names out loud. It is the only thing a live stream can do that a video cannot, and it is the entire reason anybody stays past the first minute.",
+          "deliverable": "The 10x video published with its full first-hour run, and your first 45-minute live stream completed on a run of show"
+        },
+        {
+          "day": 231,
+          "dow": "Sun",
+          "title": "Light day: three numbers, twenty minutes of replies, then genuinely stop",
+          "focus": "Rest",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read exactly three numbers on the video - impressions, CTR and average view duration - and write them down without interpreting them. Two weeks of work makes a 24-hour number feel like a verdict. It is not one, and your real read is booked for day 28.",
+              "m": 15
+            },
+            {
+              "t": "Read the stream's own numbers: peak concurrent, average watch time and chat messages. Pick one cadence - monthly is usually right alongside a day job - and put the next stream in the calendar today, while you still remember how it felt.",
+              "m": 15
+            },
+            {
+              "t": "Answer the last few good comments, close the laptop, and do not open analytics again today. The flat feeling after a big launch is real and refreshing the page is what turns it into a bad week.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The flatness after a big launch is not evidence the video failed. It is what a fortnight of anticipation feels like when it stops, and it usually passes in about two days.",
+          "deliverable": "Three video numbers and three stream numbers logged, the next stream date booked, and an evening genuinely off"
+        }
+      ]
+    },
+    {
+      "week": 34,
+      "phase": "Scale",
+      "theme": "Repurposing machine: one video into twelve assets",
+      "goal": "Turn repurposing from a Saturday chore into a machine: twelve named assets per video, half of them captured while the lights are still on rather than salvaged afterwards, released across ten days instead of dumped in one afternoon.",
+      "milestone": "A twelve-asset spec exists as a reusable checklist inside your project template, this week's video produced all twelve, and they are scheduled across a ten-day release window with the entire run timed.",
+      "kpi": "Minutes per asset and replies per asset. The target is that all twelve cost under 100 minutes in total; any asset costing more than 15 minutes and returning nothing gets cut from the spec on Sunday.",
+      "watchOut": "Making twelve assets that are secretly one asset. Three clips from the same two minutes plus four posts that all say new video out now is one thing wearing twelve costumes. Every row in the spec needs a different job and a different source moment.",
+      "days": [
+        {
+          "day": 232,
+          "dow": "Mon",
+          "title": "Write the twelve-asset spec and attach it to the project template",
+          "focus": "Build",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Name the twelve assets and give each one a job: three verticals (hook clip, standalone lesson, behind the scenes), a thesis post, a numbered breakdown, a still with a caption, a carousel or thread, a community post, an answer post built from your comment section, a newsletter section, a forum or subreddit answer, and a pinned comment with a linked timestamp. Day 163 named eight; these are those eight plus the four that come from the transcript rather than the timeline.",
+              "m": 30
+            },
+            {
+              "t": "For every row write the source type (timestamp, transcript line, still frame, offcut), the length, and the hook rule. A row with no named source is a row you will silently skip at 9pm on a Saturday.",
+              "m": 25
+            },
+            {
+              "t": "Add the spec as a checklist inside the project doc you built on Day 191 so it opens automatically with every new video, instead of living in a document you have to remember exists.",
+              "m": 20
+            },
+            {
+              "t": "Outline this week's video using a proven format from the winning cohort you identified on Day 212. This week's attention belongs to the machine, so the video itself should be a rerun rather than an experiment.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Repurposing dies at two places: the blank page and the hunt for the clip. A spec that names the source of each asset removes both of them at once.",
+          "deliverable": "A twelve-row asset spec with a job, source type, length and hook rule per row, embedded in the project template"
+        },
+        {
+          "day": 233,
+          "dow": "Tue",
+          "title": "Mark twelve harvest points in the script before the camera is ever switched on",
+          "focus": "Package",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Package the video quickly: title, thumbnail concept, description skeleton. Forty minutes of decisions at most, because the format is proven and this is not the week to redesign it.",
+              "m": 25
+            },
+            {
+              "t": "Script it, and mark harvest points in the margin as you write: the quotable line, the demonstration moment, the number, the mistake, the before-and-after, the counter-intuitive claim. Six marks in the script itself is the target.",
+              "m": 25
+            },
+            {
+              "t": "Write the two standalone verticals that will be shot separately rather than clipped out later. A native vertical written for vertical beats a cropped clip most of the time, which is exactly what your own read on Day 161 showed.",
+              "m": 25
+            },
+            {
+              "t": "Fill this week's row on the distribution sheet with the actual text of the four written assets, in advance. Writing them now costs 15 minutes; writing them on Saturday costs 40 and produces worse posts.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "The cheapest repurposing happens before the camera is on. A marked script turns the harvest from a search into a pickup.",
+          "deliverable": "A packaged and scripted video with six marked harvest points, two written native verticals, and four pre-written text assets"
+        },
+        {
+          "day": 234,
+          "dow": "Wed",
+          "title": "Record the video and shoot the repurposing plates in the same setup",
+          "focus": "Record",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Set up, run the five-minute setup drill from Day 12, and shoot the hook twice so the edit has a choice.",
+              "m": 20
+            },
+            {
+              "t": "Record the A-roll straight through, pausing at each marked harvest point to deliver that line once more as a clean standalone take with a beat of silence either side. Ten extra seconds per mark saves you ten minutes of cutting each.",
+              "m": 50
+            },
+            {
+              "t": "Shoot the two native verticals in vertical framing, plus one behind-the-scenes phone clip of the setup itself - the asset people ask for most often and the one that costs the least to make.",
+              "m": 25
+            },
+            {
+              "t": "Shoot the stills: two thumbnail frames, one clean portrait for carousels, one wide of the room. Then back up before you strike anything.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Every asset you capture with the lights already on is nearly free. Every asset you try to extract afterwards costs you an entire evening.",
+          "deliverable": "The long video recorded, six clean standalone harvest takes, two native verticals, a BTS clip and four stills"
+        },
+        {
+          "day": 235,
+          "dow": "Thu",
+          "title": "Assemble the long video, then pull all twelve sources into one named folder",
+          "focus": "Edit",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Assemble and run the retention pass: radio edit, hook, dead-air cull. This is the same loop you have run since Day 38 and you can now do it without deciding anything, which is the whole point of having run it thirty times.",
+              "m": 45
+            },
+            {
+              "t": "Run the assist pipeline you built on Day 207 to generate a transcript of the finished cut, then read it with a highlighter and pull the four best sentences for the written assets. The transcript is the cheapest asset source you own and most people never once open it.",
+              "m": 25
+            },
+            {
+              "t": "Create a folder named after the video and put all twelve sources in it: clips exported at their in and out points, the stills, and the four highlighted lines in a text file. One folder, twelve items, nothing left to hunt for tomorrow.",
+              "m": 20
+            },
+            {
+              "t": "Note the timecode of the single strongest 20 seconds in the video. That clip goes to whichever platform you have least traction on, because the weakest pipe needs your best material rather than your leftovers.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Half your assets live in the transcript. Timeline thinking gives you clips; transcript thinking gives you the sentences that travel without you attached to them.",
+          "deliverable": "A finished assembly, a highlighted transcript, and one folder holding all twelve asset sources"
+        },
+        {
+          "day": 236,
+          "dow": "Fri",
+          "title": "Assembly-line all twelve assets with a clock running on each one",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Batch-cut the three verticals inside the vertical template from Day 118, twelve minutes each on a timer. Same template, same caption style, same export settings - the entire point of batching is that you make zero new decisions.",
+              "m": 40
+            },
+            {
+              "t": "Write the four text assets from the highlighted transcript lines in one sitting, six minutes each, then the community post and the pinned comment. Write each in that platform's own shape using the doctrine you wrote on Day 162.",
+              "m": 30
+            },
+            {
+              "t": "Finish the long video: audio levels, on-screen text, thumbnail production, metadata, and schedule it for tomorrow morning.",
+              "m": 20
+            },
+            {
+              "t": "Log the actual minutes each asset cost in a column beside the spec. Sunday's cut list depends on having real numbers rather than a vague sense that some of this felt like a waste.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Batch by asset type, never by platform. Cutting three verticals back to back is one skill repeated; jumping between a vertical and a thread is two setups and four context switches.",
+          "deliverable": "Twelve finished assets with a logged minute cost each, and the long video finished and scheduled"
+        },
+        {
+          "day": 237,
+          "dow": "Sat",
+          "title": "Publish, then load the twelve assets into a ten-day release window",
+          "focus": "Distribute",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Publish the long video and run the first-hour actions on a timer: pinned comment, playlist placement, end screen check, one community post.",
+              "m": 25
+            },
+            {
+              "t": "Post today's three only - the hook vertical, the thesis post, and the still with its caption. Three, not twelve. The restraint is the machine.",
+              "m": 20
+            },
+            {
+              "t": "Schedule the remaining nine across the next ten days on a fixed rhythm, putting the standalone lesson vertical on your quietest day and the strongest 20 seconds on day three after publish, when the video needs a second push rather than a first.",
+              "m": 30
+            },
+            {
+              "t": "Time the whole run and write the number at the top of the spec. If you beat 100 minutes the machine works; if you did not, the fix is fewer assets rather than faster typing.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the long video, pin the comment, add it to the right playlist journey"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post the hook vertical today and schedule the other two across the ten-day window"
+            },
+            {
+              "p": "X",
+              "a": "Post the thesis version now and queue the numbered breakdown for day three"
+            }
+          ],
+          "lever": "The spacing is the machine. Twelve assets in one day is a dump that trains people to scroll past you; twelve assets over ten days is a presence.",
+          "deliverable": "The video published, three assets live, nine scheduled across ten days, and the total run time recorded"
+        },
+        {
+          "day": 238,
+          "dow": "Sun",
+          "title": "Light day: cost per asset, cut the dead rows, book the next batch day",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Put the minutes column beside the replies and saves column, and find the three assets that cost the most and returned the least. Cut them from the spec now. A nine-asset spec you actually run beats a twelve-asset spec you abandon in October.",
+              "m": 15
+            },
+            {
+              "t": "Write the machine's second version on one page: what gets captured at the shoot, what comes from the transcript, what gets scheduled where, and the maximum total time. This is the page you hand to an editor when you can afford one.",
+              "m": 15
+            },
+            {
+              "t": "Your batch bank ran out on Day 216 and weeks 32 and 33 leaned on your editor to hold the cadence. Book the next batch filming day in the calendar now, the way you did in week 27, before the calendar quietly fills itself with other people's plans.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Every system you build has a version too big to actually run. Cutting the spec down after measuring it is the step that turns a good idea into a habit.",
+          "deliverable": "A trimmed asset spec with three rows killed, a one-page v2 of the machine, and the next batch day in the calendar"
+        }
+      ]
+    },
+    {
+      "week": 35,
+      "phase": "Scale",
+      "theme": "Library refresh: re-package and revive old winners",
+      "goal": "Stop treating publishing as the only way to get views. Your library already contains videos a stranger would happily watch - some are wearing the wrong title, some were made before you knew how, and all of them are cheaper to fix than to replace.",
+      "milestone": "Three old videos are repackaged with a dated swap log, your best early idea is remade and published, playlists are rebuilt as ordered journeys, and the end screens on your ten most-watched videos point at the revived ones.",
+      "kpi": "CTR on each repackaged video across a 14-day window compared against its own previous 14 days - not against each other. Directional: a swap that has done nothing by day 14 has done nothing.",
+      "watchOut": "Changing two things at once. Swap the title and the thumbnail on the same day and you learn nothing while spending your one clean experiment. One variable per video, dated in a log, or do not bother running the test at all.",
+      "days": [
+        {
+          "day": 239,
+          "dow": "Mon",
+          "title": "Build the revival shortlist: repackage, re-cut, or remake",
+          "focus": "Analyze",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Go back to the quadrant map from Day 213 and pull six videos into three buckets: REPACKAGE for the ones people watched but few clicked, RE-CUT for good topics people clicked and then left early, and REMAKE for a genuinely good idea executed before you knew how, usually something from weeks 6 to 13.",
+              "m": 30
+            },
+            {
+              "t": "For each repackage candidate, record its current 14-day CTR, impressions and views as a written baseline. Without a before, an after means nothing, and a screenshot you cannot find in November does not count as a record.",
+              "m": 25
+            },
+            {
+              "t": "Rank the six by the traffic they still receive today. A video pulling thirty views a week is worth repackaging; one pulling zero usually has a demand problem no title can fix, and it belongs in the remake pile or nowhere.",
+              "m": 20
+            },
+            {
+              "t": "Choose the single remake. It should be the video you would be embarrassed for a new subscriber to find in its current state, which is a more useful selection criterion than it sounds.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Old videos are inventory, not history. The ones with strong watch time and weak clicks are the cheapest views you will ever buy, because somebody already did the hard part.",
+          "deliverable": "Six videos sorted into repackage, re-cut and remake, with written CTR baselines and one remake chosen"
+        },
+        {
+          "day": 240,
+          "dow": "Tue",
+          "title": "Repackage three videos at today's standard, one variable each, logged and dated",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Write six titles per video against the four packaging rules your own data supported on Day 214, then pick one each. Titles come first because they are free, instant and completely reversible.",
+              "m": 30
+            },
+            {
+              "t": "Rebuild two thumbnails to today's standard using the visual traits your CTR-sorted grid identified. The gap between your week 8 thumbnails and your week 34 thumbnails is usually the single largest untapped lever in the whole library.",
+              "m": 30
+            },
+            {
+              "t": "Apply the swaps with one variable each: video one gets a new title only, video two gets a new thumbnail only, video three gets both because it is being relaunched rather than tested. Write the date and the exact change in a swap log with an empty column for the day-14 read.",
+              "m": 20
+            },
+            {
+              "t": "Refresh the descriptions and pinned comments on all three so somebody arriving today is not sent to a dead link, an abandoned platform, or a promise you no longer keep.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Apply the three swaps and record the date and exact change for each in the swap log"
+            }
+          ],
+          "lever": "One variable, one date, one measurement window. Everything else is redecorating your channel and calling it strategy.",
+          "deliverable": "Three repackaged videos with one variable changed each, refreshed metadata, and a dated swap log awaiting the day-14 read"
+        },
+        {
+          "day": 241,
+          "dow": "Wed",
+          "title": "Remake your best early idea with everything you have learned since",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Rewrite the old script rather than reading it out again. Keep the idea and the promise, throw away the structure - the open-loop ladder you learned on Day 149 did not exist when you first wrote this.",
+              "m": 20
+            },
+            {
+              "t": "Record the remake in one sitting. You will be dramatically faster than you were on the original, and noticing that speed difference is half the reason this exercise is on the calendar.",
+              "m": 45
+            },
+            {
+              "t": "Shoot the direct comparison: the same opening line delivered the way you deliver it now. This becomes the highest-performing vertical of your week, because improvement is a story people actually want to watch.",
+              "m": 20
+            },
+            {
+              "t": "Shoot the thumbnail frames and back up. The remake gets a thumbnail built to today's standard, not a tidied-up version of the old one, or you have proven nothing.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Remaking your own video is the fastest skills audit that exists. Two hours tells you precisely how much you learned in six months, in a way no analytics screen can.",
+          "deliverable": "The remake recorded, plus a same-line then-and-now comparison shot and fresh thumbnail frames"
+        },
+        {
+          "day": 242,
+          "dow": "Thu",
+          "title": "Edit the remake, then run the old-versus-new teardown",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Edit the remake through your normal loop, then put the old opening and the new opening side by side on one timeline and write down five specific differences: shot length, first words, pace, on-screen text, and the second at which the promise arrives.",
+              "m": 40
+            },
+            {
+              "t": "Refresh the metadata layer on eight more old videos: descriptions that match your current promise, chapters where they are missing, and a pinned comment pointing at your best current video on that topic.",
+              "m": 25
+            },
+            {
+              "t": "Cut two verticals from an old winner that never got any. Your library holds hours of footage that has never been vertical, and mining it costs nothing but the export.",
+              "m": 25
+            },
+            {
+              "t": "Update the swap log with day-two readings so you can see the shape of the change, while writing next to it that day two decides absolutely nothing.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Comparing your old opening to your new one is worth more than any course. Name the five differences and you have just written your own curriculum.",
+          "deliverable": "The remake edited, five named craft differences written down, eight refreshed metadata layers, and two verticals from the archive"
+        },
+        {
+          "day": 243,
+          "dow": "Fri",
+          "title": "Rebuild playlists as journeys and repoint old traffic at the revived videos",
+          "focus": "Build",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Rebuild your playlists as ordered journeys instead of folders: each one starts with the most accessible video and ends with the most advanced, under a title that promises an outcome rather than describing a category.",
+              "m": 30
+            },
+            {
+              "t": "Set the channel homepage so the series you built in week 29 and this quarter's strongest video sit above the fold, then check it on a phone while logged out. The logged-out view is the only one that matters and the one you never see.",
+              "m": 25
+            },
+            {
+              "t": "Fix the end screens and cards on your ten most-watched videos so they point at the revived and repackaged videos rather than at whatever happened to be new when you uploaded them. This is the step where old traffic becomes new views.",
+              "m": 25
+            },
+            {
+              "t": "Finish and schedule the remake for tomorrow, with a description that says plainly that it is a remake and links the original.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Rebuild playlists as ordered journeys and repoint end screens on the ten most-watched videos"
+            }
+          ],
+          "lever": "Your most-watched old videos are the busiest doors on your channel and most of them currently open onto something you no longer care about. Repointing ten end screens takes 25 minutes and pays out for a year.",
+          "deliverable": "Playlists rebuilt as journeys, a logged-out phone check of the homepage, ten repointed end screens, and the remake scheduled"
+        },
+        {
+          "day": 244,
+          "dow": "Sat",
+          "title": "Publish the remake and let the comparison itself be the story",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish the remake and pin a comment linking the original with one honest line about what you would fix. Hiding the old version is worse than showing it, because the improvement is the interesting part and everybody has an old version of themselves.",
+              "m": 25
+            },
+            {
+              "t": "Post the side-by-side vertical from Day 241 - the same line, then and now. Clips of somebody visibly getting better travel further than tips almost every time.",
+              "m": 20
+            },
+            {
+              "t": "Post the two verticals cut from the old winner, spaced apart, and put the revival list into the community tab as a real question: which old video should get fixed next.",
+              "m": 25
+            },
+            {
+              "t": "Run the first-hour actions and add the remake to the correct playlist journey you rebuilt yesterday, so it inherits the traffic path rather than sitting on its own.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the remake, pin a comment linking the original, and add it to its playlist journey"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post the then-and-now comparison vertical today and space the two archive verticals across the week"
+            },
+            {
+              "p": "Community",
+              "a": "Ask which old video should be fixed next, listing three options from the revival list"
+            }
+          ],
+          "lever": "Publishing the comparison costs you nothing but the vanity of pretending you were always this good, and it buys you the one story every audience roots for.",
+          "deliverable": "The remake published with the original linked, three verticals out, and the revival question live in the community tab"
+        },
+        {
+          "day": 245,
+          "dow": "Sun",
+          "title": "Light day: early swap readings and the repackaging rule you keep forever",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read the swap log at day five: impressions and CTR against the previous 14 days for each of the three. Write the numbers down and refuse to reach a verdict - the real read is booked for day 14 and you will honour that date rather than your impatience.",
+              "m": 15
+            },
+            {
+              "t": "Write the repackaging rule you will follow from now on: what makes a video eligible (typically strong average view duration with a CTR below your library median), how many you repackage per month, and the hard rule of one variable at a time.",
+              "m": 15
+            },
+            {
+              "t": "Put three appointments in the calendar: the day-14 read on all three swaps, and the 28-day read on the 10x video from Day 230, which falls next week and is the one measurement this whole quarter has been waiting for.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "A revival system beats a revival week. Two repackages a month, measured properly, compounds a library; one heroic clean-up in August does not.",
+          "deliverable": "Day-five swap readings logged, a written repackaging rule, and three measurement dates booked in the calendar"
+        }
+      ]
+    },
+    {
+      "week": 36,
+      "phase": "Scale",
+      "theme": "Second-format expansion: podcast, long-form, or immersive tour",
+      "goal": "Add a second format that reaches a different pool of demand and costs less than your main format, then prove it with one real pilot rather than an announcement. If it cannot ride on shoot days you were already having, it will not survive past episode three.",
+      "milestone": "One second-format pilot is published with its own packaging and a stated cadence, alongside a written six-episode commitment with a kill rule and the date that rule gets applied.",
+      "kpi": "Whether the pilot extends or merely overlaps: check how much of its audience is new to the channel, and its average view duration in minutes against your main format's. Track your own edit hours too - the pilot has to cost less than a main-format video or the maths never works.",
+      "watchOut": "Starting a second format that is really your first format at a different length. Same shoot, same structure, same people reached is not expansion, it is dilution. And do not spin up a second channel this week - prove the format lives before you split your audience across two homes.",
+      "days": [
+        {
+          "day": 246,
+          "dow": "Mon",
+          "title": "Score three candidate second formats against four hard criteria and kill two",
+          "focus": "Research",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Write three candidates as containers rather than topics, in the spec language you learned on Day 92: a conversation format with a second person, a long-form deep dive at two or three times your usual length, and an immersive walkthrough or tour that leads with the place or the process instead of your face.",
+              "m": 30
+            },
+            {
+              "t": "Score each out of five on four criteria: can it be captured on a day you were already shooting, does it reach demand your current videos do not, can it be edited in under half your main-format hours, and could you make twenty of them without needing a brand new idea every time.",
+              "m": 25
+            },
+            {
+              "t": "Kill two and write the reason for each in one sentence. In six weeks you will want to reopen this decision, and a written reason is the only defence you have against relitigating it on a low-energy Tuesday.",
+              "m": 20
+            },
+            {
+              "t": "Write the six-episode win condition now, before you have feelings about the pilot: the number, the date it gets judged, and what result means you stop. Deciding the kill rule in advance is how you avoid a format that limps along for a year.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "The second format has to be cheap and it has to be different. Cheap is what keeps it alive alongside a day job; different is the only reason to make it at all.",
+          "deliverable": "Three scored format specs, two killed with written reasons, and a pre-registered six-episode win condition with a kill date"
+        },
+        {
+          "day": 247,
+          "dow": "Tue",
+          "title": "Design the pilot as a refillable template and package it as its own thing",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Build the skeleton so that episode two is easier than episode one: for a conversation, a ten-question ladder running from easy to genuinely revealing; for a deep dive, a four-act structure; for a walkthrough, the route and its three stops. Write it as a template you refill, not a script you use once.",
+              "m": 30
+            },
+            {
+              "t": "Package it as its own thing: a title pattern with a repeatable slot, a thumbnail template with one fixed element that will mark every episode, and an episode number in the title so a series reads as a series from the first upload.",
+              "m": 25
+            },
+            {
+              "t": "Decide where it lives - same channel with its own playlist, or a separate channel - and write down the reason. At your size the answer is nearly always the same channel, because a second channel splits an audience you have not finished building once.",
+              "m": 20
+            },
+            {
+              "t": "Handle the logistics that actually sink pilots: send the guest brief and questions, or secure the location permission and plan the capture route, or assemble the deep-dive source list. Formats die on logistics far more often than on ideas.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "A second format that is not designed as a template is just a one-off video with a lonely thumbnail. The repeatable slot is the thing that makes it a format.",
+          "deliverable": "A refillable format skeleton, a title and thumbnail template with a fixed marker, a home decision, and the logistics confirmed"
+        },
+        {
+          "day": 248,
+          "dow": "Wed",
+          "title": "Shoot the pilot with a different rig discipline and log every technical failure",
+          "focus": "Record",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Set up the rig this format actually needs: two microphones recorded on separate tracks for a conversation, a stabilised or 360 capture path for a walkthrough, or your normal setup plus a second angle for a deep dive. Record a 60-second test and listen back on headphones before committing to the whole thing.",
+              "m": 25
+            },
+            {
+              "t": "Record the pilot in one sitting against the skeleton, and resist directing it like your main format. A conversation needs silence left after answers; a walkthrough needs continuous movement rather than the cut-heavy rhythm you have trained into your hands.",
+              "m": 50
+            },
+            {
+              "t": "Capture the signature element that will repeat in every episode: the cold-open moment for the conversation, the reveal for the walkthrough, or the summary board for the deep dive. Every recurring format needs one thing viewers recognise.",
+              "m": 20
+            },
+            {
+              "t": "Log every technical failure while it is fresh - levels, focus, stabilisation, dead space, the question that fell flat - and back up both audio tracks. Episode two exists partly to not repeat this list.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "New formats fail on rig discipline, not on content. Separate audio tracks and a 60-second test are the difference between a series and a one-off you never mention again.",
+          "deliverable": "The pilot recorded with the correct rig, the signature element captured, and a written technical failure log"
+        },
+        {
+          "day": 249,
+          "dow": "Thu",
+          "title": "Edit with a deliberately lighter hand and time it against your main format",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Cut the pilot under a rule: no more than one cut every 20 seconds in the conversation or walkthrough sections. If this format needs the same cut density as your main videos, it costs the same as your main videos and the whole reason for it disappears.",
+              "m": 40
+            },
+            {
+              "t": "Do only the passes that matter here: balance the audio between tracks, remove the three worst dead spots, and add chapters. Skip the on-screen text layer entirely and see honestly whether you miss it.",
+              "m": 30
+            },
+            {
+              "t": "Cut the cold open from the strongest 40 seconds anywhere in the middle, so the pilot opens on the moment somebody would quote rather than on you explaining what the format is.",
+              "m": 20
+            },
+            {
+              "t": "Write down your edit hours and put the number beside your main-format hours from Day 215. If the second format is not meaningfully cheaper, redesign it before episode two rather than discovering it after episode six.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The second format earns its place by being cheaper. If it costs what the main format costs, you have simply doubled your workload and halved the attention each one gets.",
+          "deliverable": "The pilot edited under a light-touch rule, a quotable cold open, and a recorded edit-hours comparison"
+        },
+        {
+          "day": 250,
+          "dow": "Fri",
+          "title": "Finish, brand it as a sub-format, and write the six-episode commitment",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Finish the audio, export, and produce the thumbnail from the template so episode one already looks like part of a set. A single episode that looks like a series gets treated like one, including by people deciding whether to subscribe.",
+              "m": 30
+            },
+            {
+              "t": "Write the description and the two opening lines that say plainly what this is, who it is for, and how often it arrives. Ambiguity about cadence is what quietly kills new formats before the content ever gets a chance to.",
+              "m": 25
+            },
+            {
+              "t": "Create the playlist, make the two channel-page changes it needs - a homepage section and a link from your best main-format video's description - and schedule the pilot for tomorrow morning.",
+              "m": 25
+            },
+            {
+              "t": "Write the six-episode commitment on one page: the dates, the guests or locations or topics for all six, and the kill rule from Day 246 with the date it gets applied. Six named episodes is a series; a good pilot with nothing behind it is an orphan.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Announce a cadence you can survive. Twice a month for six episodes beats weekly for three and then silence, which an audience reads as failure whether or not it was.",
+          "deliverable": "The pilot finished and scheduled with series branding, its own playlist, and a six-episode plan with a dated kill rule"
+        },
+        {
+          "day": 251,
+          "dow": "Sat",
+          "title": "Publish the pilot, say exactly what it is, and cut a native excerpt",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and pin a comment that states exactly what this format is, how often it will arrive, and asks the one question that will shape episode two. Being explicit costs you nothing and prevents your regulars from deciding you have wandered off.",
+              "m": 25
+            },
+            {
+              "t": "Post a native excerpt in the format's own shape: the best 45 seconds of the conversation, or the most striking single movement from the walkthrough. Write its first line to work with the sound off, as always.",
+              "m": 25
+            },
+            {
+              "t": "Tell your existing audience once, in three places: a community post, a line in the description of your best-performing main-format video, and a mention in the newsletter you have been writing since week 25.",
+              "m": 20
+            },
+            {
+              "t": "Run the first-hour actions, then run the Day 232 asset spec at half size - six assets, not twelve. A pilot does not need a full launch machine, it needs an honest introduction and room to be judged.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the pilot with a pinned comment stating the format, the cadence and the question for episode two"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Add a short section explaining the new format and who it is for, with the episode link"
+            },
+            {
+              "p": "Community",
+              "a": "Post the format announcement and ask which of the six planned episodes people want first"
+            }
+          ],
+          "lever": "A new format needs its existing audience told once, clearly, and then needs to stand up on its own. Repeated pleading only teaches your main audience to skip it.",
+          "deliverable": "The pilot published and introduced in three places, a native excerpt posted, and six launch assets run"
+        },
+        {
+          "day": 252,
+          "dow": "Sun",
+          "title": "Light day: judge the pilot against its own spec and set up the last three weeks of the quarter",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            {
+              "t": "Read the pilot against the win condition you wrote on Day 246, not against your main format's numbers. A different format reaching a different pool of demand is supposed to look different at 24 hours, and comparing them is how good second formats get killed in week one.",
+              "m": 15
+            },
+            {
+              "t": "Take the two readings now due: the 28-day number on the 10x video from Day 230, and the day-14 CTR on the three videos you repackaged on Day 240. Write the verdicts into the pre-registered win-condition page and the swap log, and honour whatever they say even if it is not what you wanted.",
+              "m": 15
+            },
+            {
+              "t": "Write the three questions weeks 37 to 39 have to answer: what the channel looks like as one designed thing, which five numbers deserve a weekly dashboard, and what gets cut at the quarter-three review. You now have six weeks of evidence to answer them with, which is more than you had in either previous quarter.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Judge a new format against the condition you set before you had feelings about it. That single habit - pre-register, then read on the date - is the difference between running a channel and reacting to one.",
+          "deliverable": "A pilot verdict against its own spec, the 10x 28-day read and day-14 swap reads recorded, and three questions set for weeks 37 to 39"
+        }
+      ]
+    }
+  ]
+}

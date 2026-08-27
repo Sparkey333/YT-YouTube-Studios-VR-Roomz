@@ -1,0 +1,1269 @@
+{
+  "weeks": [
+    {
+      "week": 37,
+      "phase": "Scale",
+      "theme": "Brand and design system for the channel",
+      "goal": "Turn the look you arrived at by accident into a system you can hand to anyone: two typefaces, three colours, four thumbnail templates and a motion kit that live as files rather than as taste. The point is speed and recognition, not prettiness.",
+      "milestone": "A one-page brand sheet exists, four thumbnail templates are saved as working files, the motion and sound kit is installed in the edit template, the channel page and both satellites are repainted to match, and this week's episode shipped inside the system.",
+      "kpi": "Minutes to produce a finished thumbnail, measured against the under-25-minute number you hit on Day 194, plus the result of Sunday's nine-thumbnail recognition test.",
+      "watchOut": "Brand work is procrastination wearing a smart shirt: it feels like progress and ships nothing, which is why every design task this week carries a timer. The second failure is consistency killing what already worked - if a new template makes your best thumbnail worse, the template loses. And do not reopen the name, the lane or the promise. That was settled on Day 3 and revisiting it now is avoidance, not strategy.",
+      "days": [
+        {
+          "day": 253,
+          "dow": "Mon",
+          "title": "Build the brand wall and name the brand you already have by accident",
+          "focus": "Analyze",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Screenshot your last 20 thumbnails, six short cover frames, the banner, the avatar and one end screen, then paste them onto a single canvas at real size - thumbnails at 210px wide, verticals at phone width. This wall is your brand whether you designed it or not.",
+              "m": 25
+            },
+            {
+              "t": "Run a colour picker across the wall and log the five hex values that keep reappearing, then list every typeface you can identify. Mark the three assets that look like they came from a different channel and write one sentence each on why.",
+              "m": 25
+            },
+            {
+              "t": "Show the wall to one person who does not watch you, for five seconds, and ask what kind of channel it is. Write their exact words down. If those words do not match the promise sentence from Day 4, the gap between them is this week's actual work.",
+              "m": 20
+            },
+            {
+              "t": "Pull the next episode off the slate, write its one-line promise, and drop the outline into the script skeleton from Day 191. Twenty minutes and no more - the editor takes assembly this week and that is precisely what pays for the design days.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "You already have a brand: it is whatever your last twenty assets have in common. Design work is mostly deciding which accidents to keep and which to stop repeating.",
+          "deliverable": "A brand wall of 90 days of assets, five recurring hex values, an identified typeface list, and a stranger's five-second verdict in their own words"
+        },
+        {
+          "day": 254,
+          "dow": "Tue",
+          "title": "Lock two typefaces, three colours and a mark you can actually reproduce",
+          "focus": "Build",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Choose two typefaces and only two: a heavy, wide display face for thumbnail text, and one workhorse for lower thirds and end cards. Test by setting the longest word in your channel name at 210px wide, then looking at it on your phone at arm's length. Reject anything you have to lean in for.",
+              "m": 25
+            },
+            {
+              "t": "Lock a three-colour palette taken from yesterday's wall rather than from a trend post: one dark base, one light, one loud accent. Write the rule beside the hex values - the accent is allowed on exactly one element per asset, the thing you want the eye to hit first.",
+              "m": 25
+            },
+            {
+              "t": "Build a mark you can reproduce in two minutes: your channel name set in the display face and cropped tight, plus a single simple shape only if one falls out naturally. Export at three sizes - 800px avatar, 200px corner bug, 48px favicon - and check the smallest still reads.",
+              "m": 25
+            },
+            {
+              "t": "Contrast check before you commit: put the accent on the dark base and on the light base, screenshot both, then look at them in a dark room and again in daylight. If the accent disappears in either condition, change the accent rather than the base.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Constraints beat inspiration. Two typefaces and three colours, decided once, delete roughly a hundred small decisions a year and make every asset look related without effort.",
+          "deliverable": "Two locked typefaces, three hex values with a written accent rule, and a wordmark exported at avatar, bug and favicon sizes"
+        },
+        {
+          "day": 255,
+          "dow": "Wed",
+          "title": "Record the episode, then shoot a year of brand plates before you strike the set",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Record the episode in the standing setup: hook first while your energy is highest, then the body beat by beat, resetting only when a take actually breaks.",
+              "m": 55
+            },
+            {
+              "t": "Before anything comes down, shoot the brand plates you will reuse for a year: ten seconds of clean room with no talking for chapter cards, five seconds of a static hands-on-desk shot, and one wide of the set with the accent colour visible somewhere in frame.",
+              "m": 20
+            },
+            {
+              "t": "Shoot two native verticals from the same setup, framed so the top and bottom thirds stay empty for the new title bar and caption block.",
+              "m": 15
+            },
+            {
+              "t": "Back up, rename in the Day 191 convention, and hand the footage to the editor with a timecoded note marking the hook take you want protected.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Shoot brand furniture while the set is standing. Plates cost twenty minutes once and save an hour every week for a year.",
+          "deliverable": "The episode recorded, a set of reusable brand plates, two native verticals, and footage handed off with a timecoded note"
+        },
+        {
+          "day": 256,
+          "dow": "Thu",
+          "title": "Build four thumbnail templates, then prove them against your two best thumbnails",
+          "focus": "Build",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Build four thumbnail master templates - four layouts, not four colour variants: face-left with three words right, object-hero on a flat background, text-only built around a number, and a before-and-after split. Lock the text size, the safe margins and the accent rule inside each, and keep type clear of the bottom-right corner where the timestamp sits.",
+              "m": 35
+            },
+            {
+              "t": "Rebuild your two best-performing thumbnails inside the new templates. If the system makes your best work worse, the system is wrong: adjust the template, not the winner. This is the check that stops a redesign quietly erasing the only packaging that works.",
+              "m": 25
+            },
+            {
+              "t": "Drop each rebuild into a row of five competitor thumbnails at 210px and squint at the row on your phone. Keep whichever version still wins the row, and note in one line what made it win.",
+              "m": 20
+            },
+            {
+              "t": "Save all four as real template files with fonts and colours embedded, in the studio OS folder from Day 194, and write the file names into the one-page channel document from Day 196.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "A template is only real if it lives as a file you open, not a rule you remember. Rules decay in about three weeks; files do not.",
+          "deliverable": "Four locked thumbnail template files, each proven against a rebuilt past winner in a competitor row"
+        },
+        {
+          "day": 257,
+          "dow": "Fri",
+          "title": "Install the motion and sound kit, then produce this week's thumbnail on a 20-minute timer",
+          "focus": "Package",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Watch the editor's assembly once end to end without pausing, then a second time writing timecoded notes only. Send one consolidated pass exactly as the feedback protocol from Day 205 says, not a trickle of messages across the evening.",
+              "m": 30
+            },
+            {
+              "t": "Build the motion and sound kit: a lower third, a chapter card using Wednesday's clean plate, an end card carrying the mark, and one two-second sting cut from the music bed you already use. Install all four as presets inside the Day 192 edit template so the editor can apply them without asking you anything.",
+              "m": 35
+            },
+            {
+              "t": "Produce this week's thumbnail inside one of yesterday's templates on a 20-minute timer. If it runs long, there is still a decision living inside the template - find that decision and delete it by choosing once, permanently.",
+              "m": 20
+            },
+            {
+              "t": "Write metadata from the Day 194 library, schedule the episode, and log the thumbnail production time in the file beside your Day 194 number.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Design systems are judged by the clock, not the eye. If the thumbnail still takes 45 minutes, you built a mood board and called it a system.",
+          "deliverable": "A motion and sound kit installed as presets in the edit template, a timed thumbnail, and the episode scheduled"
+        },
+        {
+          "day": 258,
+          "dow": "Sat",
+          "title": "Publish, then repaint every surface a stranger could land on in one sitting",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the launch checklist from Day 195: pinned comment, playlist added, description links, community post.",
+              "m": 25
+            },
+            {
+              "t": "Cut one short inside the new vertical brand frame - title bar across the top, caption block at the bottom, the mark in the corner for the final two seconds only - and post it.",
+              "m": 25
+            },
+            {
+              "t": "Repaint the channel page in a single sitting: avatar with the new mark, banner rebuilt inside the safe area you learned on Day 74, and four playlist covers made from the object-hero template.",
+              "m": 30
+            },
+            {
+              "t": "Update both satellite profiles from Day 79 with the same avatar and one bio line, so someone who finds you there recognises the same channel when they arrive here.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the episode with the rebuilt banner, new avatar and four new playlist covers live"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post one short cut inside the new vertical brand frame"
+            },
+            {
+              "p": "Instagram",
+              "a": "Swap the profile image and bio line to match the channel avatar and promise sentence"
+            }
+          ],
+          "lever": "Recognition is repetition. The same mark, accent and face crop across every surface is worth more than one beautiful asset nobody sees twice.",
+          "deliverable": "The episode live, a brand-framed short published, and the channel page plus both satellites repainted to the system"
+        },
+        {
+          "day": 259,
+          "dow": "Sun",
+          "title": "Light day: write the one-page brand sheet and run a nine-thumbnail recognition test",
+          "focus": "Build",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Write the one-page brand sheet: hex values, typeface names and sizes, the accent rule, safe margins, file locations, and a do-not list with at least three entries - no more than three words on a thumbnail, never the accent on two elements at once, never a new font because a video felt different. Save it beside the Day 196 channel document.",
+              "m": 20
+            },
+            {
+              "t": "Run the recognition test: put three of your thumbnails into a grid of nine from your lane and ask two people to point at the ones made by the same channel. Write down whether they got it, because that is the only measurement of a design system that matters.",
+              "m": 12
+            },
+            {
+              "t": "Book next week's blocks. Week 38 builds your dashboard, so protect a 110-minute Thursday and export no data until Monday has told you which questions it is for.",
+              "m": 8
+            }
+          ],
+          "platform": [],
+          "lever": "The brand sheet exists so future-you and any editor you hire make the same call without you in the room. Consistency is a document, not a personality trait.",
+          "deliverable": "A one-page brand sheet in the studio OS folder and a recorded result from a nine-thumbnail recognition test"
+        }
+      ]
+    },
+    {
+      "week": 38,
+      "phase": "Scale",
+      "theme": "Analytics automation and your weekly dashboard",
+      "goal": "Replace the habit of poking around in the analytics interface with one instrument you refresh in under ten minutes and read in fifteen, that answers the same seven questions every week and tells you what to do about each answer.",
+      "milestone": "A dashboard file exists with a video sheet, a channel block, and traffic-light rules with an action written beside every red condition - and you have run the full Sunday ritual once from cold, with a timer.",
+      "kpi": "Minutes spent inside the analytics interface this week versus last, which should fall, and whether the dashboard's red cells matched what your gut was already worried about.",
+      "watchOut": "Building a beautiful spreadsheet you never open again. The second trap is acting on noise: at your size the weekly numbers move for reasons that have nothing to do with you, which is exactly why the minimum-sample rule goes in on Monday before a single formula is written.",
+      "days": [
+        {
+          "day": 260,
+          "dow": "Mon",
+          "title": "Write the seven questions and their exact metric definitions before touching a spreadsheet",
+          "focus": "Analyze",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Write the seven questions your weekly read must answer, in plain language, before you look at any number. A workable spine: is the channel growing, which older video is still working, did packaging or content fail on the last one, are shorts feeding anything, is the list growing, where did my hours go, and what do I do next week.",
+              "m": 25
+            },
+            {
+              "t": "Define each question's metric precisely: which number, over what window, compared with what. 'Views are up' is not a definition. 'Views in the last 28 days against the previous 28 days' is, and only the second one can be automated.",
+              "m": 25
+            },
+            {
+              "t": "Write the vanity list - the numbers you are going to stop looking at because no action follows them. Subscriber count checked on a random Tuesday is the usual first entry. Putting it in writing gives the temptation a name.",
+              "m": 15
+            },
+            {
+              "t": "Set the minimum-sample rule now, while you are calm: below a threshold you choose today (a directional starting point is 1,000 impressions or seven days, whichever comes later) a number is noise and you do not act on it. This one rule is what stops you rebuilding a channel around a bad Tuesday.",
+              "m": 15
+            },
+            {
+              "t": "Pull the episode off the slate and outline it in the skeleton so production does not slip while you build instruments.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Instrument the decision, not the data. Any metric you would not change your behaviour over is entertainment with a chart on it.",
+          "deliverable": "Seven written questions, an exact metric definition for each, a vanity list, and a written minimum-sample rule"
+        },
+        {
+          "day": 261,
+          "dow": "Tue",
+          "title": "Package and script the episode, then export the raw data and read its column headers",
+          "focus": "Script",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Package first: title from the formula, thumbnail concept sketched straight into one of the Day 256 templates so Friday is production rather than invention.",
+              "m": 25
+            },
+            {
+              "t": "Script into the skeleton, then read it aloud against a timer and cut fifteen percent of the words - the same discipline you learned on Day 32, now running at a fraction of the cost.",
+              "m": 40
+            },
+            {
+              "t": "Export the three files the dashboard will eat: content by video for the last 365 days, traffic sources for the last 28, and the same view filtered to shorts. Open each one and write down the exact column headers. Your formulas will break the day a header changes, so knowing their names now is the difference between a five-minute fix and an abandoned file.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Export before you build. Ten minutes reading real column headers saves an evening of formulas pointed confidently at columns that do not exist.",
+          "deliverable": "The episode packaged and scripted, plus three raw exports with their column headers written down"
+        },
+        {
+          "day": 262,
+          "dow": "Wed",
+          "title": "Record the episode and a reusable cold open, then hand off with edit notes",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Record the episode in the standing setup, hook first, then the beats in order. You know your setup drill by heart now, so the only thing worth timing is how long you spend re-recording lines you could have cut instead.",
+              "m": 60
+            },
+            {
+              "t": "Shoot two verticals and one fifteen-second cold open for the series ritual moment, so the editor has a consistent opening beat to drop into every episode from now on.",
+              "m": 20
+            },
+            {
+              "t": "Back up, rename in the convention, and hand the footage to the editor with the protected hook take marked and one line on the pace you want in the first thirty seconds.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Recording is now the only step nobody else can do for you. Protect it in the calendar the way you used to protect editing evenings.",
+          "deliverable": "The episode recorded, two verticals, a reusable cold open, and footage handed off with edit notes"
+        },
+        {
+          "day": 263,
+          "dow": "Thu",
+          "title": "Build the dashboard: one row per video, a channel block, and a five-step refresh",
+          "focus": "Build",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Build the video sheet: one row per published video with publish date, format, title, thumbnail version, views at 7 and 28 days, impressions, click-through rate, average view duration, average percentage viewed, and your own production hours from the Day 190 pipeline log. Paste the export into a raw tab and have the video sheet read from it, so refreshing is a paste and nothing else.",
+              "m": 45
+            },
+            {
+              "t": "Add three computed columns that answer Monday's questions: views per hour of your own work, the day-29-to-90 tail as a share of lifetime views, and views in the last 28 days divided by lifetime views as a crude but useful still-working flag.",
+              "m": 30
+            },
+            {
+              "t": "Build the channel block above it: rolling 28-day views, watch hours, net subscribers, email list size and shorts views, each with the previous 28 days beside it and the change in a single column.",
+              "m": 20
+            },
+            {
+              "t": "Write the refresh procedure as five numbered steps at the top of the file, then run it once from cold with a timer. If it takes more than ten minutes, delete a column rather than promising yourself you will get faster.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "A dashboard is a paste target, not a project. If refreshing it requires you to remember anything, it will be dead inside a month.",
+          "deliverable": "A working dashboard with a video sheet, computed columns, a channel block, and a timed five-step refresh procedure"
+        },
+        {
+          "day": 264,
+          "dow": "Fri",
+          "title": "Attach an action to every red cell, then approve the cut and schedule",
+          "focus": "Build",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Write the traffic-light rules: the threshold that turns each cell red, and beside every red condition, the exact action it triggers. Low click-through with healthy retention means repackage. Healthy click-through with a first-30-seconds drop means rewrite the opening. Both healthy but almost no impressions means the topic has no demand. A red cell with no verb beside it is decoration.",
+              "m": 30
+            },
+            {
+              "t": "Set the only two alerts you will actually respond to, as formulas that find you rather than checks you remember: a video whose 28-day views are still climbing, which is a candidate for a sequel or a search cluster, and a video that fell off a cliff inside 48 hours, which gets a packaging autopsy.",
+              "m": 20
+            },
+            {
+              "t": "Watch the editor's cut twice, send one consolidated pass of timecoded notes, then approve.",
+              "m": 25
+            },
+            {
+              "t": "Produce the thumbnail in the template, write metadata, schedule the episode, and log this week's own hours into the sheet so the return-per-hour column has something to eat.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Every threshold needs a verb attached. Analytics without a pre-decided action is a mood generator with excellent typography.",
+          "deliverable": "Traffic-light rules with an action beside each, two working alerts, and the episode scheduled with its hours logged"
+        },
+        {
+          "day": 265,
+          "dow": "Sat",
+          "title": "Publish, then capture launch baselines into the same four boxes you will fill every time",
+          "focus": "Publish",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Publish and run the launch checklist, unchanged and unhurried. The checklist is now the boring part, which is what a system feels like from the inside.",
+              "m": 25
+            },
+            {
+              "t": "Post one short and one satellite thread built from the distribution sheet you wrote on Day 163.",
+              "m": 20
+            },
+            {
+              "t": "Fill the launch baseline form in the dashboard: impressions and click-through rate at hour one and hour six, with the hour-24 views box left for tomorrow. Filling the same four boxes at every launch is what makes launch twelve comparable to launch three.",
+              "m": 25
+            },
+            {
+              "t": "Reply to every comment in the first two hours, and log any question that appears twice as a row in the idea bank.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the episode and run the launch checklist"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post one short cut in the brand frame"
+            },
+            {
+              "p": "X",
+              "a": "Post the thread from the distribution sheet with the specific claim first, link last"
+            }
+          ],
+          "lever": "Comparable launches beat detailed ones. The same four boxes filled every single time is worth more than a rich write-up you do twice and abandon.",
+          "deliverable": "The episode live, a short and a satellite thread out, and launch baselines captured in the dashboard's fixed form"
+        },
+        {
+          "day": 266,
+          "dow": "Sun",
+          "title": "Light day: run the fifteen-minute read for real and grade the instrument",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            {
+              "t": "Run the Sunday ritual with a timer: refresh using the five steps, read the seven questions in order, write one sentence under each, and then stop. Fifteen minutes for the read is the target, and stopping is part of the exercise.",
+              "m": 20
+            },
+            {
+              "t": "Grade the instrument itself. Did any red cell surprise you, and did any worry you have been carrying turn out to have no number behind it at all? The first means the dashboard works. The second means you have been paying rent on anxiety with no evidence under it.",
+              "m": 12
+            },
+            {
+              "t": "Write the 'how to read this' note in five lines at the top of the file, so the version of you who opens it in three months knows what each column means without reverse-engineering a formula.",
+              "m": 8
+            },
+            {
+              "t": "Book next week's blocks. Week 39 is a quarter review with no filming, so free Wednesday and put the three questions Q3 must answer at the top of the file tonight.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "The ritual is the product. A dashboard read for fifteen minutes every Sunday beats a perfect one you open in a panic every three months.",
+          "deliverable": "One timed dashboard read with a written answer to each of the seven questions, and a five-line reading note saved in the file"
+        }
+      ]
+    },
+    {
+      "week": 39,
+      "phase": "Scale",
+      "theme": "Quarter 3 review: cut everything that does not compound",
+      "goal": "Use the dashboard you just built to sort Q3 into work that keeps paying and work that stopped paying in week two, then actually stop three things. Q4 is a monetization quarter and it needs hours that do not exist on your calendar yet.",
+      "milestone": "Three named commitments are dead with dates and evidence beside them, the Q4 operating week is on the calendar, and an honest earnings, cost and available-hours baseline is written down for week 40 to use.",
+      "kpi": "The compounding share: for videos published since Day 183, the proportion of lifetime views that arrived in days 29 to 90. Read the direction against Q2, not the absolute number.",
+      "watchOut": "Reviewing without cutting - a tidy scoreboard, a lot of nodding, and an unchanged calendar on Monday. The mirror-image failure is cutting the slow compounders because they are quiet: search clusters and the email list look boring for months and then carry a whole quarter.",
+      "days": [
+        {
+          "day": 267,
+          "dow": "Mon",
+          "title": "Refresh the dashboard into a Q3 scoreboard and add the compounding column",
+          "focus": "Analyze",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Refresh the Day 263 dashboard using the five-step procedure and time it, then filter to everything published since Day 183, the start of Q3. Note how long the scoreboard took against the manual afternoon it cost you on Day 176. That difference is the entire return on last week.",
+              "m": 20
+            },
+            {
+              "t": "Add the compounding column: for each Q3 video, views in days 29 to 90 as a share of lifetime views. A high share means the video is an asset that keeps paying. A low share means it was a firework. Sort the sheet by that column and leave it sorted.",
+              "m": 30
+            },
+            {
+              "t": "Add two more columns: your own hours per video now that the editor takes assembly, and what each video produced beyond views - emails collected, comments that became ideas, and which other videos it fed traffic to.",
+              "m": 25
+            },
+            {
+              "t": "Write the three questions this review has to answer at the top of the file, then refuse to open any tab that does not answer one of them. Quarter reviews sprawl because nobody wrote the questions down first.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Compounding is measurable: the share of a video's views that arrive after its first month. Sort by that column and your channel stops being a feed and starts being a library.",
+          "deliverable": "A Q3 scoreboard with compounding share, own-hours and downstream-effect columns, plus three written questions the week must answer"
+        },
+        {
+          "day": 268,
+          "dow": "Tue",
+          "title": "Split the quarter into fireworks and assets, then count the hours in each pile",
+          "focus": "Analyze",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Split every Q3 video into two piles using the compounding column: fireworks, which are front-loaded and mostly browse-driven, and assets, which are back-loaded and mostly search, series and cluster videos. Total your own hours in each pile. Most people discover they spent their best hours on the pile that stopped paying in week two.",
+              "m": 30
+            },
+            {
+              "t": "Check what the fireworks actually bought. Compare the two piles on returning viewers and on subscribers per thousand views. A browse hit that inflates one month and leaves is not the same as one that brings people back. Read direction only - the sample is small and you wrote a minimum-sample rule on Day 260 for exactly this moment.",
+              "m": 25
+            },
+            {
+              "t": "Do the same for the second format you expanded into in week 36. Put its hours beside its return and decide out loud which of three things it is: a compounding asset, an experiment still inside its fair test window, or a hobby you enjoy. All three are legitimate. Pretending a hobby is a strategy is not.",
+              "m": 25
+            },
+            {
+              "t": "Write the finding as one line: the type of work that compounded for you this quarter, named specifically enough to plan a calendar around. Not 'search does well' but the actual shape of the videos that kept earning.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Fireworks and assets both make numbers, but only one of them is still working ninety days later. Budget your hours by which pile they land in.",
+          "deliverable": "The Q3 library split into fireworks and assets with hours totalled against each, and a one-line written finding"
+        },
+        {
+          "day": 269,
+          "dow": "Wed",
+          "title": "No filming this week: audit every recurring commitment that is not the weekly video",
+          "focus": "Analyze",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Nothing gets filmed this week, which is the point. Instead, list every recurring thing you do that is not making the weekly episode: the shorts cadence, both satellites, live and community, the repurposing run, the email, the second format. Take the weekly minutes each one costs straight from the Day 190 pipeline log rather than from memory, which always flatters.",
+              "m": 25
+            },
+            {
+              "t": "Beside each, write what it returned in Q3 in the terms that actually apply to it: replies and referral traffic for the satellites, subscribers and views for shorts, list growth and reply rate for email, and for the repurposing machine, whether any asset it produced brought a single person back to a video.",
+              "m": 30
+            },
+            {
+              "t": "Apply the eight-week kill rule you wrote on Day 168, honestly and with no rescue clause. Anything under its own bar goes on the cut list with the number written next to it, including the ones you enjoy.",
+              "m": 20
+            },
+            {
+              "t": "Total the weekly minutes sitting on the cut list. That number is the budget you are about to get back, and Q4 is a monetization quarter that will spend every minute of it.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Kill rules only work if you wrote them before you got attached. Read Day 168 as though a stranger wrote it, because a less tired version of you did.",
+          "deliverable": "An audit of every recurring non-video commitment with weekly minutes and Q3 return, and a cut list with the hours it frees"
+        },
+        {
+          "day": 270,
+          "dow": "Thu",
+          "title": "Kill three things for real, cancel what does not earn, and pick one thing to double",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Make the cut real: three commitments die this quarter, each with a stop date and one sentence of evidence. Not paused, not reduced, not 'monthly instead of weekly' - stopped, and written where you will see it. At least one will be something you are proud of, and that is exactly what makes this the hard day of the quarter.",
+              "m": 30
+            },
+            {
+              "t": "Audit the money going out: list every subscription and service the channel pays for, what it did in Q3, and cancel the ones that are pure habit. Write down the monthly number that survives, because week 40 needs an honest cost base and not a vague sense that it is all quite cheap.",
+              "m": 20
+            },
+            {
+              "t": "Write the keep list and the double list. The double list has exactly one item on it, and it receives all the freed hours. Splitting them across three promising things is precisely how last quarter's cut list crawled back onto the calendar.",
+              "m": 25
+            },
+            {
+              "t": "Tell someone. Post the three cuts in the community tab, or say them out loud to a person who will ask you about it in a month. A cut nobody knows about is a cut you can quietly undo on a slow Tuesday.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "Community",
+              "a": "Post the three things you are stopping and the one thing you are doubling, in plain language"
+            }
+          ],
+          "lever": "A quarter improves by subtraction. The freed hours only compound if every one of them goes to the same thing.",
+          "deliverable": "Three commitments killed with dates and evidence, a cancellation list with the surviving monthly cost, and a keep list with a single-item double list"
+        },
+        {
+          "day": 271,
+          "dow": "Fri",
+          "title": "Rebuild the operating week and write a Q4 goal that is allowed to fail",
+          "focus": "Build",
+          "minutes": 85,
+          "tasks": [
+            {
+              "t": "Rebuild the operating week on the actual calendar around the verdict: the weekly episode, the one doubled thing, and nothing that died on Thursday. Put real clock times on it, including the two evenings you are protecting for the day job or the people you live with. An operating week that assumes you have no life is a plan to abandon in November.",
+              "m": 25
+            },
+            {
+              "t": "Write the Q4 goal as a sentence that can fail, with a date and a number. 'Get better at monetization' cannot fail and therefore teaches nothing. 'Three revenue streams live with a first real payment from each by Day 336' can fail, and will tell you something either way.",
+              "m": 20
+            },
+            {
+              "t": "Build the money baseline week 40 will need: what the channel earns per month today - and writing an honest zero is far more useful than a hopeful estimate - what it costs from yesterday's audit, and how many hours a week you genuinely have for business work on top of production.",
+              "m": 25
+            },
+            {
+              "t": "Write the sentence you will read in November when you want to reverse one of the cuts, and put it at the top of the Q4 file. Something specific enough to argue with: the number that put it on the list in the first place.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "A goal that cannot fail is a wish with a deadline. Give it a date, a number, and a clear way to be wrong.",
+          "deliverable": "A Q4 operating week on the calendar, a falsifiable Q4 goal, and an honest earnings, cost and available-hours baseline"
+        },
+        {
+          "day": 272,
+          "dow": "Sat",
+          "title": "Keep the feed breathing on a no-publish week and post the honest quarter note",
+          "focus": "Distribute",
+          "minutes": 70,
+          "tasks": [
+            {
+              "t": "Cut and post one short from a Q3 asset video - one of the back-loaded ones, since those are the videos worth sending new people to - inside the brand frame you built on Day 258.",
+              "m": 25
+            },
+            {
+              "t": "Write the honest quarter post for the community tab and the email list: the three things you are stopping, the one thing you are doubling, and the single thing the compounding column taught you. Use no number you would not say out loud to a stranger in a room.",
+              "m": 25
+            },
+            {
+              "t": "Reply to every comment on your last three videos and pull two recurring questions into the idea bank for Q4, tagged with which of the three cut commitments they might replace.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "Shorts",
+              "a": "Post one short cut from a back-loaded asset video"
+            },
+            {
+              "p": "Community",
+              "a": "Post the quarter note: three stops, one double, one lesson"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Send the same quarter note to the list and invite replies"
+            }
+          ],
+          "lever": "A no-publish week is not a silent week. One short and one honest post hold the door open while you think.",
+          "deliverable": "One short published, an honest quarter note out to the community and the list, and two Q4 ideas logged from comments"
+        },
+        {
+          "day": 273,
+          "dow": "Sun",
+          "title": "Light day: compare yourself to Day 91 and Day 182, then actually stop",
+          "focus": "Rest",
+          "minutes": 35,
+          "tasks": [
+            {
+              "t": "Put three versions of yourself side by side: the Day 91 one, the Day 182 one, and today. Compare process rather than vanity - hours per video, whether packaging is a system or a panic, and whether you can now say out loud why a specific video worked. That is the progress that survives a bad month.",
+              "m": 15
+            },
+            {
+              "t": "Name the month-nine feeling if it is in the room. Nine months in is where most people quit quietly rather than dramatically: the novelty has gone, the numbers are ordinary, and the work has become a job you are not paid for yet. Writing that sentence down is not self-indulgence, it is what stops the feeling steering next quarter's decisions.",
+              "m": 10
+            },
+            {
+              "t": "Close the laptop. No dashboard today, no scrolling channels bigger than yours. Come back Monday to a monetization quarter with a clear head, because week 40 is a thinking week and you cannot think tired.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Nine months in, motivation is not the fuel any more - the system is. Judge yourself on whether the system ran, not on whether you felt inspired while it did.",
+          "deliverable": "A three-point process comparison against your Day 91 and Day 182 selves, and a genuinely unworked afternoon"
+        }
+      ]
+    },
+    {
+      "week": 40,
+      "phase": "Monetize",
+      "theme": "Monetization map: list every stream, choose three",
+      "goal": "Stop guessing at how this becomes a business. Map every plausible stream, score each against demand evidence you already own, run the arithmetic backwards, and commit to exactly three - one that can pay this quarter, one that compounds, one that is nearly free to test.",
+      "milestone": "Three revenue streams chosen and written into a dated 90-day sequence with a stop condition for each, plus a written trust budget that says how often you are allowed to ask your audience for anything.",
+      "kpi": "The count of unprompted buying signals across 90 days of comments, emails and messages, split into the three buckets from Day 275. That count is your demand evidence; your enthusiasm is not.",
+      "watchOut": "Choosing the stream with the biggest theoretical ceiling instead of the one your audience has already asked for in writing. The other failure is choosing all of them: five half-built streams earn less than one finished one and cost four times the trust to run.",
+      "days": [
+        {
+          "day": 274,
+          "dow": "Mon",
+          "title": "List every stream without filtering, then write the entry requirement beside each",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "List every way this channel could plausibly make money, with no filtering yet: ad revenue, brand sponsorships, affiliate links, a digital product, a paid community or membership, one-to-one services or consulting, licensing clips, newsletter sponsorship, live tips, merchandise, a course, paid templates, plus anything specific to your lane. Twelve rows minimum.",
+              "m": 25
+            },
+            {
+              "t": "Write your real constraints in a row above the table: hours per week available for business work from the Day 271 baseline, current audience and list size, your lane, and how much of your face, name and evenings you are actually willing to sell. That last constraint is real and almost everybody skips writing it down.",
+              "m": 20
+            },
+            {
+              "t": "Beside each stream write its entry requirement - what has to be true before it can work at all. Some need audience size, some need trust and a track record, some need only a weekend and a page that collects payment. Mark the ones whose requirements you already meet today.",
+              "m": 30
+            },
+            {
+              "t": "Pull the episode off the slate and outline it. Production continues through this quarter, and the fastest way to kill a monetization plan is to let the videos slide while you build spreadsheets about them.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Most streams fail on entry requirements rather than on ideas. Write what each one needs before it can work, then look honestly at which ones you already qualify for.",
+          "deliverable": "A monetization map of at least twelve streams with entry requirements marked against what you have today"
+        },
+        {
+          "day": 275,
+          "dow": "Tue",
+          "title": "Count the buying signals already sitting in your comments, then script the episode",
+          "focus": "Script",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Mine the buying signals. Search 90 days of comments, emails and messages for the phrases people use when they are ready to pay: 'where did you get', 'what do you use', 'do you have a', 'can I hire', 'is there a template', 'how do I learn'. Reuse the tagged comment bank from Day 120 rather than starting from scratch.",
+              "m": 35
+            },
+            {
+              "t": "Sort every hit into three buckets and count them: they want a thing, they want access to you, or they want a shortcut. This is the only demand evidence you own that is not a guess, and it usually points at something smaller and more boring than whatever you have been fantasising about building.",
+              "m": 15
+            },
+            {
+              "t": "Package and script this week's episode in the templates: title from the formula, thumbnail concept from a Day 256 layout, script into the skeleton, read aloud against the timer, cut fifteen percent.",
+              "m": 45
+            }
+          ],
+          "platform": [],
+          "lever": "Your audience has already told you what they would buy, in their own words, in your comments. Count it before you brainstorm anything.",
+          "deliverable": "A tagged count of 90 days of buying signals in three buckets, and the episode packaged and scripted"
+        },
+        {
+          "day": 276,
+          "dow": "Wed",
+          "title": "Record the episode plus a 40-second question that asks about behaviour, not intention",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Record the episode in the standing setup, hook first, beats in order.",
+              "m": 60
+            },
+            {
+              "t": "Record a 40-second unscripted piece to camera asking the audience the one question you need answered: what they are stuck on right now, and what they have already paid money to fix. You will cut this as a short and pin it on Saturday.",
+              "m": 15
+            },
+            {
+              "t": "Shoot two verticals, back up, rename, and hand the footage to the editor with the hook take marked and the 40-second question flagged as a separate deliverable.",
+              "m": 25
+            }
+          ],
+          "platform": [],
+          "lever": "Ask about behaviour, not intention. What somebody has already paid for predicts what they will buy far better than what they say they would buy.",
+          "deliverable": "The episode recorded, a 40-second audience question filmed, and the footage handed to the editor"
+        },
+        {
+          "day": 277,
+          "dow": "Thu",
+          "title": "Score every stream on five axes and run the arithmetic backwards from a target",
+          "focus": "Business",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Score every stream on the map from five down to one on five axes: demand evidence from yesterday's count, hours to build, hours to maintain each month, dependence on a platform you do not control, and trust cost - how much goodwill a single ask spends. Total the scores and leave the totals visible.",
+              "m": 35
+            },
+            {
+              "t": "Run the arithmetic backwards. Pick a modest monthly number that would genuinely matter to you, then for each shortlisted stream write what reaching it would require: how many sales at what price, how many sponsored segments, or how many affiliate clicks converting at a low single-digit percentage. Treat every rate as directional, not as a forecast - the value here is the shape, and the shape usually makes two streams obviously impossible at your size.",
+              "m": 35
+            },
+            {
+              "t": "Cut the map to five. Anything failing on trust cost goes first, no matter how good its arithmetic looks: you are nine months into building the only asset that makes any of these work, and it is not for sale.",
+              "m": 25
+            }
+          ],
+          "platform": [],
+          "lever": "Run the sums backwards before you commit. Most streams die on the arithmetic - the number of sales required is either obviously reachable at your size or obviously not.",
+          "deliverable": "The full map scored on five axes, backwards arithmetic on the shortlist, and the field cut to five candidates"
+        },
+        {
+          "day": 278,
+          "dow": "Fri",
+          "title": "Choose three as a portfolio, date the sequence, then approve the cut and schedule",
+          "focus": "Package",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Choose three, and choose them as a portfolio rather than three bets on the same horse: one that can pay something inside this quarter, one that compounds quietly over months, and one that costs almost nothing to test. Write one sentence per choice on why it beat the two you cut, because in six weeks you will not remember.",
+              "m": 25
+            },
+            {
+              "t": "Write the 90-day sequence with real dates: which stream starts when, what its first concrete action is, and what evidence would make you stop it. Line them against the weeks ahead - sponsorship outreach starts next week, affiliates the week after, and a product build sits behind both of those.",
+              "m": 25
+            },
+            {
+              "t": "Watch the editor's cut twice, send one consolidated pass of timecoded notes, then approve.",
+              "m": 25
+            },
+            {
+              "t": "Produce the thumbnail in the template, write metadata, schedule the episode, and log the hours into the dashboard.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Pick a portfolio, not a favourite: one stream for cash, one that compounds, one cheap test. Three is enough to learn from and few enough to finish.",
+          "deliverable": "Three chosen streams with a dated 90-day sequence and a written stop condition for each"
+        },
+        {
+          "day": 279,
+          "dow": "Sat",
+          "title": "Publish, ask the audience the question in three places, and read the replies",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the launch checklist.",
+              "m": 25
+            },
+            {
+              "t": "Post the 40-second question as a short and pin the same question as a community post. Ask for a written reply rather than a poll vote: one sentence in somebody's own words is worth twenty clicks on an option you wrote yourself.",
+              "m": 25
+            },
+            {
+              "t": "Email the list one honest paragraph: what you are building next quarter, why, and the same question. No pitch, no link, no pre-sale. It is research and a courtesy, and it also tells you whether the addresses you collected from Day 173 onwards are awake.",
+              "m": 25
+            },
+            {
+              "t": "Reply to every comment and every email reply in the first two hours, and copy any specific answer straight into the monetization map beside the stream it supports.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the episode and pin the audience question as a community post"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post the 40-second question as a short and ask for written replies"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Send one honest paragraph on next quarter plus the same question, with no pitch and no link"
+            }
+          ],
+          "lever": "Announcing a direction before you build it costs nothing and buys real information - and the people who bother to reply are the people who will buy.",
+          "deliverable": "The episode live, the audience question out as a short, a community post and an email, with the first replies logged into the map"
+        },
+        {
+          "day": 280,
+          "dow": "Sun",
+          "title": "Light day: test the three choices against real replies and write the trust budget",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read every reply against your three choices. If the replies point somewhere else, change a choice now, while it costs one Sunday - not in week 44, when it costs a launch and a fortnight of building.",
+              "m": 15
+            },
+            {
+              "t": "Write the trust budget: how many asks you allow yourself per video and per month, where an ask is permitted to sit (a mid-roll mention, a pinned comment, one line in the description), and what is never for sale at any price. Save it into the brand sheet from Day 259 so it survives a hopeful evening and a tempting email.",
+              "m": 15
+            },
+            {
+              "t": "Book next week's blocks. Week 41 is sponsorship outreach: it needs two long business slots and a slightly thicker skin than a normal week.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Decide your trust budget while you still have nothing to sell. Rules written before the money shows up are the only ones that hold once it does.",
+          "deliverable": "Three streams re-tested against real audience replies, and a written trust budget saved in the brand sheet"
+        }
+      ]
+    },
+    {
+      "week": 41,
+      "phase": "Monetize",
+      "theme": "Sponsorships: media kit and cold outreach",
+      "goal": "Turn 'I would like sponsors' into a process that runs whether or not you feel like it: an honest one-page media kit, a 45-second sample integration a brand manager can actually hear, a 30-name target list with real humans on it, and twenty emails genuinely sent.",
+      "milestone": "A one-page media kit and an unlisted 45-second spec integration exist, twenty personalised cold emails are sent and logged, and every one of them has a dated follow-up sitting in the tracker.",
+      "kpi": "Replies per ten sends, and the number of named humans rather than general inboxes on the target list. At this volume the second number predicts the first.",
+      "watchOut": "Inflating the numbers on the kit. Everything on it is checkable in thirty seconds, one inflated figure ends the relationship, and brand managers talk to each other. The other trap is reading twenty unanswered emails as a verdict on your channel - at that sample size it is a verdict on nothing at all.",
+      "days": [
+        {
+          "day": 281,
+          "dow": "Mon",
+          "title": "Build a 30-brand target list in three tiers and find the actual humans",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Build a target list of 30 brands in three tiers. Tier one: things you already use and could talk about without acting. Tier two: brands already sponsoring channels in your lane - find them by watching four lane videos and writing down who paid for the segment. Tier three: adjacent brands whose customer is obviously your viewer even though they have never sponsored a channel this size.",
+              "m": 35
+            },
+            {
+              "t": "Write one evidence line per brand: why this brand and this audience, phrased so a marketing manager could paste it straight into their own internal note. Vague flattery about loving the product is the single most common reason a cold email dies unread.",
+              "m": 20
+            },
+            {
+              "t": "Find a named human for at least fifteen of them - partnerships, influencer marketing, brand, or growth. Check the company site, professional networks, and the credits in other creators' descriptions. An email to a general inbox is an email to nobody.",
+              "m": 25
+            },
+            {
+              "t": "Pull the episode off the slate and outline it in the skeleton.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Cold outreach is a research job with a short writing step at the end. The list is the work; the email itself takes twenty minutes.",
+          "deliverable": "A 30-brand target list in three tiers with an evidence line each and named humans for at least fifteen"
+        },
+        {
+          "day": 282,
+          "dow": "Tue",
+          "title": "Write the one-page media kit with honest ranges, then package and script",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Build the media kit as one page and do not inflate a single number. What goes on it: who watches, written in the plain language of the viewer portrait you rebuilt on Day 126; your honest recent numbers as ranges over a stated window; the three formats you make; two links to your best work; three integration options; and how to contact you. What stays off it: a follower count from a platform you abandoned, and any screenshot cropped to a flattering week.",
+              "m": 40
+            },
+            {
+              "t": "Define the three integration options concretely: a 30-second read placed in the first third, a 60-to-90-second integration built into the video's real topic, and a package that adds a short and a newsletter mention. Say what each includes and what it does not. Rates, revisions, usage rights and exclusivity get their proper treatment in week 46, so for now write 'usage and exclusivity by agreement' and either leave rates off the page or give one starting range you can defend out loud.",
+              "m": 25
+            },
+            {
+              "t": "Package and script this week's episode in the templates so the production week stays on rails while the business week runs beside it.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Every number on a media kit is checkable in half a minute. Honest ranges from a small channel win more deals than impressive figures that do not survive a click.",
+          "deliverable": "A one-page media kit with honest ranges and three defined integration options, plus this week's episode packaged and scripted"
+        },
+        {
+          "day": 283,
+          "dow": "Wed",
+          "title": "Record the episode, then shoot a 45-second spec integration for something you truly use",
+          "focus": "Record",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Record the episode in the standing setup, hook first, beats in order.",
+              "m": 55
+            },
+            {
+              "t": "Shoot the spec integration: a 45-second sample read for a product you genuinely use and would recommend unpaid, performed exactly as you would perform it paid - in your own voice, with the specific reason it earns its place in your workflow, and one real limitation named out loud. This single asset does more work than any paragraph of the kit, because it removes the imagination step where deals quietly die.",
+              "m": 30
+            },
+            {
+              "t": "Shoot two verticals, back up, rename, and hand off to the editor with the hook take marked and the spec integration flagged as a separate deliverable with its own deadline.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Show, do not describe. A brand manager who can hear exactly what they would be buying does not have to imagine it, and imagination is where cold pitches lose.",
+          "deliverable": "The episode recorded and a 45-second spec integration shot for a product you actually use"
+        },
+        {
+          "day": 284,
+          "dow": "Thu",
+          "title": "Cut the sample, write a 140-word cold email, and build the follow-up sequence",
+          "focus": "Business",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Cut the spec integration to 45 seconds using the brand kit graphics from Day 257, export it, and upload it unlisted so the media kit can link to it. Unlisted rather than public: it is a sample of your work, not a free advertisement for a company that has not paid you.",
+              "m": 25
+            },
+            {
+              "t": "Write the cold email. Subject line under seven words and specific. First line proving you know their product rather than their mission statement. Three lines on who watches you and what integration you propose for which video. One link to the sample, one to the kit. Exactly one ask, and make it small - a reply, not a call. Under 140 words in total.",
+              "m": 30
+            },
+            {
+              "t": "Write three subject-line variants and the whole follow-up sequence now, so future-you only has to press send: a short nudge on day four, a value follow-up on day eleven that carries a new video or a fresh number, and a warm close-out on day twenty-five that leaves the door visibly open.",
+              "m": 25
+            },
+            {
+              "t": "Build the outreach tracker with columns for brand, human, tier, date sent, subject variant, reply, and next action date. Reuse the tracker shape from Day 142 rather than inventing a new one you will not maintain.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "One ask per email. Two asks halves your reply rate, because the recipient now has a decision to make instead of an answer to give.",
+          "deliverable": "An unlisted 45-second sample integration, a 140-word cold email with three subject variants, a written follow-up sequence, and a live outreach tracker"
+        },
+        {
+          "day": 285,
+          "dow": "Fri",
+          "title": "Send twelve emails in one sitting at four minutes each, then approve and schedule",
+          "focus": "Business",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Send twelve emails in one sitting, four minutes each. Personalise only the subject line, the opening sentence and the proposed integration; leave the rest as the template. Log every send in the tracker with its subject variant. Batching is what makes this survivable - rewriting every paragraph is why most people send three and quietly stop.",
+              "m": 50
+            },
+            {
+              "t": "Watch the editor's cut twice, send one consolidated pass of timecoded notes, then approve.",
+              "m": 25
+            },
+            {
+              "t": "Produce the thumbnail, write metadata, schedule the episode, and log the hours into the dashboard.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Volume and personalisation are both required, so put the personalisation where it is actually read: the subject line and the first sentence. Nobody reaches paragraph three of a stranger's email.",
+          "deliverable": "Twelve personalised cold emails sent and logged with their subject variants, and the episode scheduled"
+        },
+        {
+          "day": 286,
+          "dow": "Sat",
+          "title": "Publish, build the inbound path, and send the second batch of eight",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the launch checklist.",
+              "m": 25
+            },
+            {
+              "t": "Build the inbound path so a brand that finds you can act the same day: a business address in the About section, one line in your description template naming it for partnerships, and the media kit hosted where you control it - your own page or the list's welcome email, not a platform that could disappear.",
+              "m": 25
+            },
+            {
+              "t": "Send the second batch of eight emails, drawn from the tier-three list, logging each one in the tracker as you go. Twenty sends is the week's target and it is deliberately modest, because twenty sends with real follow-ups beats sixty sprayed once.",
+              "m": 25
+            },
+            {
+              "t": "Reply to comments in the first two hours and post the episode to both satellites using the platform doctrine from Day 162.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the episode and add the partnerships line to the About section and description template"
+            },
+            {
+              "p": "X",
+              "a": "Post the episode using the doctrine from Day 162, with the specific claim first"
+            },
+            {
+              "p": "LinkedIn",
+              "a": "Post one short note on what a good sponsored integration looks like in your lane, with the kit linked in your profile"
+            }
+          ],
+          "lever": "Outbound gets the first deal; inbound gets the fifth. Build the path that lets a brand contact you in the week they happen to have budget.",
+          "deliverable": "The episode live, twenty total cold emails sent and tracked, and a working inbound path across About, description and the hosted kit"
+        },
+        {
+          "day": 287,
+          "dow": "Sun",
+          "title": "Light day: read the tracker honestly and write the three reply scripts",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read the tracker without flinching. Cold outreach reply rates are low - directionally in the single-digit percentages - and twenty sends is not a sample of anything. Count replies, count silences, and turn every day-four follow-up into a dated task rather than a good intention.",
+              "m": 15
+            },
+            {
+              "t": "Write the reply script for the three answers you will actually receive: interested, which needs a clear next step and one question; not now, which needs a polite request to be kept on file and a date you will return; and the lowball or free-product offer, which needs a warm decline that does not close the door. Rates and negotiation get their full treatment in week 46, so today you are only writing the tone.",
+              "m": 15
+            },
+            {
+              "t": "Book next week's blocks. Week 42 is affiliates, which is where the trust budget you wrote on Day 280 gets its first real test.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Silence is not rejection at this volume; it is the base rate. Judge the process on sends and follow-ups, which you control, not on replies, which you do not.",
+          "deliverable": "A tracker with every follow-up dated, and written reply scripts for interested, not now, and lowball"
+        }
+      ]
+    },
+    {
+      "week": 42,
+      "phase": "Monetize",
+      "theme": "Affiliates and product research that does not sell out",
+      "goal": "Build the recommendation layer as an asset instead of a habit: a resources page grouped by the job people are trying to do, links routed through a redirect you control, disclosure said out loud and early, and a toolkit episode that is useful to somebody who buys nothing.",
+      "milestone": "A live resources page exists with per-placement tracking and disclosure at the top, links are retrofitted into the six old videos where the question is genuinely asked, and the toolkit episode has shipped with the downsides named on camera.",
+      "kpi": "Clicks per placement from the link sheet - description against pinned comment against resources page - plus the comment-tone check on the toolkit video against your usual videos.",
+      "watchOut": "Recommending for the payout rather than the use. Viewers detect it faster than you expect and remember it far longer than you would like. The other trap is expecting money: the first affiliate payment is small and slow, and if that is your motivation this week you will over-link and spend trust you cannot buy back.",
+      "days": [
+        {
+          "day": 288,
+          "dow": "Mon",
+          "title": "Cross-reference what you actually use against what viewers keep asking about",
+          "focus": "Research",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Inventory everything you genuinely use: camera, microphone, light, software, the chair, the plugin, the book, the service. Then cross-reference against the comment bank from Day 120 and pull the ten 'what do you use' questions that appear most often. Where those two lists overlap is your recommendation list, and nowhere else on either list is.",
+              "m": 30
+            },
+            {
+              "t": "Apply the 30-day rule: strike anything you have used for less than a month, and anything you have quietly stopped using. If you cannot name a specific moment it saved you time or made the work better, it is not a recommendation, it is a link.",
+              "m": 20
+            },
+            {
+              "t": "For each survivor write two lines: who it is right for, and who should not buy it. The second line is the entire difference between a resources page people trust and one they scroll past on their way to the video.",
+              "m": 25
+            },
+            {
+              "t": "Pull the episode off the slate. This week it is your honest toolkit or workflow video, and it carries one hard rule you write down now: it must be genuinely useful to a viewer who buys nothing at all.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Recommend only what you use, and always name who should not buy it. The downside line is precisely what makes the upside believable.",
+          "deliverable": "A recommendation list built from the overlap of what you use and what viewers keep asking about, each item with a who-it-is-not-for line"
+        },
+        {
+          "day": 289,
+          "dow": "Tue",
+          "title": "Check the programs, build the tracked link sheet, and script the disclosure at 0:20",
+          "focus": "Script",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Check the programs. For each item on the list find whether an affiliate or referral program exists, what its terms say about disclosure and where links may be placed, and whether the payout is one-off or recurring. Note the ones with no program at all - you are still recommending those, unlinked, because the page serves the reader first and the payout second.",
+              "m": 30
+            },
+            {
+              "t": "Build the link sheet: one row per product with the destination, the program, and a distinct tracking identifier for each placement, so a click from the resources page, from a description and from a pinned comment can be told apart. If you cannot separate placements, the week 48 library audit will have nothing to learn from.",
+              "m": 20
+            },
+            {
+              "t": "Package and script the episode with the buy-nothing rule enforced segment by segment: every section teaches a method that works with cheaper or free gear first, and only then names the paid option as an upgrade rather than a requirement. Write the disclosure into the script at roughly 0:20, in your own plain words, never in legal boilerplate and never at the end.",
+              "m": 45
+            }
+          ],
+          "platform": [],
+          "lever": "Disclose early, plainly and out loud. Early disclosure costs a sliver of retention and buys the only thing that makes recommendations work at all.",
+          "deliverable": "A checked program list, a link sheet with per-placement tracking identifiers, and a scripted episode with disclosure written in at 0:20"
+        },
+        {
+          "day": 290,
+          "dow": "Wed",
+          "title": "Record with proof shots of things you own, and one downside take per product",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Record the episode with the disclosure line delivered exactly as scripted - early, in your own voice, and without apologising for it. Apologising for a disclosure teaches viewers there is something to apologise for.",
+              "m": 55
+            },
+            {
+              "t": "Shoot the proof: close-ups of the actual items you own, wear marks and scratches included, plus at least one shot of a thing being used rather than presented. Box shots and stock photography are what a review looks like when nobody in it owns anything.",
+              "m": 25
+            },
+            {
+              "t": "Record one downside line per recommended product as a separate take, so the editor can drop them in as a recurring beat with its own graphic. Then hand off the footage with that beat marked in the notes.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Proof of ownership is the cheapest credibility available: one scratched, obviously used object on camera says more than a paragraph of adjectives.",
+          "deliverable": "The episode recorded with early disclosure, proof shots of owned items, and one downside take per product"
+        },
+        {
+          "day": 291,
+          "dow": "Thu",
+          "title": "Build the resources page and route every link through a redirect you control",
+          "focus": "Build",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Apply to the programs on the list. Expect a mix of instant approvals, polite rejections at your size, and silence. Note which ones said no and diary a re-application for the week 48 audit, because the answer at your next size is often different.",
+              "m": 25
+            },
+            {
+              "t": "Build the resources page as a durable asset rather than a link dump: grouped by the job somebody is trying to do rather than by product category, each entry carrying its who-it-is-for and who-it-is-not-for lines, and the disclosure at the top of the page written as a sentence a human would actually say.",
+              "m": 40
+            },
+            {
+              "t": "Wire every link through one redirect layer you control, so the day a program changes or you stop using something you edit one row instead of forty video descriptions. This single decision is what turns the page into an asset instead of a maintenance job you will resent by spring.",
+              "m": 20
+            },
+            {
+              "t": "Test every link on your phone, including the redirect and every tracking identifier, then click through one from a video description to confirm the placements really are separable.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Own the redirect layer. Links you control can be changed once; links pasted into forty descriptions are permanent mistakes with a delayed fuse.",
+          "deliverable": "A live resources page grouped by job to be done, disclosure at the top, and every link routed and tested through a redirect you control"
+        },
+        {
+          "day": 292,
+          "dow": "Fri",
+          "title": "Write the ratio rule, retrofit six videos only, and run the buy-nothing check",
+          "focus": "Package",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Write the ratio rule into the brand sheet from Day 259: how many links a video may carry, that a link may never be the reason a segment exists, and that any product you stop using leaves the page within 30 days. Then retrofit links into only the six old videos where the question is actually being asked in the comments - not the whole library. Six relevant placements beat forty irrelevant ones and cost a fraction of the goodwill.",
+              "m": 40
+            },
+            {
+              "t": "Watch the editor's cut and check one thing before the usual notes: does this video still deliver for a viewer who buys nothing? If a segment fails that test, cut the segment rather than softening the disclosure.",
+              "m": 25
+            },
+            {
+              "t": "Send one consolidated pass of timecoded notes, then produce the thumbnail in the template, write metadata, and schedule the episode.",
+              "m": 40
+            }
+          ],
+          "platform": [],
+          "lever": "Place links where the question was already asked. In affiliates, relevance beats reach by a wide margin and costs no trust at all.",
+          "deliverable": "A written ratio rule, links retrofitted into six specifically relevant old videos, and the episode scheduled after passing the buy-nothing check"
+        },
+        {
+          "day": 293,
+          "dow": "Sat",
+          "title": "Publish with one pinned link, and make the downside moment the short",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the launch checklist, then pin a comment carrying one line of disclosure and a single link to the resources page - never a wall of individual product links, which reads as a storefront and performs like one.",
+              "m": 30
+            },
+            {
+              "t": "Cut and post one short built from the strongest downside moment in the video. The clip where you tell people not to buy something is the one that travels, and it happens to also be the honest one.",
+              "m": 25
+            },
+            {
+              "t": "Send the resources page to the list with the same framing you used on camera, and invite replies naming anything missing. Then add the page link to your About section and to the description template so it works without you from now on.",
+              "m": 25
+            },
+            {
+              "t": "Reply to comments in the first two hours, watching specifically for anyone reading the video as a sales pitch. One sceptic is normal. A pattern is data, and you should believe it and fix the next one.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the toolkit episode with a pinned disclosure and one link to the resources page"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post the downside moment as a short"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Send the resources page to the list with the on-camera framing and an invitation to reply"
+            }
+          ],
+          "lever": "One link to one page beats ten links in a description: cleaner for the viewer, far easier for you to maintain, and it compounds instead of expiring with the video.",
+          "deliverable": "The episode live with a pinned disclosure and a single resources link, a downside short published, and the page sent to the list"
+        },
+        {
+          "day": 294,
+          "dow": "Sun",
+          "title": "Light day: read clicks by placement, not money, and set the maintenance rule",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read clicks by placement in the link sheet and deliberately ignore revenue. The first affiliate money is usually small enough to feel undignified and it arrives late; clicks per placement tell you which surface works now. Description, pinned comment and resources page will not be equal, and the ranking is the useful part.",
+              "m": 15
+            },
+            {
+              "t": "Write the quarterly maintenance rule into the Day 259 brand sheet: every quarter, remove anything you have stopped using, refresh the who-it-is-not-for lines, and re-apply to the programs that said no. Diary the first pass into the week 48 library audit so it happens without you remembering.",
+              "m": 12
+            },
+            {
+              "t": "Run the trust check: compare the tone of comments on this video against a normal one, and note whether anybody accused you of selling out. Write the answer down either way, because you will want the record when a bigger offer arrives in week 46.",
+              "m": 8
+            },
+            {
+              "t": "Book next week's blocks. Week 43 builds your first digital product, and the buying-signal buckets you counted on Day 275 have already told you which one it should be.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "Judge affiliates on clicks per placement and comment tone in month one, and on money in month six. The page is the asset; the payout is a lagging symptom.",
+          "deliverable": "A clicks-by-placement read, a diaried quarterly maintenance rule for the resources page, and a trust check against your usual comment tone"
+        }
+      ]
+    }
+  ]
+}
