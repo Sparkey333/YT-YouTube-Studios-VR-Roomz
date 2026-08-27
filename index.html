@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme-default="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YT Studio OS - the whole YouTube year in one app</title>
+<meta name="description" content="An offline-first studio operating system for YouTube creators: a 12-stage per-video playbook, 5 channel concepts, a full 365-day daily plan, SEO and packaging tools, cross-platform distribution, and a video tracker.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0a0b10">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="app" id="app">
+  <!-- shell is rendered by core.js; this is the pre-JS fallback -->
+  <noscript style="padding:40px;display:block;max-width:60ch;margin:0 auto;font-family:system-ui,sans-serif">
+    <h1>YT Studio OS</h1>
+    <p>This app needs JavaScript. It runs entirely in your browser - there is no server and nothing is uploaded anywhere.</p>
+    <p>Prefer to read it on paper? Open <code>docs/GUIDE.md</code> in the repository.</p>
+  </noscript>
+</div>
+
+<!-- Content bundle: generated from /content by tools/build-data.mjs.
+     Shipped as a classic script (not fetched JSON) so the app also runs from file:// -->
+<script src="assets/data/bundle.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/views-plan.js"></script>
+<script src="assets/views-guide.js"></script>
+<script src="assets/views-growth.js"></script>
+</body>
+</html>

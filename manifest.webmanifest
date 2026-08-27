@@ -1,0 +1,22 @@
+{
+  "name": "YT Studio OS - YouTube Studios VR Roomz",
+  "short_name": "Studio OS",
+  "description": "A 365-day plan, a per-video production playbook, channel concepts, SEO tools and a video tracker - offline first.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0b10",
+  "theme_color": "#0a0b10",
+  "categories": ["productivity", "education"],
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Today", "url": "index.html#/today" },
+    { "name": "Video Playbook", "url": "index.html#/video" },
+    { "name": "365-Day Plan", "url": "index.html#/plan" }
+  ]
+}
