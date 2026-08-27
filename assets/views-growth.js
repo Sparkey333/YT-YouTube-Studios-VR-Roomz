@@ -132,8 +132,7 @@ function titleBuilder(X) {
   var f = fs[i]; if (!f) return '';
   var vals = ts('tfVals', {}) || {};
   var out = f.pattern.replace(/\[([^\]]+)\]/g, function (_, k) { return vals[k] || '[' + k + ']'; });
-  var len = out.length;
-  var verdict = len <= 50 ? ['gr', 'Fits everywhere'] : len <= 60 ? ['am', 'Fine on desktop, may clip on mobile'] : ['red', 'Too long - front-load the payoff'];
+  var verdict = titleVerdict(out, f.pattern);
   return card('Title builder',
     '<label class="fld" style="margin-bottom:12px"><span>Formula</span><select class="in" data-change="tfPick">' +
       fs.map(function (x, k) { return '<option value="' + k + '"' + (k === i ? ' selected' : '') + '>' + esc(x.name) + '</option>'; }).join('') +
@@ -146,12 +145,21 @@ function titleBuilder(X) {
       }).join('') + '</div>' +
     '<div class="note info"><b class="t">Your title</b>' +
       '<div style="font-size:17px;font-weight:700;letter-spacing:-.02em;margin:6px 0">' + esc(out) + '</div>' +
-      '<div class="row"><span class="pill ' + verdict[0] + '">' + len + ' chars - ' + verdict[1] + '</span>' +
+      '<div class="row"><span class="pill ' + verdict[0] + '">' + verdict[1] + '</span>' +
       '<button class="btn sm no-print" data-act="copy" data-copy="' + esc(out) + '">Copy title</button></div></div>' +
     '<div class="note tip" style="margin-top:12px"><b class="t">Example</b>' + esc(f.example) + '</div>',
     { tools: '<span class="pill vio">' + esc(f.demand || '') + '</span>' });
 }
 function clampIdx(i, n) { i = parseInt(i, 10) || 0; return n ? Math.max(0, Math.min(n - 1, i)) : 0; }
+/* Length only means something once the slots hold real words - scoring the
+   raw pattern would just measure the placeholder names. */
+function titleVerdict(out, pattern) {
+  if (out === pattern) return ['', 'Fill the slots to score the length'];
+  var len = out.length;
+  return len <= 50 ? ['gr', len + ' chars - fits everywhere']
+    : len <= 60 ? ['am', len + ' chars - fine on desktop, may clip on mobile']
+    : ['red', len + ' chars - too long, front-load the payoff'];
+}
 A.act.tfPick = function (el) { setTs('tfIdx', parseInt(el.value, 10)); setTs('tfVals', {}); A.save(true); A.rerender(); };
 A.act.tfSlot = function (el) {
   var v = ts('tfVals', {}) || {}; v[el.getAttribute('data-k')] = el.value; setTs('tfVals', v);
@@ -160,10 +168,9 @@ A.act.tfSlot = function (el) {
   var out = f.pattern.replace(/\[([^\]]+)\]/g, function (_, k) { return v[k] || '[' + k + ']'; });
   var box = el.closest('.card').querySelector('.note.info');
   if (box) {
-    var len = out.length;
-    var verdict = len <= 50 ? ['gr', 'Fits everywhere'] : len <= 60 ? ['am', 'Fine on desktop, may clip on mobile'] : ['red', 'Too long - front-load the payoff'];
+    var verdict = titleVerdict(out, f.pattern);
     box.innerHTML = '<b class="t">Your title</b><div style="font-size:17px;font-weight:700;letter-spacing:-.02em;margin:6px 0">' + esc(out) + '</div>' +
-      '<div class="row"><span class="pill ' + verdict[0] + '">' + len + ' chars - ' + verdict[1] + '</span>' +
+      '<div class="row"><span class="pill ' + verdict[0] + '">' + verdict[1] + '</span>' +
       '<button class="btn sm no-print" data-act="copy" data-copy="' + esc(out) + '">Copy title</button></div>';
   }
 };
@@ -181,7 +188,7 @@ function thumbScorer(X) {
     '<div class="row" style="gap:20px;margin-bottom:16px">' + A.ring(p, 'score', 96) +
       '<div style="flex:1;min-width:200px"><span class="pill ' + verdict[0] + '" style="font-size:13px;padding:6px 12px">' + verdict[1] + '</span>' +
       '<p class="mut tiny" style="margin-top:8px">Weighted score ' + got + ' of ' + max + '. Tick only what is genuinely true - lying to yourself here costs you a week of views.</p>' +
-      '<button class="btn sm ghost no-print" data-act="resetThumb" style="margin-top:8px">Reset for next thumbnail</button></div></div>' +
+      '<button class="btn sm no-print" data-act="resetThumb" style="margin-top:10px">Reset for next thumbnail</button></div></div>' +
     items.map(function (i) {
       return '<div class="chk"><input type="checkbox" id="ts_' + esc(i.id) + '"' + (st[i.id] ? ' checked' : '') +
         ' data-change="thumbTick" data-id="' + esc(i.id) + '">' +
@@ -228,16 +235,20 @@ function doctor(X) {
   var d = items.filter(function (i) { return i.id === sel; })[0];
   return card('Retention doctor',
     '<p class="mut tiny" style="margin-bottom:14px">Pick the pattern that matches your last video. Fix one thing at a time - changing five variables at once teaches you nothing.</p>' +
-    '<div class="row" style="margin-bottom:16px">' + items.map(function (i) {
-      return '<button class="btn sm' + (sel === i.id ? ' pri' : '') + '" data-act="dxPick" data-id="' + esc(i.id) + '">' + esc(i.symptom) + '</button>';
-    }).join('') + '</div>' +
+    '<label class="fld" style="margin-bottom:16px"><span>What happened to your last video?</span>' +
+    '<select class="in" data-change="dxPick">' +
+      '<option value=""' + (sel ? '' : ' selected') + '>Pick the pattern that matches...</option>' +
+      items.map(function (i) {
+        return '<option value="' + esc(i.id) + '"' + (sel === i.id ? ' selected' : '') + '>' + esc(i.symptom) + '</option>';
+      }).join('') +
+    '</select></label>' +
     (d ? '<div class="note info"><b class="t">What it means</b>' + md(d.meaning) + '</div>' +
       '<div class="grid g2" style="margin-top:14px">' +
         '<div class="note tip"><b class="t">Do this</b>' + list(d.do) + '</div>' +
         '<div class="note bad"><b class="t">Do not</b>' + list(d.dont) + '</div>' +
       '</div>' : '<div class="dim tiny">Select a symptom above.</div>'));
 }
-A.act.dxPick = function (el) { setTs('dxSel', el.getAttribute('data-id')); A.save(true); var y = window.scrollY; A.rerender(); window.scrollTo(0, y); };
+A.act.dxPick = function (el) { setTs('dxSel', el.value || null); A.save(true); var y = window.scrollY; A.rerender(); window.scrollTo(0, y); };
 
 /* ============================ DISTRIBUTION ============================ */
 A.views['distribute'] = function (params) {

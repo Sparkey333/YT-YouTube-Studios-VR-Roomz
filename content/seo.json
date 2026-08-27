@@ -1,0 +1,957 @@
+{
+  "intro": "This is the research and packaging lab. Everything here answers three questions in order: does anyone want this video, will they click it, and if they did not click or did not stay, what exactly do you change next time. Work it in that order. Most new channels invert it - they film first, then try to package a video nobody asked for, then blame the algorithm. Budget 90 minutes a month for the demand research in this module, 45 minutes per video for packaging, and 20 minutes per video for the diagnostic pass 7 to 14 days after publishing. If you only have one hour a week to spend outside filming, spend it on titles and thumbnails; that is where the leverage is.",
+  "philosophy": [
+    "YouTube is not ranking your video against other videos in a league table. It is filling one person's next slot with whatever it predicts that person will watch and be glad they watched. Every signal it uses - clicks, watch time, returning viewers - is a proxy for that one prediction. Design for the person, and the signals follow.",
+    "You have two separate jobs and they fail separately. Being found is a demand problem: does a real group of people already want this thing? Being clicked is a packaging problem: does your title and thumbnail promise a payoff worth 12 minutes of a stranger's evening? A great video with dead demand gets 40 views. A great video with live demand and weak packaging gets 200. Diagnose which one broke before you change anything.",
+    "Packaging is the bottleneck on almost every new channel. Your video quality is usually good enough to hold the people who click; the problem is that too few click. Spend 45 minutes on the title and thumbnail before you write the script, and treat that pair as the brief the video has to deliver on.",
+    "Keyword stuffing does nothing. Words in your title and description help YouTube understand what your video is about and match it to search queries, but repeating a phrase five times does not multiply anything - it just makes a human reader skip you. Write the phrase a searcher would actually type, once, near the front, and spend the rest of the title on the reason to click.",
+    "The click is a promise and retention is the receipt. If the thumbnail implies a dramatic result and the first 30 seconds do not visibly start delivering it, you get the click and lose the viewer, and that trade makes your next video harder to distribute. Never promise something the footage cannot pay off.",
+    "Your best research tool is a comment section, not a keyword tool. Keyword tools tell you the words people type; comments tell you the sentence they would say out loud, the thing they are stuck on, and the words they use for it. Titles written from comment language outperform titles written from tool exports, because they sound like a person and not a query.",
+    "Ideas fail far more often than execution does. A mediocre execution of an idea people already want beats a beautiful execution of an idea nobody asked for, every single time. Kill bad ideas at the 20-minute research stage, not at the 12-hour edit stage."
+  ],
+  "demandTypes": [
+    {
+      "type": "Search",
+      "howItWorks": "Someone types a specific question or product name into the search bar and picks from a list of results. They arrived with intent, they are comparing your thumbnail against 8 to 20 competing ones on the same page, and they will leave the second the video does not look like the answer. Traffic starts slow and builds, and a good search video keeps earning views for months or years.",
+      "signals": [
+        "You can write the exact phrase a person would type, in their words, and it makes sense as a sentence on its own",
+        "YouTube autocomplete finishes the phrase for you when you type the first three or four words",
+        "The existing results are clearly answering the same question rather than being loosely related",
+        "The idea has a definite ending - the viewer either got the answer or did not",
+        "Demand is steady rather than event-driven: people will type this next January too"
+      ],
+      "bestFormats": [
+        "Step-by-step tutorial with the result shown in the first 15 seconds",
+        "Fix-it or troubleshooting video organised by symptom",
+        "Buying comparison between two or three named options",
+        "Definition or explainer for a term people keep hearing and not understanding",
+        "Setup or first-time walkthrough for a specific tool, recipe, or process"
+      ],
+      "titleStyle": "Front-load the searched phrase in the first 3 to 5 words, then add one differentiator. Clarity beats cleverness here - a curiosity gap makes you look like you are not the answer. Example shape: the phrase, then a qualifier like (Step by Step) or (Beginner Friendly) or the year.",
+      "thumbStyle": "Show the end state or the object itself, large, with 2 to 4 words of text that add something the title does not. Avoid a shocked face on a pure search video; the viewer wants competence, not drama. Make it obvious at a glance that your video is the specific thing they typed.",
+      "payoff": "Compounding, low-maintenance views. A search video can deliver a trickle of viewers every week for years and quietly builds your subscriber base with people who had a real problem you solved.",
+      "risk": "Ceiling. Search demand for a phrase is capped by how many people type it, so a perfect search video can top out at a few thousand views. It also puts you on a results page against channels with more authority, so you need clearly better packaging to win the click."
+    },
+    {
+      "type": "Browse",
+      "howItWorks": "Your video appears on the home feed of someone who is not looking for anything in particular - they opened the app to be entertained or to see what is new. There is no query to match, so YouTube is betting on the topic, your track record with similar viewers, and whether the packaging stops a thumb. Traffic is spiky: nothing for days, then a surge if the test batch responds.",
+      "signals": [
+        "The idea is interesting to someone who has never heard of the topic before",
+        "You cannot write it as a search phrase without it sounding strange",
+        "The appeal is a story, a result, a stakes-driven question, or a strong opinion rather than an answer",
+        "Similar videos on other channels have wildly uneven view counts - some huge, most small - which is the fingerprint of feed distribution",
+        "It would still be interesting if the viewer never does the thing themselves"
+      ],
+      "bestFormats": [
+        "Challenge or self-experiment with a visible outcome",
+        "Story or build documented over time with a before and after",
+        "Strong-opinion essay that takes a real position and defends it",
+        "Ranking or tier list of things the audience already has feelings about",
+        "Behind-the-scenes of a process most people never get to see"
+      ],
+      "titleStyle": "Sell the stakes or the surprise in the first 4 words. No searched phrase required. Concrete nouns and numbers beat adjectives: a specific constraint, an unexpected result, or a clear conflict. Keep it under about 55 characters so nothing important gets cut on a phone.",
+      "thumbStyle": "One idea, big. Face with a real, readable emotion works here when the emotion matches the video. High contrast between subject and background, 3 words of text maximum, and a visual that raises a question the title answers or vice versa - never say the same thing twice.",
+      "payoff": "Scale. Browse is where the 10x video comes from, because the audience is everyone rather than the people who typed a phrase. It is also how you get discovered by people who did not know your topic existed.",
+      "risk": "Volatility and vanity. Browse views arrive fast, often from people with no ongoing interest, and can leave you with a big number and no subscribers. Chasing browse too early also pushes you toward exaggerated packaging you cannot pay off."
+    },
+    {
+      "type": "Suggested",
+      "howItWorks": "Your video shows in the sidebar or the next-up slot beside a video the viewer is already watching. YouTube is looking for the natural next thing for someone in that exact mood. This is the traffic source most under-used by new channels and the easiest one to engineer, because you can choose which video you want to sit beside.",
+      "signals": [
+        "You can name a specific existing video, or a specific type of video, that a viewer would just have finished before wanting yours",
+        "Your idea is the logical follow-up question, the next step, or the counter-argument to something popular",
+        "The topic has a cluster of channels covering it, meaning there is an established viewing session to join",
+        "The idea works as part 2 of something without needing part 1 to be yours"
+      ],
+      "bestFormats": [
+        "The next step after a popular beginner video (they learned what it is, you show how to do it)",
+        "The counter-take or the reality check on a widely shared claim",
+        "A deeper dive into one detail a broad video skipped over",
+        "Your own sequel or series episode that continues a session you already own"
+      ],
+      "titleStyle": "Use the same vocabulary as the videos you want to sit beside, then differentiate on angle. If the neighbouring videos say beginner, do not say entry-level. Matching language helps both the system and the human recognise you as the same session.",
+      "thumbStyle": "Visually adjacent but not identical to the videos it will appear next to. Same subject matter, obviously different treatment: if everyone uses a dark background with white text, use a bright one. You want to be recognised as related and then chosen as different.",
+      "payoff": "Borrowed audience with real intent. A viewer arriving from suggested is already 10 minutes into the topic and warmed up, so they watch longer and subscribe at a better rate than a cold browse viewer.",
+      "risk": "You are dependent on someone else's video staying popular, and you can end up making derivative content that only makes sense in someone else's shadow. Build at least one video a month that stands alone."
+    },
+    {
+      "type": "Shorts feed",
+      "howItWorks": "A vertical video is served full-screen to a viewer who is swiping. There is no thumbnail and no title decision - the first frame and the first spoken second are the entire packaging. The decision the viewer makes is not click or not click, it is swipe or stay, and it happens in under two seconds, repeatedly, for the whole runtime.",
+      "signals": [
+        "The idea has a single point that lands in under 45 seconds with nothing left over",
+        "There is a visual hook in the very first frame - motion, a result, something odd, a face mid-sentence",
+        "The topic is broad enough that a total stranger gets it with zero context",
+        "You would lose nothing by cutting the setup entirely and starting at the punchline"
+      ],
+      "bestFormats": [
+        "One tip, demonstrated not explained, with the result visible immediately",
+        "A myth stated then broken in one sentence",
+        "A quick before and after with the after shown first",
+        "One surprising number, fact, or comparison with visual proof",
+        "A 20-second answer to a question you get constantly"
+      ],
+      "titleStyle": "Short titles still matter for search and for context, so write a plain descriptive line of 4 to 8 words. The real work is the on-screen text in the first frame: 3 to 6 words that state the promise. Put that text in the top third so the interface does not cover it.",
+      "thumbStyle": "There is effectively no thumbnail in the feed, so treat the first frame as the thumbnail: something is already happening, a face is already talking, or the finished result is already on screen. Never open on a static logo, a countdown, or an empty room.",
+      "payoff": "Cheap reach and fast feedback. You can test 10 hooks in a week for the cost of one long video, and the ones that hold attention tell you which long-form ideas to invest 12 hours in.",
+      "risk": "Shorts viewers convert to long-form viewers at a much lower rate than search or suggested viewers, so a big Shorts number can sit next to a flat channel. Treat Shorts as a hook testing lab and an on-ramp, not as the business."
+    }
+  ],
+  "keywordWorkflow": {
+    "goal": "Walk out with 10 validated video ideas, each with a working title, a named demand type, and a one-line reason a real person would click - so that for the next 10 videos you never sit down to a blank page or film something nobody asked for.",
+    "timebox": "90 minutes, once a month, in one sitting. Do it on a night when you are not also filming. If you only have 45 minutes, run steps 1 through 5 and stop; five validated ideas is still a month of work you do not have to improvise.",
+    "steps": [
+      {
+        "n": 1,
+        "do": "Write your viewer in one sentence",
+        "detail": "Spend 5 minutes. Name one specific person: what they are trying to do, what they have already tried, and what they own or know already. Example: someone who bought their first espresso machine three weeks ago, is getting sour shots, and does not own a scale. Not demographics - situation. Every idea after this gets judged against this one person.",
+        "output": "One sentence pinned at the top of your idea document."
+      },
+      {
+        "n": 2,
+        "do": "Dump 20 seed phrases without judging them",
+        "detail": "Spend 10 minutes. Write every phrase your person might type or say: problems, product names, comparisons, how-to phrases, and the dumb questions they would be embarrassed to ask. Do not filter, do not check volume, do not stop to research. Twenty is the target because the good ones are usually numbers 14 to 20, after the obvious ones are out of your head.",
+        "output": "A list of 20 raw phrases."
+      },
+      {
+        "n": 3,
+        "do": "Run every seed through search autocomplete",
+        "detail": "Spend 15 minutes. Type each seed into the YouTube search bar and write down every suggestion it offers - those come from what people actually search. Then retype the seed with the alphabet trick: seed plus a, seed plus b, and so on for a handful of letters, plus the words how, why, best, without, and vs. Capture the suggestions verbatim, including the awkward phrasing.",
+        "output": "40 to 80 real phrases in the exact words people type."
+      },
+      {
+        "n": 4,
+        "do": "Check what already exists for your best 15 phrases",
+        "detail": "Spend 15 minutes. Search each phrase and read the first screen of results. Note three things per phrase: how old the top results are, whether small channels are winning slots alongside big ones, and whether the existing videos actually answer the phrase or just dance near it. A page of five-year-old videos and vague titles is an opening. A page of recent, precise, well-packaged videos from big channels is a wall - skip it for now.",
+        "output": "Each phrase marked opening, crowded, or dead."
+      },
+      {
+        "n": 5,
+        "do": "Mine comments for the sentence behind the phrase",
+        "detail": "Spend 15 minutes. Open the top 3 videos for your best openings and sort comments by newest. Read 30 to 50. You are hunting for three things: a question the video did not answer, a complaint that the video was too long or too basic, and the exact wording people use for the problem. Copy 10 comments verbatim into your notes. This is where your title language comes from.",
+        "output": "10 verbatim comments and at least 3 unanswered questions."
+      },
+      {
+        "n": 6,
+        "do": "Cluster the phrases into 10 video-sized ideas",
+        "detail": "Spend 10 minutes. Five phrases that are the same question in different words are one video, not five. Group them, then write the single idea that covers the cluster. If a cluster is too big to cover in 12 minutes, split it by audience level (first-timer versus person who already tried) rather than by sub-topic - level splits give you two videos people actually pick between.",
+        "output": "10 idea lines, each with its cluster of phrases underneath."
+      },
+      {
+        "n": 7,
+        "do": "Tag each idea with its demand type",
+        "detail": "Spend 5 minutes. Label each idea Search, Browse, Suggested, or Shorts using the signals in the demand types section. If you cannot decide, it is usually Browse pretending to be Search - which means the title needs to sell stakes rather than match a phrase. The tag decides your title style and your thumbnail style, so do not skip it.",
+        "output": "Every idea labelled with one demand type."
+      },
+      {
+        "n": 8,
+        "do": "Write the title and describe the thumbnail before anything else",
+        "detail": "Spend 10 minutes. For each idea write one working title under 60 characters and one sentence describing the thumbnail image. If you cannot describe an image that would make a stranger stop, the idea is not ready - park it. This is the cheapest possible kill point: 60 seconds per idea instead of 12 hours per video.",
+        "output": "10 title and thumbnail pairs."
+      },
+      {
+        "n": 9,
+        "do": "Run the validation checks and kill at least two",
+        "detail": "Spend 10 minutes. Take each idea through the validation checklist in this module. Expect to kill two or three - that is the checklist working, not you failing. An idea that survives with a note like the payoff is thin gets one rescue attempt: change the angle, not the topic.",
+        "output": "6 to 8 surviving ideas, each with a written reason it survived."
+      },
+      {
+        "n": 10,
+        "do": "Rank by effort against confidence and schedule the top three",
+        "detail": "Spend 5 minutes. Score each survivor 1 to 5 on how confident you are people want it, and estimate its total production hours honestly. Make your next video the highest confidence one that fits the time you actually have this month, not the most ambitious one. Put the top three in your calendar with dates. Unscheduled ideas rot.",
+        "output": "A ranked queue with the next three videos dated in your calendar."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "YouTube search autocomplete",
+      "cost": "Free",
+      "use": "The fastest read on what people actually type, in their own words, with no tool and no account required. Your first stop for any topic.",
+      "how": "Type your topic into the YouTube search bar and do not press enter. Write down every suggestion. Then repeat with a trailing letter: topic plus a, topic plus b, through the alphabet for the letters that matter, and with the words how, why, best, worst, without, vs, and for beginners. Ten minutes gets you 40 to 80 real phrases. Do it in a private window so your own watch history does not bias the suggestions.",
+      "trap": "Autocomplete tells you a phrase is typed, not how often. Do not assume a suggestion means high volume, and do not build a whole month around one suggestion without checking whether anyone has already answered it well."
+    },
+    {
+      "source": "The search results page and its filters",
+      "cost": "Free",
+      "use": "Judging whether a phrase is an opening or a wall, and how stale the current answers are.",
+      "how": "Search your phrase, then use the filters to sort by upload date and to restrict to this year. Ask three questions: are the top results older than two years, are any small channels holding slots, and do the titles actually match the phrase or just orbit it. Then filter by view count and note whether the winners are recent - a recent video with high views on a specific phrase means demand is live right now.",
+      "trap": "Your logged-in results are personalised by your own watch history, so you will see your favourite channels ranked higher than a stranger would. Always check in a private window before you conclude a niche is crowded."
+    },
+    {
+      "source": "Competitor upload tabs sorted by popular",
+      "cost": "Free",
+      "use": "Seeing which topics carry a channel, in one screen, without guessing.",
+      "how": "Open 5 channels serving your viewer. On each, go to the videos tab and sort by most popular. Write down the top 5 and, next to each, roughly how many times its views exceed the channel's typical video. A video doing several times the channel's normal number is a demand signal about the topic, not about that channel. Then check the dates - if the outliers are all old, the topic may have cooled.",
+      "trap": "Copying an outlier title word for word puts you head to head with a video that already owns the slot. Take the demand, change the angle: a different level, a different constraint, an updated version, or the follow-up question the original left open."
+    },
+    {
+      "source": "Comment mining on competitor videos",
+      "cost": "Free",
+      "use": "Finding the unanswered question and stealing the exact words people use for their problem. This is the single highest-yield free source.",
+      "how": "Open the top 3 videos for your topic, set comments to newest first, and read 30 to 50 per video. Copy verbatim anything that is a question, a complaint about pace or level, or a sentence starting with what about or does this work if. Fifteen minutes per topic. Sort your captures into three piles: next video ideas, title phrases, and objections to handle inside the video.",
+      "trap": "The loudest commenters are the most advanced viewers, and they will pull you toward niche edge cases that most of your audience does not care about. Weight a question by how many times you see it across different videos, not by how confidently it was asked."
+    },
+    {
+      "source": "Your own comments, replies, and direct messages",
+      "cost": "Free",
+      "use": "The highest-quality signal you will ever get, because it comes from people who already chose you.",
+      "how": "Once a week, spend 15 minutes reading your last two videos' comments with a document open. Log every question in one list. When the same question appears three times, it is a video. Reply to the asker when you publish it - that is your first watcher and often your first comment on the new upload.",
+      "trap": "On a small channel this well is shallow, and you can end up making videos for the five people who talk instead of the five hundred who watch silently. Balance it with autocomplete and forum mining until your comment volume is steady."
+    },
+    {
+      "source": "Forums and Q and A sites",
+      "cost": "Free",
+      "use": "Reading long, honest problem descriptions from people who are stuck, months before those problems become searched phrases.",
+      "how": "Find the two or three busiest forums, subreddits, or Q and A communities for your topic. Sort by top posts of the past month, then read the questions with high reply counts. Note the ones where the answers are long, contradictory, or condescending - those are videos, because the written answers are failing. Copy the title of the thread as your starting point for a video title.",
+      "trap": "Forum regulars are far more expert than your average viewer, so their hot topics can be several levels above where your audience actually is. Translate the thread down a level before you make it a video."
+    },
+    {
+      "source": "Retail review mining",
+      "cost": "Free",
+      "use": "Finding the specific fear or frustration behind a purchase decision, which is what buying-comparison videos have to resolve.",
+      "how": "Find the product or category on a large retail site and read the 3-star reviews first - they are the most honest, because they list both what worked and what did not. Then read the 1-star reviews for the failure modes. Twenty reviews gives you the objections your comparison video must answer and often gives you the title outright, because a common complaint phrased as a question is a searchable video.",
+      "trap": "Reviews are full of manufactured and incentivised text. Never quote a review as fact, and never cite numbers from them. Use them for the shape of the concern, then verify the concern yourself before you claim anything."
+    },
+    {
+      "source": "Trend explorers",
+      "cost": "Free",
+      "use": "Telling the difference between rising interest, stable interest, and a spike that has already passed - and finding seasonality you can plan around.",
+      "how": "Put your topic into a public trend explorer, set the range to five years, and look at the shape rather than the number. Flat and high means evergreen: make it whenever. Repeating annual humps mean seasonal: publish 3 to 4 weeks before the rise starts. A single spike a year ago means the moment is gone. Also check the related and rising query lists for phrasing you did not think of.",
+      "trap": "These tools measure web search interest, not YouTube interest, and the two diverge. Use them for shape and timing only, then confirm the demand exists on YouTube itself with autocomplete and the results page."
+    },
+    {
+      "source": "Keyword tool free tiers and browser extensions",
+      "cost": "Freemium",
+      "use": "Getting a rough volume and competition read on a shortlist of phrases you have already chosen by hand.",
+      "how": "Once you have 10 to 15 candidate phrases from free research, drop them into a free tier tool to sort them relatively - which of your candidates is bigger than the others. Use it to rank, never to discover. Cap it at 15 minutes; free tiers ration lookups and the marginal phrase is rarely worth the wait.",
+      "trap": "The volume numbers are estimates built from models, not measured counts, and different tools disagree wildly on the same phrase. Treat them as directional ranking only. Also watch for the tool's own score encouraging you to make videos with no human appeal just because a number is green."
+    },
+    {
+      "source": "The search terms report inside your own analytics",
+      "cost": "Free",
+      "use": "Learning what people typed to reach videos you already published - the only demand data that is definitely about you.",
+      "how": "In your channel analytics, open the traffic source detail for YouTube search on your best-performing video and read the list of terms. Two moves: make a dedicated video for any term that is close but not exactly what the video covered, and rewrite the existing title if a term shows up repeatedly that your title does not contain. Do this monthly, 10 minutes.",
+      "trap": "The list is sparse on a small channel and can be dominated by one accidental phrase. Do not restructure your channel around three data points; wait until a term shows up across two or more videos."
+    },
+    {
+      "source": "Real-life questions from people in front of you",
+      "cost": "Free",
+      "use": "Idea supply that no competitor is mining, phrased the way a person actually speaks.",
+      "how": "Carry a note on your phone. Every time someone asks you something about your topic - at work, at the club, in a class you teach, in a group chat - write the question in their exact words within the hour. Once a month, review the list and mark the ones asked by more than one person. Those are videos with pre-validated demand and a ready-made title.",
+      "trap": "The people around you are not a random sample of the internet, and their questions may be specific to your local context or your workplace. Sanity check each one against autocomplete before you build a video on it."
+    },
+    {
+      "source": "Paid keyword and competitor research suites",
+      "cost": "Paid",
+      "use": "Saving hours per month once you are publishing consistently and the manual process is the bottleneck - not before.",
+      "how": "Only subscribe after you have published 20 videos and have a repeatable format, so you can tell whether the tool changed your results. Use it for two jobs: bulk-ranking a large phrase list, and monitoring which videos on competitor channels are outperforming their baseline right now. Give it a 30-day trial with a written question you want answered, and cancel if it does not answer it.",
+      "trap": "The tools will happily fill your calendar with technically valid, deeply boring videos, and the subscription creates a feeling of progress that is not progress. The free stack in this list gets a new channel to 50 videos comfortably; buy time back only when your time is genuinely the constraint."
+    }
+  ],
+  "validation": {
+    "intro": "Run every idea through these checks before you write a single line of script. Each one takes 2 to 5 minutes, so the full pass costs about 20 minutes per idea - against 10 to 14 hours for the video itself. Expect to kill roughly a third of your ideas here; that is the checklist earning its place. Two fails means kill it. One fail means fix the specific thing that failed, then re-run that check.",
+    "checks": [
+      {
+        "check": "The one-sentence promise test: write what the viewer will be able to do, decide, or understand after watching, in one sentence, without using the words about or various",
+        "pass": "You wrote it in under 60 seconds and it names a concrete outcome, like know which of these two cameras to buy for indoor video under a set budget.",
+        "fail": "Your sentence is a topic, not a promise (a video about lighting). Kill it or narrow it until an outcome appears - lighting for a desk setup in a room with one window is a promise; lighting is not."
+      },
+      {
+        "check": "The stranger test: read only your title and thumbnail description to someone outside your niche and ask them what they think the video contains",
+        "pass": "They describe the video roughly correctly and can tell you who it is for, within about 5 seconds of looking.",
+        "fail": "They hesitate, ask what a word means, or describe a different video. Rewrite the title in plain words - jargon in the title is the most common silent killer of a good video."
+      },
+      {
+        "check": "The already-answered test: search your exact phrase and watch the first 60 seconds of the top two results",
+        "pass": "The existing answers are stale, incomplete, badly paced, or aimed at a different level than your viewer, and you can say in one sentence what yours does differently.",
+        "fail": "A recent, well-packaged video already nails it and you cannot name your difference. Either find the follow-up question it left open or move on - do not make a slightly worse version of a video that already exists."
+      },
+      {
+        "check": "The click reason test: name the specific reason a person stops scrolling, in one line, and check it is not just because it is useful",
+        "pass": "You can point to a stake, a surprise, a constraint, a comparison, or an urgent problem - something with tension. For example, doing it with a limit that sounds impossible, or a result that contradicts common advice.",
+        "fail": "Your best reason is people should know this. Nobody clicks on should. Add a constraint, a number, a conflict, or a visible result, or park the idea."
+      },
+      {
+        "check": "The payoff test: can you actually show the thing you are promising with the gear, footage, access, and skill you have right now",
+        "pass": "You can list the specific shots or demonstrations that prove the promise, and you own or can borrow everything needed within your production window.",
+        "fail": "The proof requires equipment you do not have, a location you cannot access, or a result you have not personally achieved. A promise you cannot show becomes a talking-head video that under-delivers on its own thumbnail."
+      },
+      {
+        "check": "The time-budget test: estimate total hours from script to upload, honestly, then add 40 percent",
+        "pass": "The adjusted estimate fits in the hours you genuinely have before your publish date, with your day job and life already subtracted.",
+        "fail": "It does not fit. Do not compress the edit - shrink the scope instead. Cut the video from three examples to one, or from a full build to the single hardest step, and keep the release date."
+      },
+      {
+        "check": "The next-video test: if this one works, can you name two follow-ups you would make immediately",
+        "pass": "You can name them in 30 seconds, and they serve the same viewer. That means you are building a body of work rather than a one-off.",
+        "fail": "You cannot think of a second video for the person who liked this one. That is a sign the idea is off your channel's spine - make it only if you are deliberately testing a new direction, and say so in your notes."
+      },
+      {
+        "check": "The honesty test: could you defend the title and thumbnail to the viewer at the end of the video without flinching",
+        "pass": "The thumbnail shows something that genuinely happens in the video and the title states something the video genuinely delivers.",
+        "fail": "The strongest visual is something you staged for the thumbnail and never actually do, or the title implies a result you only partly reached. Fix the packaging to match the truth - an unpaid promise costs you the next video's distribution, not just this one's."
+      }
+    ]
+  },
+  "titleFormulas": [
+    {
+      "name": "Transformation arc",
+      "pattern": "[START STATE] to [END STATE] in [TIME PERIOD]",
+      "example": "Dead Backyard to Full Vegetable Garden in 8 Weeks",
+      "bestFor": "Any topic where the before and after are visually obvious and the middle is a process people want to copy.",
+      "why": "Two concrete states plus a deadline create a story with a beginning and an end, and the viewer can picture the payoff before they click. The time period does the persuading - it says this is achievable.",
+      "demand": "Either"
+    },
+    {
+      "name": "Numbered list",
+      "pattern": "[NUMBER] [THINGS] That [SPECIFIC OUTCOME]",
+      "example": "7 Camera Settings That Fixed My Blurry Indoor Video",
+      "bestFor": "Delivering several small wins where no single one carries a whole video.",
+      "why": "A number promises a finite, skimmable structure, which lowers the perceived cost of clicking. Odd numbers and specific outcomes beat round numbers and vague benefits - 7 settings that fixed something is more credible than 10 amazing tips.",
+      "demand": "Either"
+    },
+    {
+      "name": "Head-to-head versus",
+      "pattern": "[OPTION A] vs [OPTION B]: [THE DECISION THE VIEWER FACES]",
+      "example": "Gas vs Induction: Which One Actually Cooks Better at Home",
+      "bestFor": "Buying decisions, tool choices, and any two options your audience is stuck between.",
+      "why": "People search comparisons by name when they are close to a decision, so the searched phrase is literally in the title. The colon clause promises a verdict, which is the thing comparison videos most often fail to give.",
+      "demand": "Search"
+    },
+    {
+      "name": "Mistake warning",
+      "pattern": "[NUMBER] [TOPIC] Mistakes That [COST OR CONSEQUENCE]",
+      "example": "5 Sourdough Mistakes That Make Your Loaf Flat",
+      "bestFor": "Audiences already trying and failing at the thing.",
+      "why": "Loss lands harder than gain. Someone who is already struggling reads a mistakes title as a diagnosis of their exact problem, and the named consequence lets them self-identify in half a second.",
+      "demand": "Either"
+    },
+    {
+      "name": "Timeline log",
+      "pattern": "I [DID THING] for [DURATION] - Here Is What Happened",
+      "example": "I Cold Showered Every Morning for 60 Days - Here Is What Happened",
+      "bestFor": "Self-experiments where you have genuine before and after data or footage.",
+      "why": "The duration proves effort and the open ending creates a gap the viewer wants closed. It works because you are the evidence, which means nobody else can make your exact video.",
+      "demand": "Browse"
+    },
+    {
+      "name": "Constraint challenge",
+      "pattern": "[ACHIEVEMENT] on a [BUDGET OR LIMIT]",
+      "example": "A Full Home Studio for Under 200 Dollars",
+      "bestFor": "Any topic where the assumed cost, time, or difficulty is a barrier people complain about.",
+      "why": "A hard constraint creates tension and instantly qualifies the audience - the number tells people this video is for them. It also makes the video easy to judge, which drives comments.",
+      "demand": "Either"
+    },
+    {
+      "name": "Direct question",
+      "pattern": "Should You [ACTION] in [SITUATION]?",
+      "example": "Should You Buy a Dehumidifier for a Damp Bedroom?",
+      "bestFor": "Decisions people genuinely type as questions, especially before spending money.",
+      "why": "It mirrors the search phrase exactly and promises a yes or no. The trap to avoid is answering neither - if your video says it depends for 10 minutes, the retention collapses and you train people not to click you again.",
+      "demand": "Search"
+    },
+    {
+      "name": "Contrarian stop",
+      "pattern": "Stop [COMMON PRACTICE] - Do [ALTERNATIVE] Instead",
+      "example": "Stop Warming Up on the Treadmill - Do This Instead",
+      "bestFor": "When you can genuinely defend a position that goes against advice your audience has heard everywhere.",
+      "why": "It creates conflict with something the viewer already believes, and unresolved conflict is what makes a thumb stop. Only use it when you have real reasoning, because an unearned contrarian take gets dismantled in the comments and kills trust.",
+      "demand": "Browse"
+    },
+    {
+      "name": "Beginner path",
+      "pattern": "[SKILL] for Beginners: The First [NUMBER] Things to Learn",
+      "example": "Guitar for Beginners: The First 4 Things to Learn",
+      "bestFor": "The entry point of any skill, and the best first video for a new channel because demand is permanent.",
+      "why": "Beginners are the largest and most anxious group in any topic, and they search for exactly this. Naming a small number reduces the intimidation that stops people from starting, which is the real barrier to the click.",
+      "demand": "Search"
+    },
+    {
+      "name": "Teardown",
+      "pattern": "Why [THING] [WORKS OR FAILS] - Full Breakdown",
+      "example": "Why Cheap Microphones Sound Thin - Full Breakdown",
+      "bestFor": "Analytical channels and anyone who can explain a mechanism with visuals.",
+      "why": "It promises understanding rather than instruction, which appeals to the large group who like to know how things work before they act. The word breakdown sets an expectation of depth, so the video must have structure and evidence.",
+      "demand": "Either"
+    },
+    {
+      "name": "I tried it so you do not have to",
+      "pattern": "I Tried [POPULAR OR DUBIOUS THING] So You Do Not Have To",
+      "example": "I Tried Every Budget Meal Kit So You Do Not Have To",
+      "bestFor": "Testing things that are expensive, tedious, or unpleasant for the viewer to test themselves.",
+      "why": "You are explicitly selling saved effort, which is a clear value exchange. It also gives you permission to be honest and funny about failure, which is more watchable than a straight review.",
+      "demand": "Browse"
+    },
+    {
+      "name": "How to X without Y",
+      "pattern": "How to [DESIRED OUTCOME] Without [COMMON REQUIREMENT]",
+      "example": "How to Film Great Video Without a Second Person",
+      "bestFor": "Any audience blocked by a resource they do not have - money, space, time, help, or equipment.",
+      "why": "The without clause removes the exact objection that stops people from clicking similar videos. It also qualifies hard: everyone who has that constraint feels the title was written for them.",
+      "demand": "Search"
+    },
+    {
+      "name": "Ranking",
+      "pattern": "Ranking Every [CATEGORY] From Worst to Best",
+      "example": "Ranking Every Kitchen Knife I Own From Worst to Best",
+      "bestFor": "Categories where your audience already has opinions and something to argue about.",
+      "why": "Rankings promise a full survey plus a verdict, and they generate disagreement, which generates comments. Worst to best is the better order because it holds the payoff until the end instead of front-loading it.",
+      "demand": "Browse"
+    },
+    {
+      "name": "Short buying list",
+      "pattern": "The Only [NUMBER] [ITEMS] Worth Buying in [YEAR]",
+      "example": "The Only 3 Lenses Worth Buying in 2026",
+      "bestFor": "Crowded product categories where the viewer is overwhelmed by choice.",
+      "why": "Only plus a small number promises a shortcut through decision fatigue, which is the actual pain in a crowded category. The year signals freshness, which matters more in gear than in technique.",
+      "demand": "Search"
+    },
+    {
+      "name": "Speed-run explainer",
+      "pattern": "[COMPLEX TOPIC] Explained in [NUMBER] Minutes",
+      "example": "Compound Interest Explained in 6 Minutes",
+      "bestFor": "Intimidating topics that people avoid because they assume learning takes hours.",
+      "why": "The time cap is a promise about the cost of watching, not just the content, and low perceived cost lifts the click. You must honour it - if you say 6 minutes, the video is 6 to 8 minutes, or the comments will be about the length instead of the topic.",
+      "demand": "Search"
+    },
+    {
+      "name": "Symptom fix",
+      "pattern": "[SPECIFIC SYMPTOM]? Here Is How to Fix It",
+      "example": "Wi-Fi Drops Every Evening? Here Is How to Fix It",
+      "bestFor": "Troubleshooting videos, which have the most urgent and most loyal search audience of all.",
+      "why": "People with a broken thing search the symptom, not the cause, because they do not know the cause yet. Writing the symptom in their words gets you the click; solving it in the first two minutes gets you the subscriber.",
+      "demand": "Search"
+    },
+    {
+      "name": "What nobody tells you",
+      "pattern": "What Nobody Tells You About [COMMON EXPERIENCE]",
+      "example": "What Nobody Tells You About Owning a Van",
+      "bestFor": "Topics where the public story and the lived reality are different, and you have lived it.",
+      "why": "It promises insider knowledge and implies the viewer is about to avoid a mistake other people made. It only works if your points are genuinely non-obvious - if the video lists the well-known downsides, the comments punish you.",
+      "demand": "Browse"
+    },
+    {
+      "name": "Named method",
+      "pattern": "The [NAME] Method: [OUTCOME] in [STEPS OR TIME]",
+      "example": "The Two-Pan Method: Weeknight Dinners in 20 Minutes",
+      "bestFor": "When you have a repeatable process you can teach and reuse across a series.",
+      "why": "Naming a method makes it feel like a system rather than a tip, which raises perceived value and makes it memorable enough for people to recommend in words. It also gives you a franchise you can build follow-up videos on.",
+      "demand": "Either"
+    },
+    {
+      "name": "Watch me build",
+      "pattern": "Building [THING] From Scratch - [STAGE] of [TOTAL]",
+      "example": "Building a Backyard Workshop From Scratch - Part 3 of 6",
+      "bestFor": "Long projects that give you a series with built-in continuity.",
+      "why": "A numbered series creates an ongoing session: people who watch part 3 go looking for parts 1, 2 and 4, which lifts your suggested traffic from your own channel. Always make each part watchable alone by restating the goal in the first 20 seconds.",
+      "demand": "Either"
+    },
+    {
+      "name": "Cheapest path",
+      "pattern": "The Cheapest Way to [OUTCOME] That Actually Works",
+      "example": "The Cheapest Way to Soundproof a Room That Actually Works",
+      "bestFor": "Audiences who have already seen the expensive solution and bounced off the price.",
+      "why": "Cheapest sets the frame and that actually works answers the immediate suspicion that cheap means useless. The two halves work as a question and an answer, which is why the phrase stops a scroll.",
+      "demand": "Either"
+    },
+    {
+      "name": "Audience callout",
+      "pattern": "[TOPIC] for People Who [SPECIFIC SITUATION]",
+      "example": "Meal Prep for People Who Hate Cooking",
+      "bestFor": "Carving a defensible slice out of a huge, crowded topic.",
+      "why": "You cannot beat the big channels on the broad phrase, but they are not making the version for your specific situation. Naming the situation makes the video feel personally addressed and dramatically raises the click rate within that group.",
+      "demand": "Either"
+    },
+    {
+      "name": "Long-term honest review",
+      "pattern": "[TIME] With [THING]: The Honest Review",
+      "example": "6 Months With an Electric Cargo Bike: The Honest Review",
+      "bestFor": "Anything you have genuinely lived with long enough to know what breaks.",
+      "why": "Launch reviews flood every product category in the first month, and almost nobody comes back later. Time-in-use is the credibility that first-week reviews cannot fake, and it gives you a video with no competition.",
+      "demand": "Search"
+    }
+  ],
+  "titleRules": [
+    "Aim for 45 to 60 characters. Most of your viewers are on a phone, where longer titles get cut mid-sentence, and what survives is roughly the first 40 to 50 characters. Write the title, then read only the first 40 characters aloud and ask whether that fragment still makes someone want to click.",
+    "Front-load the load-bearing words. Put the searched phrase, the number, or the surprise in the first 3 to 5 words. Anything you place after a colon or a dash is a bonus, not a plan - assume half your audience never reads it.",
+    "Pick one job per title: clarity for search, curiosity for browse. A search viewer with a problem clicks the title that most obviously is the answer, so being coy loses you the click. A browse viewer with no problem clicks the title that opens a gap. Trying to do both at once produces a title that is vague and unexciting at the same time.",
+    "Use numbers when the number is real and specific. 7 settings, 60 days, 200 dollars, 3 lenses. Numbers set the shape of the video and are the only part of a title that survives being read at a glance. Never invent a number to have one - a title promising 12 tips and a video with 8 loses trust in the comments immediately.",
+    "Use ALL CAPS on one word at most, and only when it is a genuine intensifier the sentence needs. One capitalised word can act like a highlighter; two or more reads as spam and gets filtered out by experienced viewers. A title in full caps signals a channel that is shouting because it has nothing to say.",
+    "Never promise in the title what the footage cannot pay off in the first 60 seconds. Overpromising buys you one good click-through rate and one collapsed retention curve, and the retention is what decides whether YouTube keeps showing the video. An honest title with a strong angle beats an exaggerated one on any horizon longer than a day.",
+    "Cut jargon and internal shorthand. Words that feel precise to you (the model number, the technique name, the abbreviation) are invisible to a person who has not learned them yet. If a term is the searched phrase, keep it. If it is just your habit, replace it with the words a beginner would use.",
+    "Write 10 titles per video and pick one. The first three are always the obvious ones. Write them fast, do not judge, then read the list the next morning and choose the one that makes you slightly nervous but is still completely true.",
+    "Do not put your channel name, the word video, or a series prefix at the front. Those characters are the most valuable real estate you own and a prefix spends them on something the viewer already knows or does not care about. Put series markers at the end if you need them.",
+    "Change the title if a video underperforms its thumbnail's potential in the first 48 hours, but change only one thing at a time. Swap the title, wait 48 hours, and compare. If you change the title and thumbnail together you learn nothing about which one was the problem."
+  ],
+  "thumbnailRules": [
+    {
+      "rule": "Design at the size it will actually be seen: about 20 percent of your screen width, on a phone",
+      "why": "You design on a large canvas and judge it at full size, but the viewer sees a small rectangle in a scrolling column. Detail that is beautiful at full size is mud at real size, and the version that wins is the one that survives shrinking.",
+      "check": "Export it, then shrink it until it is roughly the width of your thumb on your phone screen. If you cannot tell what it is in one second at that size, redo it."
+    },
+    {
+      "rule": "One subject, one idea, filling most of the frame",
+      "why": "The viewer gives your image a fraction of a second in peripheral vision. Two competing subjects means the eye has to choose, and an eye that has to choose moves on instead.",
+      "check": "Say out loud what the thumbnail is about in one short sentence. If you need the word and, cut something."
+    },
+    {
+      "rule": "Cap on-screen text at 3 to 4 words, and never repeat the title",
+      "why": "The title is already right next to the thumbnail. Repeating it wastes your only chance to add a second hook, and long text becomes an unreadable grey smear at real size.",
+      "check": "Put the title and thumbnail side by side. If the pair says only one thing, rewrite the thumbnail text to add the missing half - the title states the what, the thumbnail states the stake or the result."
+    },
+    {
+      "rule": "Make the subject and the background fight each other in brightness, not just colour",
+      "why": "Small images are read as light and dark shapes before they are read as objects. A dark subject on a dark background disappears in the feed no matter how vivid the colours are.",
+      "check": "Convert a copy to black and white. If the subject does not clearly pop out of the background in greyscale, fix the lighting or the background, not the saturation."
+    },
+    {
+      "rule": "If you use a face, use one clear emotion that matches the video",
+      "why": "Faces are processed faster than objects and give the viewer someone to relate to. But an exaggerated shocked face on a calm tutorial creates a mismatch the viewer feels as dishonesty before they can name it.",
+      "check": "Show the face to someone with no context and ask what the person is feeling. If they cannot name it in a word, or the word does not match your video, reshoot the expression."
+    },
+    {
+      "rule": "Show the result or the object, not the process of making it",
+      "why": "The viewer clicks for a payoff. A picture of the finished dish, the built shelf, or the fixed problem communicates the payoff instantly; a picture of you holding a tool communicates that work happened.",
+      "check": "Ask: does this image show what the viewer gets, or what I did? If it is the second, shoot the result instead."
+    },
+    {
+      "rule": "Keep text and critical detail away from the bottom right corner",
+      "why": "The duration stamp sits there, and progress bars appear on watched videos. Anything you place under it is gone for a portion of your audience.",
+      "check": "Overlay a rectangle roughly one fifth of the width in the bottom right of your working file and design as though it does not exist."
+    },
+    {
+      "rule": "Use a text size that stays legible at small sizes - very large, larger than feels comfortable",
+      "why": "Words are the first thing to break when an image shrinks. Text that looks nicely proportioned at full size is unreadable in the feed, which means you paid for text and got a smudge.",
+      "check": "Shrink the image to a small size and read the text from arm's length. If you have to lean in, double the font size and cut a word."
+    },
+    {
+      "rule": "Build a recognisable style, then vary the content inside it",
+      "why": "Once a viewer has enjoyed one of your videos, the fastest path to a second view is instant recognition in a crowded feed. A consistent font, colour treatment, and framing does that work without you saying anything.",
+      "check": "Put your last 6 thumbnails in a row. A stranger should be able to tell they are the same channel without reading the channel name."
+    },
+    {
+      "rule": "Look at your thumbnail inside a real feed, not alone on your screen",
+      "why": "Your image never competes against a white background; it competes against 20 other thumbnails, many of them made by professionals with the same colours as yours.",
+      "check": "Search your own topic, screenshot the results page, and paste your thumbnail into an empty slot. If your eye does not land on yours within two seconds, change the dominant colour or the crop."
+    },
+    {
+      "rule": "Do not use a frame grabbed from the video unless it is genuinely the best image you have",
+      "why": "Video frames are motion-blurred, awkwardly lit, and framed for movement rather than for a still. A photo taken deliberately for the thumbnail takes 10 minutes and beats a grab almost every time.",
+      "check": "Compare your grab against one deliberately shot still at feed size. If you had to explain why the grab is fine, it is not."
+    },
+    {
+      "rule": "Match the arousal level of the thumbnail to the content",
+      "why": "High-drama packaging on a calm, useful video attracts the wrong viewer, who leaves in 30 seconds and teaches the system to show your video to more people who will also leave.",
+      "check": "Watch your own first 30 seconds immediately after looking at the thumbnail. If the energy drops off a cliff, tone the thumbnail down or lift the opening."
+    },
+    {
+      "rule": "Give the eye a single entry point, usually with contrast, direction, or a gaze",
+      "why": "A composition where everything is equally loud has no route in, and the viewer's eye slides off. One brightest region, one line of direction, or a person looking at the important thing gives the eye somewhere to start.",
+      "check": "Blur your eyes at the image. The first region you notice should be the thing the video is about."
+    },
+    {
+      "rule": "Never show anything in the thumbnail that does not appear in the video",
+      "why": "A staged image that never happens is the fastest way to lose a viewer's trust, and once lost they will skip your future thumbnails on sight. It also destroys retention, which costs you distribution.",
+      "check": "Point to the timestamp where the thumbnail moment occurs. If you cannot, reshoot the thumbnail from a moment that does."
+    },
+    {
+      "rule": "Make two thumbnails for anything you care about, and choose the next day",
+      "why": "The first idea is almost always the literal one. A second attempt made after the first is out of your head usually finds the angle, and comparing two is a far easier decision than judging one in isolation.",
+      "check": "Show both to one person at small size and ask which one they would click and why. Take the reason, not just the vote."
+    }
+  ],
+  "thumbnailScorecard": [
+    {
+      "id": "readable-at-thumb-size",
+      "criterion": "Readable in one second at phone-feed size",
+      "weight": 3,
+      "pass": "Shrunk to roughly thumb width, a stranger can say what the video is about within one second without leaning in."
+    },
+    {
+      "id": "single-idea",
+      "criterion": "One subject and one idea only",
+      "weight": 3,
+      "pass": "You can describe the image in one short sentence with no and, and nothing in the frame competes with the main subject."
+    },
+    {
+      "id": "subject-background-separation",
+      "criterion": "Subject separates from the background in greyscale",
+      "weight": 2,
+      "pass": "A black and white copy still shows the subject popping clearly off the background by brightness, not just by colour."
+    },
+    {
+      "id": "text-short-and-additive",
+      "criterion": "Text is 4 words or fewer and adds something the title does not",
+      "weight": 2,
+      "pass": "Title and thumbnail read together as two halves of one hook, with no repeated words and nothing longer than 4 words on the image."
+    },
+    {
+      "id": "shows-the-payoff",
+      "criterion": "The image shows the result or the stake, not the process",
+      "weight": 3,
+      "pass": "A viewer can see what they get - the finished thing, the fixed problem, the comparison, or the moment of tension - rather than you working."
+    },
+    {
+      "id": "honest-to-the-video",
+      "criterion": "Everything shown genuinely happens in the video",
+      "weight": 3,
+      "pass": "You can name the timestamp where the thumbnail moment appears, and the emotion on any face matches the video's actual tone."
+    },
+    {
+      "id": "stands-out-in-context",
+      "criterion": "Stands out when pasted into a real results page",
+      "weight": 2,
+      "pass": "Dropped into a screenshot of the current results for your topic, your eye lands on it within two seconds because its colour, crop, or contrast differs from its neighbours."
+    },
+    {
+      "id": "safe-zones-clear",
+      "criterion": "Nothing important in the bottom right corner",
+      "weight": 1,
+      "pass": "The bottom right fifth contains no text and no critical detail, so the duration stamp and progress bar cover nothing that matters."
+    },
+    {
+      "id": "channel-consistent",
+      "criterion": "Recognisably yours next to your last five",
+      "weight": 1,
+      "pass": "Placed beside your five most recent thumbnails, a stranger can tell they come from the same channel without reading the name."
+    },
+    {
+      "id": "single-entry-point",
+      "criterion": "The eye has one clear place to land",
+      "weight": 2,
+      "pass": "Blurring your eyes at the image, the first region you notice is the thing the video is actually about."
+    }
+  ],
+  "descriptionTemplate": {
+    "intro": "The description does three jobs and only three: it tells a human in two sentences whether this video is what they wanted, it gives YouTube plain-language context about the topic, and it holds the links and timestamps people come back for. It is not a place to rank by stuffing keywords, and almost nobody reads past the first two lines without clicking more. Write the top 200 characters with care and treat the rest as a filing cabinet. Build the blocks below into a saved template once, then fill it in about 5 minutes per video.",
+    "blocks": [
+      {
+        "name": "The hook lines",
+        "purpose": "The only part most viewers see, shown collapsed under the title. Restate the promise in plain words and confirm they are in the right place.",
+        "text": "[ONE SENTENCE RESTATING EXACTLY WHAT THIS VIDEO DELIVERS, USING THE SAME MAIN PHRASE AS THE TITLE].\n[ONE SENTENCE NAMING WHO IT IS FOR AND WHAT THEY WILL BE ABLE TO DO AFTERWARDS]."
+      },
+      {
+        "name": "The context paragraph",
+        "purpose": "Three or four plain sentences that describe the video's subject in natural language, including the words a person would use for it. This is the part that helps the topic be understood - written for a human, not stuffed.",
+        "text": "In this video I [WHAT YOU ACTUALLY DO - test, build, compare, explain], using [THE SPECIFIC TOOLS, INGREDIENTS, OR SETUP].\nI cover [POINT ONE], [POINT TWO], and [POINT THREE], and I show the result at [WHERE IN THE VIDEO].\nIf you are [THE VIEWER'S SITUATION], start at [TIMESTAMP] - that is the part that applies to you.\nWhat I got wrong or would do differently: [ONE HONEST LINE]."
+      },
+      {
+        "name": "Chapters",
+        "purpose": "Timestamps that let a viewer jump to the part they came for and let you see in analytics which section people actually want.",
+        "text": "Chapters:\n0:00 [OPENING - NAME THE PROMISE, NOT INTRO]\n[MM:SS] [SECTION 2 IN THE VIEWER'S WORDS]\n[MM:SS] [SECTION 3]\n[MM:SS] [SECTION 4]\n[MM:SS] [THE RESULT OR VERDICT]"
+      },
+      {
+        "name": "Mentioned in this video",
+        "purpose": "Everything you named on screen, so people stop asking in the comments and you stop retyping the same reply.",
+        "text": "Mentioned in this video:\n[ITEM OR TOOL 1] - [ONE SHORT NOTE ON WHY YOU USE IT]\n[ITEM OR TOOL 2] - [NOTE]\n[RESOURCE OR SOURCE 3] - [LINK]\n[IF ANY LINK EARNS YOU MONEY, SAY SO PLAINLY HERE IN ONE SENTENCE]"
+      },
+      {
+        "name": "Watch next",
+        "purpose": "One deliberate next step. A single suggested video keeps the session on your channel; a wall of links keeps nobody.",
+        "text": "Watch next: [EXACT TITLE OF THE ONE VIDEO A PERSON WHO LIKED THIS SHOULD WATCH] - [LINK]\nStart of the series: [TITLE] - [LINK]"
+      },
+      {
+        "name": "Who I am and what this channel does",
+        "purpose": "Two lines of standing context for the first-time viewer who scrolled down, plus a plain statement of what subscribing gets them.",
+        "text": "I am [NAME] and I make [FORMAT] about [TOPIC] for [WHO].\nNew video every [CADENCE - for example, every other Tuesday]. Subscribe if you want [THE SPECIFIC THING THEY GET, NOT the word content]."
+      },
+      {
+        "name": "Housekeeping",
+        "purpose": "Corrections, credits, gear list, and disclosures. Low traffic, high trust value, and it stops repeat questions.",
+        "text": "Corrections: [ANYTHING YOU GOT WRONG, ADDED AFTER PUBLISH WITH THE DATE]\nMusic: [TRACK AND SOURCE]\nGear used: [CAMERA], [MIC], [LIGHT]\nDisclosure: [SAY PLAINLY IF ANYTHING WAS GIFTED, SPONSORED, OR AFFILIATE - PUT IT WHERE IT IS EASY TO SEE, NOT AT THE VERY BOTTOM]"
+      },
+      {
+        "name": "Plain topic tags line",
+        "purpose": "A short, honest line naming the topic and its common alternate names, for the reader who is scanning and for basic topical clarity. This replaces keyword stuffing, it does not disguise it.",
+        "text": "Topic: [MAIN SUBJECT] - also known as [ALTERNATE NAME], [ALTERNATE NAME].\n[KEEP THIS TO ONE LINE. DO NOT PASTE A LIST OF 40 PHRASES - IT DOES NOT RANK YOU AND IT LOOKS LIKE SPAM TO ANY HUMAN WHO EXPANDS THE DESCRIPTION.]"
+      }
+    ]
+  },
+  "chapters": {
+    "when": "Add chapters when the video is longer than about 6 minutes and has genuinely distinct sections a viewer might jump between - a tutorial with stages, a comparison with several contenders, a build with phases. Skip them on short videos, on story-driven videos where jumping ahead ruins the point, and on anything under about 4 minutes where they just clutter the description. Writing them takes 5 minutes if you do it from your outline rather than by scrubbing the timeline afterwards.",
+    "rules": [
+      "The first chapter must start at 0:00 or none of them will work.",
+      "Use at least three chapters. Two is not a chapter list, it is a division.",
+      "Keep each chapter at least 10 seconds long, and in practice aim for 45 seconds or more - a chapter list of 15 tiny jumps is unusable on a phone.",
+      "Name chapters in the viewer's words, describing what they will see: Sanding the frame, not Section 2. Never use Intro, Outro, or Content - they tell a viewer nothing and invite skipping.",
+      "Do not name the first chapter Intro. Name it after the promise, so a viewer who lands on the chapter list still sees the reason to watch: The problem with damp bedrooms.",
+      "List chapters in order, with times increasing, one per line, timestamp first.",
+      "Use m:ss under an hour and h:mm:ss over it, and check every timestamp against the final export - a single wrong time can break the whole list.",
+      "Put the verdict, the result, or the payoff in its own named chapter. People will jump straight to it, and that is fine - a viewer who jumps to the verdict and stays is worth more than one who leaves at 40 seconds.",
+      "Write them from your script outline before you edit, then correct the times once after the final export. This turns a 20-minute scrubbing job into a 5-minute one.",
+      "Read your chapter list on its own afterwards. It should read like a table of contents that makes someone want the video - if it reads like a boring list, your video's structure is the real problem."
+    ],
+    "example": "Chapters:\n0:00 The damp bedroom problem\n0:48 What actually causes it\n2:15 Test 1 - opening the window\n4:02 Test 2 - a cheap dehumidifier\n6:30 Test 3 - fixing the airflow\n9:12 Cost of each option\n10:40 What I would do in your room"
+  },
+  "diagnostic": [
+    {
+      "id": "low-ctr-high-retention",
+      "symptom": "Click-through rate well below your channel's normal band, but the people who do click watch most of the video",
+      "meaning": "The video is good and the packaging is not selling it. This is the best problem to have because the expensive part - the video - already works. The idea may also be fine but described in words that do not create any reason to stop scrolling.",
+      "do": [
+        "Rewrite the title with a stronger, more specific promise: add a number, a constraint, or the outcome, and front-load it in the first 4 words.",
+        "Change one thing at a time and wait 48 hours between changes so you learn which change did what.",
+        "Rebuild the thumbnail around the single most striking image in the video and run it through the thumbnail scorecard, aiming to fix your lowest weighted score first.",
+        "Paste your thumbnail into a screenshot of the live results page for your topic and check whether it is visually different from its neighbours, not just good in isolation.",
+        "Look at which video of yours has the best click-through rate and copy its packaging pattern, not its topic."
+      ],
+      "dont": [
+        "Do not re-edit or re-upload the video. The content is not the problem, and a re-upload throws away whatever traction the original has.",
+        "Do not solve this by exaggerating the claim - a title that overpromises will fix the click rate and break the retention you currently have."
+      ]
+    },
+    {
+      "id": "high-ctr-low-retention",
+      "symptom": "Click-through rate above your normal band but average view duration collapses in the first 30 to 60 seconds",
+      "meaning": "The packaging is writing a cheque the opening does not cash. Either the video is not what the thumbnail implied, or it is but you buried the payoff behind a slow introduction. This pattern actively harms future distribution because it teaches the system that your impressions produce disappointed viewers.",
+      "do": [
+        "Watch your own first 45 seconds immediately after looking at the thumbnail and write the exact second where your attention drops.",
+        "Cut everything before the promise: no channel intro, no what's up guys, no explaining what the video will cover. Start on the promise or on the most interesting 5 seconds of footage.",
+        "Show visual proof of the payoff within the first 20 seconds - the result, the finished thing, the surprising moment - even if you explain it later.",
+        "If the mismatch is real rather than a pacing problem, change the thumbnail to something the video actually delivers, and accept the lower click rate.",
+        "For the next video, script the first 30 seconds word for word before anything else."
+      ],
+      "dont": [
+        "Do not push for even more clicks with harder packaging while retention is broken; you will scale the disappointment.",
+        "Do not add a longer explanation of what is coming - the fix is removal, not more framing."
+      ]
+    },
+    {
+      "id": "both-low",
+      "symptom": "Low click-through rate and low average view duration together, on a video you were confident about",
+      "meaning": "Usually a demand problem, not an execution problem. The idea did not have an audience waiting, so the people shown it had no reason to care, and the few who clicked found something not aimed at them. It can also mean the video is aimed at a different viewer than the rest of your channel, so it went to the wrong test audience.",
+      "do": [
+        "Re-run the idea through the validation checks and find which one it would have failed - almost always the click reason test or the one-sentence promise test.",
+        "Check whether the topic is one your existing viewers care about; a good video for the wrong audience looks exactly like this.",
+        "Make your next video a deliberately narrower version aimed at one specific situation rather than a broad take.",
+        "Write down what you learned in one line in your idea document, then move on within 20 minutes - the diagnostic value is real, the emotional value of staring at it is zero."
+      ],
+      "dont": [
+        "Do not delete it or make it private. It costs you nothing to leave up, and search traffic sometimes finds it months later.",
+        "Do not conclude your channel is failing from one video. Judge patterns across 5 videos, never one."
+      ]
+    },
+    {
+      "id": "few-impressions",
+      "symptom": "Impressions are very low - the video is barely being shown to anyone, regardless of how the click rate looks",
+      "meaning": "There is no audience pool being tested, usually because the topic has no established viewership on your channel yet, the format is new, or the demand type you designed for does not match how the video is being classified. On a small channel this is normal for most uploads and is not a punishment.",
+      "do": [
+        "Check the traffic sources: if search traffic is near zero, the title may not match anything anyone types - rewrite it with a real autocomplete phrase.",
+        "Give search-type videos 30 to 60 days before you judge them; they build slowly rather than launching.",
+        "Point your own traffic at it: pin it as a comment on your best-performing video, add it as the watch next link in that video's description, and put an end screen on the closest related upload.",
+        "Make the next two videos closer to your existing best-performing topic so the system has a clearer idea who to show you to.",
+        "Cut a 30-second vertical clip of the strongest moment as an on-ramp, and let it point at the long video."
+      ],
+      "dont": [
+        "Do not respond by posting more often on more unrelated topics - scattered topics make the classification problem worse.",
+        "Do not buy views or use engagement pods; the traffic does not stay, and the retention it produces makes distribution worse."
+      ]
+    },
+    {
+      "id": "spike-then-flat",
+      "symptom": "Strong first 24 to 48 hours from your subscribers, then views flatline and never pick up",
+      "meaning": "Your existing audience showed up, but the video did not earn distribution to strangers. The signal to look at is what happened after the subscriber wave: if retention held and the video still stalled, the topic likely has a small addressable pool. If retention sagged, the video did not hold non-fans.",
+      "do": [
+        "Compare the retention curve of the first 48 hours against the following week; a curve that gets worse after the subscriber wave means the video only works for people who already like you.",
+        "Check the audience retention graph for the biggest single drop and note what is happening at that second - that is your first fix for the next video.",
+        "Ask whether the title assumes context only your regulars have, and rewrite it so a stranger understands it with no background.",
+        "For the next upload, choose a topic with clear outside demand from your validated idea list rather than an inside-joke or channel-update topic."
+      ],
+      "dont": [
+        "Do not judge a video's ceiling in the first week; some videos start moving after a month.",
+        "Do not chase the flatline with a second video on the same narrow topic."
+      ]
+    },
+    {
+      "id": "old-video-outperforms",
+      "symptom": "One older video keeps earning views every week while everything new stalls",
+      "meaning": "You have found real demand and have not exploited it. That video is telling you exactly which topic and which viewer your channel can win, and your new uploads are probably drifting away from it.",
+      "do": [
+        "Watch it as a stranger and write down what makes it work: the specific promise, the level it is pitched at, and the format.",
+        "Make the direct sequel - the next question that video leaves the viewer with - and link the two in each other's descriptions and end screens.",
+        "Build two or three more videos on the same spine at different levels: the beginner version, the version with a common constraint, and the mistakes version.",
+        "Refresh its packaging: update the title if the search terms report shows phrases your title lacks, and give it a thumbnail matching your current style so the traffic it earns finds a recognisable channel.",
+        "Add a card or end screen from it to your newest related video to route its steady traffic forward."
+      ],
+      "dont": [
+        "Do not re-upload it as a new video - you throw away its accumulated traction for nothing.",
+        "Do not ignore it because it is not the kind of video you meant to make; it is your audience telling you what they want."
+      ]
+    },
+    {
+      "id": "shorts-views-no-growth",
+      "symptom": "Vertical videos get large view counts while long-form views and subscribers stay flat",
+      "meaning": "You are reaching people in swipe mode who have no intent to watch anything longer. Big feed numbers are not a channel; the bridge from a swipe to a 12-minute video has to be built deliberately and is always lossy.",
+      "do": [
+        "Treat the Shorts as a hook lab: identify which openings held attention longest and rebuild those exact hooks as the first 20 seconds of long videos.",
+        "Make each short an obvious fragment of a bigger answer - give the quick win, then say plainly that the full method is in the linked video.",
+        "Publish long-form on a fixed cadence regardless of Shorts performance, so there is always something for a converted viewer to land on.",
+        "Judge Shorts on how many people watch a long video afterwards, not on view count, and check that number monthly rather than daily."
+      ],
+      "dont": [
+        "Do not stop making long-form to chase the bigger numbers - the audience that supports a channel comes from longer watch sessions.",
+        "Do not measure your channel's health by the Shorts view counter."
+      ]
+    },
+    {
+      "id": "good-numbers-no-subs",
+      "symptom": "Decent views and decent watch time, but almost nobody subscribes",
+      "meaning": "Viewers got what they came for and saw no reason to expect more of it from you. This is normal for one-off search answers and is a problem only if it happens across your whole channel, which means your videos do not add up to a promise anyone wants to follow.",
+      "do": [
+        "Make the channel promise explicit in one line inside the video, at a moment when you have just delivered value, and name the specific next thing they will get.",
+        "Check whether your last 6 videos serve the same person; if they serve 6 different people, no one has a reason to subscribe.",
+        "Add an end screen pointing to the single most related video rather than to a wall of options, so the next watch is easy.",
+        "Ask for the subscribe once, at the point of maximum delivered value, with a reason attached - not at the start and not as a demand."
+      ],
+      "dont": [
+        "Do not add repeated subscribe reminders throughout the video; they cost retention and rarely convert.",
+        "Do not chase subscribers with unrelated broad-appeal videos - they raise the number and lower the share of people who watch anything else."
+      ]
+    },
+    {
+      "id": "retention-cliff-midvideo",
+      "symptom": "Strong opening, then a single sharp drop somewhere in the middle from which the curve never recovers",
+      "meaning": "One specific thing broke the session at one specific moment. Almost always a section that stopped serving the promise: a long setup, a sponsor read placed before any payoff, a tangent, or a step the viewer already knew.",
+      "do": [
+        "Find the exact timestamp of the drop in the retention graph and watch the 30 seconds before it with the sound on.",
+        "Name the failure honestly: too slow, off-topic, already known, or unclear. Write that word in your notes for the next script.",
+        "In the next video, cut that type of section entirely, or move it after the first payoff so viewers have already been rewarded.",
+        "If it is a recurring structural habit - a long preamble before each section - restructure your outline template rather than fixing one video."
+      ],
+      "dont": [
+        "Do not re-edit and re-upload the published video for a mid-video dip; fix it in the next one instead.",
+        "Do not respond by adding more cuts and effects everywhere - pacing problems are usually structural, not cosmetic."
+      ]
+    },
+    {
+      "id": "search-only-no-browse",
+      "symptom": "Nearly all traffic comes from search, browse and suggested are close to zero, and views per video barely move over months",
+      "meaning": "You are being read as a useful answer machine but not as a channel anyone follows. Search-only traffic is stable and low-ceiling; without any feed distribution your growth is capped by how many people type your phrases.",
+      "do": [
+        "Add one browse-type video a month from your validated list: a challenge, an opinion, a result, or a story with real stakes.",
+        "Build series so your own videos suggest each other - a numbered series creates sessions and lifts suggested traffic without needing a big channel.",
+        "Make your titles readable by someone who did not search: keep the phrase, but add the stake or the outcome so it also works on a feed.",
+        "Look at which of your videos has any browse traffic at all and make its direct sequel."
+      ],
+      "dont": [
+        "Do not abandon your search videos - they are the reliable base that pays for the experiments.",
+        "Do not switch your whole channel to trend-chasing browse content in one month; alternate instead."
+      ]
+    }
+  ],
+  "benchmarks": [
+    {
+      "metric": "Impressions click-through rate",
+      "earlyChannel": "Directional only: many new videos sit somewhere around 2 to 5 percent while the system is still finding the right audience, and single-video swings of several points are normal.",
+      "healthy": "Directional only: roughly 4 to 10 percent is a common band for videos that are well matched to their audience, with browse-driven videos generally higher than search-driven ones because a results page shows many competitors at once.",
+      "caveat": "This number varies enormously by niche, format, and how the video is being distributed, and it drops naturally as impressions grow because the audience gets broader. A falling rate on a video that is getting far more views is usually good news, not bad. Compare a video only against your own other videos, never against a number you read somewhere."
+    },
+    {
+      "metric": "Average percentage viewed",
+      "earlyChannel": "Directional only: 25 to 40 percent is a common range for a 10-minute video from a channel still finding its pacing.",
+      "healthy": "Directional only: 40 to 60 percent on long-form usually means the structure is working. Anything above that on a video over 15 minutes is exceptional.",
+      "caveat": "Percentage is a function of length as much as of quality - the same content cut to 6 minutes will show a much higher percentage than at 14 minutes. Use it to compare videos of similar length on your own channel, and use absolute watch time when comparing different lengths."
+    },
+    {
+      "metric": "Average view duration",
+      "earlyChannel": "Directional only: 2 to 4 minutes is common on early 8 to 12 minute videos.",
+      "healthy": "Directional only: 4 to 7 minutes on a 10 to 14 minute video is a strong sign the sections are earning their place.",
+      "caveat": "Directional and format-dependent. A tutorial where viewers jump straight to the step they need will always show lower duration than a story video, and that is not a failure - check the retention graph shape rather than the single number."
+    },
+    {
+      "metric": "First 30 seconds retention",
+      "earlyChannel": "Directional only: 55 to 70 percent still watching at 30 seconds is typical while you are learning to cut your openings.",
+      "healthy": "Directional only: 70 to 85 percent still watching at 30 seconds is what a tight, promise-first opening tends to produce.",
+      "caveat": "This is the single most controllable number in this list and the one worth optimising first, but the exact figures vary by traffic source - browse viewers drop out faster than search viewers because they arrived with less intent."
+    },
+    {
+      "metric": "Returning viewers share",
+      "earlyChannel": "Directional only: on a channel with under about 20 videos, most of your audience is new every time and a small returning share is expected.",
+      "healthy": "Directional only: a returning share that grows month over month matters far more than any specific percentage.",
+      "caveat": "Directional and heavily dependent on how often you publish and whether your videos serve the same person. Track the trend on your own channel over 3 months rather than a target number."
+    },
+    {
+      "metric": "Comments per 1,000 views",
+      "earlyChannel": "Directional only: a handful of comments per thousand views is common, and a video that provokes disagreement or asks a specific question will far exceed a useful tutorial that answered everything.",
+      "healthy": "Directional only: the useful signal is the ratio moving up when you deliberately ask one specific question at a strong moment in the video.",
+      "caveat": "This varies hugely by topic, and low comments on a tutorial that fully solved the problem is a compliment, not a warning. Never treat comment count as a proxy for video quality."
+    },
+    {
+      "metric": "Subscribers per 1,000 views",
+      "earlyChannel": "Directional only: a few subscribers per thousand views is a common starting point, and one-off search answers convert far lower than series or personality-led videos.",
+      "healthy": "Directional only: a rising rate as your videos start serving the same person consistently is the signal - the absolute number matters less than the direction over 3 months.",
+      "caveat": "Directional and format-dependent. Vertical feed videos convert dramatically lower than long-form, so never compare the two, and never average them together into one channel number."
+    },
+    {
+      "metric": "Time to a video's peak week",
+      "earlyChannel": "Directional only: browse-driven videos usually peak within the first 3 to 7 days; search-driven videos often take 30 to 90 days to reach a steady weekly trickle.",
+      "healthy": "Directional only: a healthy library has some videos still earning views months after upload, which is what makes publishing feel less like a treadmill.",
+      "caveat": "Directional and entirely dependent on demand type. Judging a search video in its first 48 hours is the most common way new creators talk themselves out of the strategy that would have worked."
+    }
+  ],
+  "myths": [
+    {
+      "myth": "Tags are a major ranking factor, so fill all of them",
+      "truth": "Tags do very little. Spend that time on the title, the thumbnail, and the first two lines of the description, which is where both humans and the system get most of their signal. Add 5 to 8 honest tags in 60 seconds and move on."
+    },
+    {
+      "myth": "You must upload on a fixed day at a fixed time or the algorithm punishes you",
+      "truth": "Publishing time is a minor factor compared with whether the video is worth watching. A consistent schedule helps because it builds a habit in your audience and forces you to finish work, not because a clock setting unlocks distribution. Pick a cadence you can hold with a day job and keep it."
+    },
+    {
+      "myth": "Longer videos always earn more because watch time is king",
+      "truth": "Total watch time matters, but padding a 6-minute idea to 12 minutes lowers your retention and makes the video worse. Make it exactly as long as the promise requires. A tight 7-minute video that holds people beats a bloated 15-minute one that loses them at minute 4."
+    },
+    {
+      "myth": "Asking people to like, subscribe, and comment early boosts the video",
+      "truth": "Asking before you have delivered anything costs retention at the moment you can least afford it. Ask once, later, at the point of maximum delivered value, and give a specific reason. One well-placed ask beats four scattered ones."
+    },
+    {
+      "myth": "You need to post daily to grow",
+      "truth": "You need enough volume to learn and enough quality to be worth returning to. For someone with a day job, one solid video every two weeks held for a year produces more learning and more audience than three weeks of daily uploads followed by burnout and silence."
+    },
+    {
+      "myth": "Small channels cannot rank against big ones",
+      "truth": "The system is picking a video for a viewer, not ranking channels, so a precisely targeted video from a new channel regularly wins slots against a broad video from a large one. Your advantage is specificity: the narrow version of a topic that a big channel has no reason to make."
+    },
+    {
+      "myth": "A viral video will fix your channel",
+      "truth": "A spike from viewers who do not care about your topic leaves you with a bigger number and the same channel. Growth comes from a body of related videos that give one type of person a reason to come back. Treat a spike as a chance to point one clear next video at the newcomers."
+    },
+    {
+      "myth": "Changing the title or thumbnail after publishing resets or damages the video",
+      "truth": "Updating packaging is a normal, useful move, and an under-performing video with a good idea often deserves it. Change one element, wait 48 hours, and compare. The real risk is changing both at once and learning nothing."
+    },
+    {
+      "myth": "Keyword-rich descriptions with long lists of phrases improve reach",
+      "truth": "A wall of phrases does nothing for distribution and looks like spam to any human who expands it. Write three or four natural sentences describing the video in the words people use, add chapters and links, and stop."
+    },
+    {
+      "myth": "You need better gear before you can grow",
+      "truth": "Poor audio loses viewers; a mediocre camera rarely does. Fix your sound first with a cheap wired microphone close to your mouth and a room with soft furnishings, then fix your lighting with a window, then consider a camera. Packaging and idea selection beat every equipment upgrade you could make this year."
+    }
+  ],
+  "cadence": {
+    "weekly": [
+      "Spend 15 minutes reading every comment on your two most recent videos with a document open, logging each question in one list. A question that appears three times is your next video.",
+      "Spend 10 minutes checking the retention graph of your most recent upload: find the biggest single drop, note the timestamp, and write one sentence naming what happens there.",
+      "Add 3 new phrases from autocomplete or a forum thread to your idea list. Three a week is 150 a year and means you never face a blank page.",
+      "Write 10 titles for your next video in one 10-minute sitting and choose the following day, not the same evening.",
+      "Do one thumbnail check in context: paste your next thumbnail into a screenshot of your topic's live results page and see whether your eye lands on it."
+    ],
+    "monthly": [
+      "Run the full 90-minute keyword workflow and refill the queue to 10 validated ideas, so your next month is never improvised.",
+      "Open the search terms list for your best-performing video, spend 10 minutes on it, and either update that title or add a video for a phrase that is close but not covered.",
+      "Compare your last 4 videos on click-through rate and average view duration on one page, and write one sentence about what the best one did differently. Change one thing in the next video based on it.",
+      "Refresh the packaging on your single best-performing older video: current-style thumbnail, title updated to the phrases people actually use, and an end screen pointing to your newest related upload.",
+      "Check the demand-type mix of the last 4 videos. If all four were search, schedule one browse-type video for next month; if all four were browse, schedule one search video."
+    ],
+    "quarterly": [
+      "Sit down for 60 minutes with all your videos sorted by views and write down the three topics that clearly outperform. Plan the next quarter around those three, at different levels and constraints.",
+      "Line up your last 12 thumbnails in a grid and ask whether a stranger can tell they are the same channel. If not, lock a template: one font, two colours, one framing rule, and use it for the next 12.",
+      "Prune or fix: identify the videos with the weakest packaging that have a good idea underneath, and rewrite the title and thumbnail on the best two of them rather than making new videos that month.",
+      "Re-read your one-sentence viewer description and rewrite it based on what your comments and analytics have actually shown you. Your imagined audience and your real one always drift apart in the first year.",
+      "Review your time budget honestly: how many hours a video actually took versus the plan, and adjust your cadence to what you can hold for another 12 months rather than what you wish you could do."
+    ]
+  }
+}
