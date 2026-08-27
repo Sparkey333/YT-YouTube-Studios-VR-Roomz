@@ -1,0 +1,773 @@
+{
+  "weeks": [
+    {
+      "week": 13,
+      "phase": "Foundation",
+      "theme": "Quarter 1 review: keep, kill, double",
+      "goal": "Stop producing for one week and find out what the first quarter actually taught you. You have roughly five to seven published videos - enough to see a pattern, not enough to be certain, which is exactly the moment to make deliberate cuts.",
+      "milestone": "A one-page Q1 verdict exists with three named lists - keep, kill, double - and at least three things are genuinely killed: deleted from the calendar, not just noted in a file.",
+      "kpi": "Production hours per video divided by that video's 28-day views. That ratio, not raw view count, tells you which habits are earning their keep.",
+      "watchOut": "Reviewing without cutting. Writing a long thoughtful retrospective and changing nothing feels productive, and it is the single most common way a channel spends its second quarter repeating its first.",
+      "days": [
+        {
+          "day": 85,
+          "dow": "Mon",
+          "title": "No video this week: build the Q1 scoreboard, one row per published video",
+          "focus": "Analyze",
+          "minutes": 75,
+          "tasks": [
+            { "t": "Open YouTube Studio, go to Content, and build a spreadsheet with one row per published video and these columns: publish date, title, format type, length, impressions, CTR, average view duration in seconds, average percentage viewed, views at 28 days, subscribers gained, top traffic source.", "m": 20 },
+            { "t": "Fill every row from each video's Analytics tab, reading the Overview and Reach panels. Use the 28-day window for every video so old and new are compared on the same clock, and mark anything younger than 28 days as incomplete rather than guessing.", "m": 25 },
+            { "t": "Add a production hours column and fill it from the lessons file you started on Day 42 and from your calendar blocks. If you never logged hours, estimate to the nearest half hour and flag those cells as estimates so you do not later treat them as facts.", "m": 20 },
+            { "t": "Write nothing interpretive today. Save the sheet as Q1 scoreboard next to your idea bank and close it.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Read Analytics for every published video at the 28-day window; change no metadata today" }
+          ],
+          "lever": "Collect the numbers on a day when you are not allowed to explain them. Explanations invented during collection quietly become the thing you go looking for.",
+          "deliverable": "A Q1 scoreboard spreadsheet with one row per published video, eleven columns filled, including honest production hours"
+        },
+        {
+          "day": 86,
+          "dow": "Tue",
+          "title": "Sort the scoreboard six ways and separate packaging failures from content failures",
+          "focus": "Analyze",
+          "minutes": 80,
+          "tasks": [
+            { "t": "Sort by CTR, then by average percentage viewed, then by 28-day views, then by subscribers gained. After each sort, write one sentence naming what rose to the top that you did not expect.", "m": 20 },
+            { "t": "Put every video in one of four boxes and add a box column: low impressions (YouTube barely offered it), high impressions and low CTR (packaging failed), high CTR and low retention (the video did not keep the promise), strong on both (the thing to repeat).", "m": 20 },
+            { "t": "For your two best and two worst, write the three concrete differences between them in a note column - topic type, length, opening structure, and whether the title made a specific promise or a vague one.", "m": 25 },
+            { "t": "Divide production hours by 28-day views on every row and sort by that. Circle the video that cost the most per view; that is the format you are about to reconsider on Day 88.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Low CTR and low retention are different diseases with different cures. Fixing the thumbnail on a video people abandon at 40 seconds just delivers more people to the same exit.",
+          "deliverable": "A scoreboard with every video sorted into one of four diagnostic boxes and a cost-per-view ranking"
+        },
+        {
+          "day": 87,
+          "dow": "Wed",
+          "title": "Rewatch your two worst videos with the retention graph open and timecode every drop",
+          "focus": "Analyze",
+          "minutes": 70,
+          "tasks": [
+            { "t": "Open your worst performer, put the audience retention graph beside the player, and watch the first 60 seconds three times. Write the timecode and the exact on-screen moment of every drop steeper than the curve around it.", "m": 25 },
+            { "t": "Do the same for the second worst, then compare the two lists. If the same kind of moment appears in both - a long intro, a definition nobody asked for, an apology, a static shot - you have found a habit rather than an accident.", "m": 20 },
+            { "t": "Watch the first 30 seconds of your best performer immediately afterwards and write what its first two sentences do differently.", "m": 15 },
+            { "t": "Add a one-line diagnosis to every scoreboard row. Diagnoses must name a behaviour you control, never the audience or the algorithm.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Retention drops cluster around habits, not topics. Two flops with the same collapse at 0:35 is the most useful thing you will learn this quarter.",
+          "deliverable": "Timecoded drop lists for both underperformers and a one-line behaviour-level diagnosis on every scoreboard row"
+        },
+        {
+          "day": 88,
+          "dow": "Thu",
+          "title": "The keep, kill and double lists - with a hard rule that three things actually die",
+          "focus": "Build",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Make three headed lists in one file: KEEP (works, costs little, continue unchanged), KILL (costs hours and shows no signal), DOUBLE (works and is starved of time). Every entry must be a specific practice, format, platform or production step, never a mood.", "m": 20 },
+            { "t": "Fill KILL first and force at least three entries. Candidates: an editing step no viewer has ever mentioned, a satellite platform from week 12 that sends nothing, a video length you cannot sustain, a recording habit that adds an hour, a topic pillar that has never landed.", "m": 25 },
+            { "t": "Fill DOUBLE with at most two items. More than two is not a decision, it is a wish list. For each, write the exact extra hours per week it gets and where those hours come from - they must come off the KILL list.", "m": 25 },
+            { "t": "Read all three lists aloud and delete any line you would be embarrassed to defend to someone who has seen your numbers.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "A quarter review with no kill list is a diary entry. The hours for your next improvement can only come from something you stop doing.",
+          "deliverable": "A one-page keep, kill, double verdict with at least three killed items and no more than two doubled ones"
+        },
+        {
+          "day": 89,
+          "dow": "Fri",
+          "title": "Rebuild the working week around the verdict and write a Q2 goal that can fail",
+          "focus": "Build",
+          "minutes": 75,
+          "tasks": [
+            { "t": "Open your calendar and delete the recurring blocks attached to everything on the KILL list. Deleting the block is the decision; a note in a document is a wish.", "m": 25 },
+            { "t": "Re-block weeks 14 through 18 using the real stage times your Q1 scoreboard reports, not the times you wish were true. If your edit has never once finished in 90 minutes, stop scheduling 90 minutes.", "m": 20 },
+            { "t": "Write the Q2 goal as one testable sentence containing a number, a mechanism and a deadline - for example, lift average percentage viewed on new uploads above the Q1 median by week 26 by rebuilding openings. A goal that cannot fail cannot teach you anything.", "m": 20 },
+            { "t": "Pin the verdict page and the Q2 goal on the wall where you edit, not in a folder you will not reopen.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Schedule against measured times, not hoped-for times. A calendar built on optimism produces a quarter of small private failures and no idea why.",
+          "deliverable": "A recut calendar for weeks 14-18 with killed blocks removed, plus a Q2 goal written as one testable sentence"
+        },
+        {
+          "day": 90,
+          "dow": "Sat",
+          "title": "Keep the channel breathing on a no-publish week: one short plus the honest Q1 post",
+          "focus": "Distribute",
+          "minutes": 65,
+          "tasks": [
+            { "t": "Reuse the shorts workflow from week 9 to pull one 30 to 45 second vertical clip out of your best-performing video - the single moment that needs no setup - and rewrite its first line so it stands completely alone.", "m": 25 },
+            { "t": "Post the short, then post the same clip to the two satellite platforms you set up in week 12, writing the captions natively for each rather than pasting one caption everywhere.", "m": 15 },
+            { "t": "Publish a community post that gives the quarter straight: one thing that worked, one thing you are killing, one question about what they want next. State facts rather than performing humility.", "m": 15 },
+            { "t": "Clear the comment backlog across the whole library, oldest first.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "Shorts", "a": "Publish one 30-45 second vertical cut from your best long video with a rewritten standalone opening line" },
+            { "p": "Community", "a": "Post a short Q1 note: one thing that worked, one thing you are killing, one question for viewers" }
+          ],
+          "lever": "A review week does not have to be a silent week. One recycled clip and one honest post keep the channel alive while you think.",
+          "deliverable": "One short published from existing footage, a Q1 community post live, and the comment backlog cleared"
+        },
+        {
+          "day": 91,
+          "dow": "Sun",
+          "title": "Light day: compare yourself to your Day 42 self, not to a channel with ten times your hours",
+          "focus": "Rest",
+          "minutes": 35,
+          "tasks": [
+            { "t": "Open the week 6 lessons file from Day 42 and read it beside this week's verdict. Write three sentences on what you can now do that you could not do then - name specific skills, not feelings.", "m": 15 },
+            { "t": "Write down the channel you keep measuring yourself against, then write their likely weekly hours next to yours. If you are comparing your 8 hours to someone's 40, you are not running the same experiment and the comparison is a maths error.", "m": 10 },
+            { "t": "Block the week 14 sessions, then genuinely stop. Close the laptop and do something with no screen in it.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "The comparison trap is arithmetic. Compare like for like on hours and months in, or do not compare at all.",
+          "deliverable": "A three-sentence written comparison against your Day 42 self and week 14 blocked into the calendar"
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "phase": "Traction",
+      "theme": "Format hypothesis: three formats, three tests",
+      "goal": "Stop guessing what kind of video you make. Define three structurally different formats, pre-register what winning looks like before any data exists, and ship the first test this week.",
+      "milestone": "Three format specs are written with costed hours and pre-registered win conditions, and format A is published and logged in the format tracker.",
+      "kpi": "Format A's 7-day CTR, average view duration in seconds, and total production hours, each recorded against the thresholds you wrote on Day 92.",
+      "watchOut": "Changing three things at once. If format A also gets a new thumbnail style, a new length and a new publish time, the result teaches you nothing. Hold everything constant that you possibly can.",
+      "days": [
+        {
+          "day": 92,
+          "dow": "Mon",
+          "title": "Write three format specs as containers, not topics, and pre-register the win condition",
+          "focus": "Research",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Define three formats structurally rather than by subject - for example a tight single-take desk explainer under 8 minutes, a process or build film with real footage and a payoff at the end, and an opinionated ranked list with a defended position. Each spec names its beat structure, its target length, and the proof it must show on screen.", "m": 25 },
+            { "t": "Cost each spec in hours using your real Q1 times from Day 85. A build film buys shooting hours an explainer never spends. A format you cannot afford weekly is not a candidate no matter how much you admire it elsewhere.", "m": 25 },
+            { "t": "Pull one idea per format from the Day 18 idea bank, choosing three ideas of roughly equal demand so the format is the variable and the topic is not.", "m": 20 },
+            { "t": "Pre-register the win condition in writing before any data exists: name the metric thresholds a format must beat - your Q1 median CTR, your Q1 median average view duration in seconds, and a hard cap on production hours. Directionally, only trust gaps of a third or more; a five percent difference across single videos is noise.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Format is a container, not a topic. Choose the container first and you stop reinventing the shape of every video from a blank page.",
+          "deliverable": "Three written format specs with costed hours, one assigned idea each, and a pre-registered win condition"
+        },
+        {
+          "day": 93,
+          "dow": "Tue",
+          "title": "Package format A first, then script strictly to its spec instead of to habit",
+          "focus": "Package",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Write 15 titles for the format A idea using the six formulas you built on Day 22, then cut to one by reading each aloud and asking what a stranger expects to receive in return for eight minutes.", "m": 25 },
+            { "t": "Sketch two thumbnail concepts and shrink-test them at phone size the way you learned on Day 24. Hold the visual style constant with your recent uploads so packaging does not become a second variable in this test.", "m": 20 },
+            { "t": "Script to the format A spec beat by beat. Whenever habit wants to add a beat the spec does not contain, cut it and write it into a parked list instead of arguing with yourself.", "m": 35 },
+            { "t": "Log the planned length and the beat count in the format tracker so you can check later whether you actually shot the format you designed.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "A format spec only means something if it is allowed to overrule you mid-script. The parked list is where your habits go so they cannot reappear unnoticed.",
+          "deliverable": "A locked title, two shrink-tested thumbnail concepts, and a format A script that matches its spec beat for beat"
+        },
+        {
+          "day": 94,
+          "dow": "Wed",
+          "title": "Record format A and keep a shoot log with elapsed minutes per segment",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Run the Day 12 setup drill, then start a stopwatch and write down the time at the top of the shoot. Production hours are a variable in this experiment, so measure them rather than reconstruct them from memory afterwards.", "m": 15 },
+            { "t": "Shoot the hook three takes maximum, then move on. You choose between takes on the timeline, never in the room.", "m": 25 },
+            { "t": "Shoot the body in the spec's beat order, restarting at the top of the sentence rather than the top of the beat when you fumble.", "m": 45 },
+            { "t": "Write elapsed minutes into the format tracker, then back up to both locations before you strike the set.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Measure the shoot as ruthlessly as you measure the analytics. A format that wins on views and loses on hours can still be the wrong format for someone with a day job.",
+          "deliverable": "Format A footage backed up in two locations with shoot minutes logged in the format tracker"
+        },
+        {
+          "day": 95,
+          "dow": "Thu",
+          "title": "Assembly and retention pass for format A with the edit clock running",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Build the radio edit first: cut for words and silence only. No transitions, no music, no text, no colour.", "m": 45 },
+            { "t": "Run the retention pass on the first 60 seconds and on every point where your own attention slipped while watching. Cut those stretches, do not soften them.", "m": 35 },
+            { "t": "Watch the whole timeline at 1.5x speed and mark every stretch where the picture does not change for more than 15 seconds.", "m": 10 },
+            { "t": "Stop the clock and log edit minutes so far in the format tracker.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Radio edit before polish, always. Every minute of colour work on a section you later delete is a minute paid for nothing.",
+          "deliverable": "A retention-passed assembly of format A and a running edit-minutes total in the tracker"
+        },
+        {
+          "day": 96,
+          "dow": "Fri",
+          "title": "Finish format A, produce the thumbnail, write metadata, and total the production hours",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Finish pass: level dialogue to a consistent loudness, add on-screen text only where the words alone fail, put music under the sections that sag, and watch the whole thing once on a phone at low volume.", "m": 35 },
+            { "t": "Produce the winning thumbnail from Day 93, check it at phone size inside a row of competitor thumbnails, and export it at the same style settings as your recent uploads.", "m": 30 },
+            { "t": "Write the title, two description lines that restate the promise in different words, chapters and tags, then schedule the upload for the same weekday and hour as your recent uploads so publish timing is not yet another variable.", "m": 25 },
+            { "t": "Total every logged minute into a production hours figure and write it in the format tracker beside the cost cap you set on Day 92.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Schedule format A for your usual publish day and hour with description, chapters and end screen set" }
+          ],
+          "lever": "Constant publish timing is free experimental hygiene. Move the hour and you can never tell whether the format or the slot moved the numbers.",
+          "deliverable": "Format A scheduled with finished thumbnail and metadata, and its total production hours recorded"
+        },
+        {
+          "day": 97,
+          "dow": "Sat",
+          "title": "Publish format A, run the first 48 hours, and take the hour-one baseline reading",
+          "focus": "Publish",
+          "minutes": 80,
+          "tasks": [
+            { "t": "Publish, then watch your own first two minutes on a phone with the sound on, the way an actual viewer meets it. Timeline blindness hides things a phone shows instantly.", "m": 15 },
+            { "t": "Reply to every comment in the first three hours with a real sentence. A question back beats a thank you, because it gives the person somewhere to go.", "m": 20 },
+            { "t": "Cut two shorts from format A using the week 9 workflow, give each a standalone first line, and post them a few hours apart rather than back to back.", "m": 30 },
+            { "t": "One hour after publish, log impressions, CTR and views into the tracker as the baseline row. You are recording the shape of a curve, not passing judgement on it.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish format A and pin a comment asking the one question you most want answered" },
+            { "p": "Shorts", "a": "Post two vertical cuts from format A a few hours apart, each with a standalone opening line" },
+            { "p": "Community", "a": "Post the video with one line naming exactly who it is for and who should skip it" }
+          ],
+          "lever": "The first hour is data collection, not a verdict. Log it so you can compare curve shapes later, then leave it alone.",
+          "deliverable": "Format A published, two shorts out, and an hour-one baseline row in the format tracker"
+        },
+        {
+          "day": 98,
+          "dow": "Sun",
+          "title": "Light day: read format A at 24 hours without deciding anything, and line up format B",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            { "t": "Log 24-hour impressions, CTR, average view duration and views. Compare against your own Q1 median only, never against a channel with a different subscriber base and a different history.", "m": 15 },
+            { "t": "Write one sentence naming what you would change about the format A spec itself. Criticise the container, not the topic - the topic is not what you are testing.", "m": 15 },
+            { "t": "Confirm the format B idea from Day 92 and block the week 15 sessions.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Twenty-four hours tells you how your existing audience responded. It says almost nothing yet about whether YouTube will show this to strangers.",
+          "deliverable": "A 24-hour data row for format A and a one-sentence revision to its spec"
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "phase": "Traction",
+      "theme": "Hook lab: engineering the first 30 seconds",
+      "goal": "Turn the first 30 seconds from the part you improvise into the part you engineer. Format test B ships this week, and from now on every opening is built from a named pattern rather than invented at the camera.",
+      "milestone": "A hook pattern library of six named patterns exists, five opening versions were shot for format B, and the winner was chosen by cold watching rather than by preference.",
+      "kpi": "Percentage of viewers still watching at 0:05, 0:15 and 0:30 on your last three uploads. Those three numbers become permanent from this week onwards.",
+      "watchOut": "Falling for the hook that flatters you. The version where you sound most competent is usually the version that is about you rather than about the viewer's problem.",
+      "days": [
+        {
+          "day": 99,
+          "dow": "Mon",
+          "title": "Hook teardown: transcribe twelve openings word for word and name the patterns underneath",
+          "focus": "Research",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Pick twelve videos in your lane whose openings genuinely held you, and transcribe the first 30 seconds of each verbatim. It is only 70 to 80 words each, and typing them is the point - you cannot skim what you type out by hand.", "m": 30 },
+            { "t": "Label the parts inside each transcript: the claim, the stakes, the proof this person can deliver, the what-you-will-get line, and the first visual change. Note the timestamp of the first cut in each one.", "m": 25 },
+            { "t": "Group the twelve into six repeatable patterns and name each in your own words - for example result first, contradiction, cost of being wrong, the question the title raised, the receipt, and the cold open mid-action.", "m": 20 },
+            { "t": "Write down which patterns your own last three openings used. If the honest answer is none of them, that is the finding, and it is a useful one.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "You cannot reuse what you have not named. Six named patterns turn the scariest 30 seconds of writing into a choice between six known shapes.",
+          "deliverable": "A hook pattern library of six named patterns backed by twelve verbatim opening transcripts"
+        },
+        {
+          "day": 100,
+          "dow": "Tue",
+          "title": "Package format B, write twelve hooks against the patterns, and kill eleven",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Package format B first: one title from your Day 22 formulas, one thumbnail concept, shrink-tested at phone size. Keep the thumbnail style identical to format A so the format test stays clean.", "m": 20 },
+            { "t": "Write twelve hooks for format B, two per pattern from Day 99. Twelve is the number that forces you past the three you would otherwise have settled for.", "m": 30 },
+            { "t": "Read all twelve aloud with a timer running. Delete any that take longer than 15 seconds to reach the promise, any that open with a greeting, and any that spend time explaining what the video is not about.", "m": 25 },
+            { "t": "Write the beat that follows the surviving hook so the opening hands off rather than restarting. Then note the known limitation in the tracker: format A shipped under your old opening standard, so weight its retention read accordingly instead of pretending the test was clean.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "The hook has to repeat the title's promise in different words inside ten seconds. A viewer who cannot confirm they are in the right place leaves before the good part arrives.",
+          "deliverable": "Format B packaged, one hook chosen out of twelve, and the handoff beat written"
+        },
+        {
+          "day": 101,
+          "dow": "Wed",
+          "title": "Record format B and shoot the opening five completely different ways",
+          "focus": "Record",
+          "minutes": 105,
+          "tasks": [
+            { "t": "Set up with the Day 12 drill, then start the shoot log clock exactly as you did on Day 94.", "m": 15 },
+            { "t": "Shoot five separate openings, one per shortlisted pattern, back to back while your energy is at its highest. Do not judge them in the room. Say the pattern name out loud at the head of each take so you can find them fast in the edit.", "m": 30 },
+            { "t": "Shoot the body to the format B spec, restarting at the sentence when you fumble.", "m": 45 },
+            { "t": "Shoot the three cutaways or demonstration shots the opening needs to cut to around second 4, then back up and log the minutes.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Shoot the opening five ways while the light still matches. Choosing between five real versions on a timeline beats defending the one version you happened to record.",
+          "deliverable": "Format B footage plus five labelled opening takes and the cutaways the opening depends on"
+        },
+        {
+          "day": 102,
+          "dow": "Thu",
+          "title": "Hook bake-off: build five openings, watch each cold, then assemble the rest",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Build all five openings as separate 30-second sequences using identical music and text treatment, so you are comparing the writing rather than the polish.", "m": 30 },
+            { "t": "Watch each one cold with a two-minute gap between them and score on one question only: at second 20, do I want the next thing? Pick the winner and delete the other four from the timeline so you cannot relitigate it.", "m": 20 },
+            { "t": "Assemble the body as a radio edit, then run the retention pass on the seam between the hook and the first beat. That seam is where most openings quietly fail, because the hook ends and the video restarts.", "m": 40 },
+            { "t": "Log edit minutes in the format tracker.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Judge openings cold and against one criterion at a time. Comparative watching with a single question beats a long opinion about all five at once.",
+          "deliverable": "A chosen opening for format B, proven against four alternates, sitting on a fully assembled timeline"
+        },
+        {
+          "day": 103,
+          "dow": "Fri",
+          "title": "Finish format B and write the promise contract into the first two description lines",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Finish pass: audio levels, on-screen text, music, colour, phone check at low volume, and confirm the first visual change lands inside the first five seconds.", "m": 40 },
+            { "t": "Produce the thumbnail and place it beside format A's thumbnail to confirm you have actually held style constant rather than drifting.", "m": 25 },
+            { "t": "Write the description so its first two lines restate the title promise in different words, then write chapter names as outcomes rather than labels - Fixing the buzzing audio, not Part 2.", "m": 20 },
+            { "t": "Schedule for the same weekday and hour as format A, and log total production hours in the tracker.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Schedule format B with promise-first description lines and chapter names written as outcomes" }
+          ],
+          "lever": "Chapters are packaging. A chapter list of nouns tells a viewer nothing; a chapter list of outcomes sells the middle of your video before they reach it.",
+          "deliverable": "Format B scheduled with a promise-first description, outcome-named chapters, and total hours logged"
+        },
+        {
+          "day": 104,
+          "dow": "Sat",
+          "title": "Publish format B and apply the same hook discipline to two shorts",
+          "focus": "Publish",
+          "minutes": 80,
+          "tasks": [
+            { "t": "Publish, then watch your own first 30 seconds on a phone with the sound low, which is how a large share of viewers will actually meet it.", "m": 15 },
+            { "t": "Cut two shorts and write their openings using the same patterns compressed to two seconds: the claim lands before your first breath, and the opening frame shows the payoff rather than your face settling into position.", "m": 30 },
+            { "t": "Post both shorts a few hours apart, then post the long video to your two satellite platforms with captions written natively for each.", "m": 20 },
+            { "t": "Reply to comments for the first hour with questions rather than thanks, and log the hour-one row in the tracker.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish format B and pin a comment asking which part they nearly skipped" },
+            { "p": "Shorts", "a": "Post two vertical cuts with engineered two-second openings a few hours apart" },
+            { "p": "Community", "a": "Post one line naming the exact problem this video solves and who should skip it" }
+          ],
+          "lever": "A short has the same hook job in a tenth of the time. If the claim has not landed before your first breath, the swipe has already happened.",
+          "deliverable": "Format B live, two shorts published with engineered two-second openings, and the hour-one row logged"
+        },
+        {
+          "day": 105,
+          "dow": "Sun",
+          "title": "Light day: read format A at seven days and take your first 0:05, 0:15, 0:30 measurement",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            { "t": "Open format A's audience retention graph and read the percentage still watching at 0:05, 0:15 and 0:30. Write all three into the tracker, then do the same for your two previous uploads so you have a trend rather than a dot. Directionally, losing a third or more before 0:30 is common and is the cheapest problem on your channel to fix.", "m": 20 },
+            { "t": "Compare format A's 7-day numbers to the win condition you pre-registered on Day 92 and write one word: met, missed, or not yet decidable. Not yet decidable is an allowed answer and is frequently the correct one.", "m": 10 },
+            { "t": "Confirm the format C idea and block the week 16 sessions.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Three numbers - 0:05, 0:15 and 0:30 - are enough to run a hook practice for a year. Track them on every upload from here on.",
+          "deliverable": "First-30-seconds retention numbers logged for your last three uploads and a written verdict line for format A"
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "phase": "Traction",
+      "theme": "Thumbnail A/B discipline and the packaging loop",
+      "goal": "Turn packaging into a repeatable loop with a written decision rule instead of a feeling. Format test C ships with three genuinely different thumbnail strategies behind it and a dated swap protocol.",
+      "milestone": "Format C is published with a launch thumbnail chosen by a blind five-person three-second test, and a dated swap decision sits on the calendar with the alternate already exported.",
+      "kpi": "CTR on comparable impressions - the launch thumbnail against your channel median, read at similar impression volume and traffic source rather than similar dates.",
+      "watchOut": "Chasing CTR on its own. A thumbnail that overpromises buys the click and gives it straight back before 0:30, and your retention numbers will show it inside a day.",
+      "days": [
+        {
+          "day": 106,
+          "dow": "Mon",
+          "title": "Grid every thumbnail you have ever made at thumbnail size and find your visual habits",
+          "focus": "Package",
+          "minutes": 80,
+          "tasks": [
+            { "t": "Export or screenshot all your thumbnails, paste them into one grid at roughly real thumbnail size, and look for sameness: same crop, same expression, same three colours, same text weight. Sameness stops being branding the moment it stops any single video from standing out in a crowded feed.", "m": 25 },
+            { "t": "Pull impressions and CTR for each from the Day 85 scoreboard and rank them, but only compare thumbnails whose videos had roughly similar impressions and traffic sources. A video surfaced mostly in search is a different test from one surfaced in browse.", "m": 20 },
+            { "t": "Write the three visual decisions present in your top two and missing from your bottom two - subject size in frame, contrast against a white and a dark feed, and whether the image poses a question the title answers.", "m": 20 },
+            { "t": "Write your channel median CTR at the top of the packaging file. That single number is the bar every future thumbnail gets measured against.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Only compare thumbnails at similar impression volumes and traffic sources. CTR from 400 impressions in search and 40,000 in browse are not the same measurement wearing different hats.",
+          "deliverable": "A thumbnail grid with a ranked CTR list, three named visual decisions, and your channel median CTR written down"
+        },
+        {
+          "day": 107,
+          "dow": "Tue",
+          "title": "Design three thumbnails for format C using three strategies, not three colour variations",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Write the format C title first, then write the single sentence a viewer should be able to say after seeing the thumbnail alone. The thumbnail's whole job is making that sentence obvious in under a second.", "m": 20 },
+            { "t": "Build three thumbnails from three genuinely different strategies: a face with one clear emotion plus the object, a text-forward claim with a supporting image, and a contrast or before-and-after split. Three colour variants of one idea is decoration, not a test.", "m": 35 },
+            { "t": "Shrink all three to phone size, drop each into a screenshot of a real results feed beside competitor thumbnails, and note which one your eye lands on first when you are not trying.", "m": 20 },
+            { "t": "Write the hook and the beat list for format C using a Day 99 pattern. This spec allows an outline rather than a word-for-word script, which is exactly why it costs fewer hours than format A did.", "m": 20 }
+          ],
+          "platform": [],
+          "lever": "Three strategies, not three variants. If your alternates would fail for the same reason as the original, you have not actually given yourself an option.",
+          "deliverable": "Three strategically distinct thumbnails for format C, feed-tested at phone size, plus its hook and beat list"
+        },
+        {
+          "day": 108,
+          "dow": "Wed",
+          "title": "Record format C and shoot the thumbnail frames in the same session",
+          "focus": "Record",
+          "minutes": 105,
+          "tasks": [
+            { "t": "Setup drill, shoot log started, and shoot the thumbnail frames first while your shirt, hair and lighting match the video exactly. This is the Day 25 rule, now permanent.", "m": 15 },
+            { "t": "Shoot the body from the beat list, clapping once before each beat so the edit finds the boundaries from the waveform alone.", "m": 45 },
+            { "t": "Shoot the opening using your chosen pattern, three takes, then one deliberately different take as insurance in case the pattern does not survive the edit.", "m": 30 },
+            { "t": "Shoot the two cutaways the thumbnail promise implies - if the thumbnail shows a before and after, the video must show both - then back up and log the minutes.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "The thumbnail is a promise the footage has to keep. Shoot the shot that proves it in the same session or you will fake it later and the retention graph will notice.",
+          "deliverable": "Format C footage plus thumbnail frames and the cutaways that pay off the thumbnail promise"
+        },
+        {
+          "day": 109,
+          "dow": "Thu",
+          "title": "Assemble format C, then run a blind three-second thumbnail test on five humans",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Radio edit and retention pass, with the hook-to-first-beat seam checked the way you learned on Day 102.", "m": 45 },
+            { "t": "Show five people, one at a time, each thumbnail for three seconds, and ask two questions in this order: what is this video about, and would you click it. Write their answers down word for word. The gap between their guess and your title is the finding.", "m": 30 },
+            { "t": "Pick the launch thumbnail and export the runner-up at identical settings, so a swap later is a two-minute upload rather than a scramble.", "m": 25 }
+          ],
+          "platform": [],
+          "lever": "Ask what they think it is about before you ask whether they would click. Willingness to click is politeness; comprehension is honest data.",
+          "deliverable": "A retention-passed cut of format C, five recorded three-second test responses, and both launch and swap thumbnails exported"
+        },
+        {
+          "day": 110,
+          "dow": "Fri",
+          "title": "Finish format C, then write the thumbnail swap protocol with a dated decision point",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Finish pass on the edit: levels, on-screen text, music, colour, and the phone check at low volume.", "m": 30 },
+            { "t": "Write metadata with the first two description lines restating the title promise, then schedule for your usual weekday and hour.", "m": 25 },
+            { "t": "Write the swap protocol into the calendar: at 72 hours, if CTR sits below the channel median you wrote on Day 106 and impressions have passed a threshold you set now, swap to the runner-up and log the switch date, impressions and CTR at the exact moment of the swap. Without that logged switch point the before and after numbers are unreadable.", "m": 25 },
+            { "t": "Write the honest limitation beside the protocol: impressions decay and the audience mix changes over time, so a manual swap is suggestive rather than proof. If your account offers a built-in thumbnail test tool, use that instead and let it run its full course rather than calling it early because you got impatient.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Schedule format C and set a 72-hour calendar reminder for the thumbnail swap decision" }
+          ],
+          "lever": "A swap with no logged switch point produces two blended numbers and no lesson. Write down impressions and CTR at the instant you change anything.",
+          "deliverable": "Format C scheduled and a written, dated thumbnail swap protocol with the alternate exported and ready"
+        },
+        {
+          "day": 111,
+          "dow": "Sat",
+          "title": "Publish format C, take the packaging readings, and turn losing thumbnails into shorts",
+          "focus": "Publish",
+          "minutes": 80,
+          "tasks": [
+            { "t": "Publish, then log impressions and CTR at hour one and again at hour four. Early CTR swings hard because the first impressions go mostly to people who already subscribe to you.", "m": 15 },
+            { "t": "Cut two shorts whose opening frames use the two thumbnail strategies you did not pick, so a losing idea still earns you data in a different feed.", "m": 25 },
+            { "t": "Post both shorts, push the long video to your two satellites, and pin a comment asking the question the video deliberately left open.", "m": 25 },
+            { "t": "Reply to comments for the first hour, then write in the tracker how hour-four CTR compares with formats A and B at the same age.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish format C and pin the open question the video deliberately did not answer" },
+            { "p": "Shorts", "a": "Post two vertical cuts whose opening frames use the two rejected thumbnail strategies" },
+            { "p": "Community", "a": "Post the video with the one-line promise it makes, phrased in the viewer's problem" }
+          ],
+          "lever": "Your rejected thumbnail ideas are free shorts hooks. Nothing you designed has to be wasted just because it lost a single test.",
+          "deliverable": "Format C live with hour-one and hour-four packaging readings logged and two shorts published"
+        },
+        {
+          "day": 112,
+          "dow": "Sun",
+          "title": "Light day: check whether high CTR actually bought you the right viewers",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            { "t": "For each of the three format tests, write CTR next to the percentage still watching at 0:30. A strong CTR beside a steep early drop means your packaging is writing cheques the opening does not cash.", "m": 20 },
+            { "t": "Decide tomorrow's thumbnail swap in advance by writing the exact number that would trigger it, so the decision is arithmetic rather than mood on a day when you feel impatient.", "m": 10 },
+            { "t": "Block the week 17 sessions and copy the current edit-hours-per-video figure out of the tracker.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "CTR and 0:30 retention must be read as a pair. Optimising one without the other is how a channel teaches YouTube to stop trusting its packaging.",
+          "deliverable": "A paired CTR and 0:30 retention read across all three format tests, plus a numeric swap trigger written down"
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "phase": "Traction",
+      "theme": "Editing speed: build your project template and shortcuts",
+      "goal": "Cut hours out of your edit without cutting quality, by measuring where the time actually goes and then building a template that removes the decisions you make identically every single week.",
+      "milestone": "A reusable TEMPLATE project exists with named bins, fixed tracks, title styles and export presets, and this week's video was edited inside it with a stopwatch running.",
+      "kpi": "Edit minutes for this week's video against your Q1 average from the Day 85 scoreboard. Directionally, a template plus ten drilled shortcuts takes its bite out of the finish pass, not out of the thinking.",
+      "watchOut": "Template building as procrastination. Two hours of bin naming that saves four minutes a week is a hobby. Build only what your own time-and-motion study on Day 115 proves is expensive.",
+      "days": [
+        {
+          "day": 113,
+          "dow": "Mon",
+          "title": "Rhythm shift: outline and package a deliberately simple video so the edit test stays clean",
+          "focus": "Script",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Choose an idea from the Day 18 bank that fits whichever format your tests are currently favouring and that needs no heavy B-roll. The edit is this week's experiment, so the video itself must not be the hardest one you have attempted.", "m": 20 },
+            { "t": "Package it: title from your formulas, one thumbnail concept built with the strategy that won your Day 109 test, shrink-tested at phone size.", "m": 25 },
+            { "t": "Outline to the format spec and write the opening from a Day 99 pattern rather than inventing a new one this week.", "m": 25 },
+            { "t": "Move recording to tomorrow in the calendar and mark Wednesday as template day, then charge batteries and clear cards tonight so Tuesday starts on time.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "When you are testing your process, hold the work simple. A hard video and a new workflow in the same week gives you a result you cannot attribute to either one.",
+          "deliverable": "A packaged, outlined simple video and a rearranged week with record on Tuesday and template build on Wednesday"
+        },
+        {
+          "day": 114,
+          "dow": "Tue",
+          "title": "Record a day early so the whole back half of the week belongs to the edit experiment",
+          "focus": "Record",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Setup drill, shoot log clock started, thumbnail frames shot first as always.", "m": 15 },
+            { "t": "Shoot the whole video in beat order with a clap before each beat, restarting at the sentence when you fumble rather than starting the beat again.", "m": 50 },
+            { "t": "Shoot the three cutaways and the end card frame.", "m": 20 },
+            { "t": "Back up to both locations, rename every clip by beat, and log the shoot minutes.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Renaming clips by beat at ingest costs three minutes and saves the twenty you would otherwise spend scrubbing for a take you know exists somewhere.",
+          "deliverable": "This week's footage shot, renamed by beat, backed up twice, with shoot minutes logged"
+        },
+        {
+          "day": 115,
+          "dow": "Wed",
+          "title": "Measure your edit before you optimise it, then build the template project",
+          "focus": "Build",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Time-and-motion study first: open an old project, edit ten minutes of timeline with a stopwatch, and log seconds against categories - hunting for files, cutting silence, syncing, building titles, colour, choosing music, watching back, exporting. Rank the top three. For most people the winner is hunting and second-guessing, not cutting.", "m": 25 },
+            { "t": "Build a project named TEMPLATE with named bins for A-roll, B-roll, screen capture, music, sound effects, graphics, thumbnails and exports, and a fixed track order so the same kind of element always lives on the same layer in every project you ever open.", "m": 40 },
+            { "t": "Save into the template only what your study flagged as expensive: your three title styles, the lower third, the end card, your loudness target, a colour preset, an export preset, and a 20-second music bed. Ignore anything the study did not name, however satisfying it would be to organise.", "m": 25 },
+            { "t": "Duplicate the template, name the copy for this week's video, and drop the renamed clips straight into their bins.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Optimise what you measured, not what you read about. The time-and-motion study is the only thing standing between template building and a new hobby.",
+          "deliverable": "A saved TEMPLATE project built against a measured time study, plus this week's project already populated"
+        },
+        {
+          "day": 116,
+          "dow": "Thu",
+          "title": "Edit inside the template with the clock running and no setup decisions left to make",
+          "focus": "Edit",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Start the stopwatch. Make no structural decisions about bins, fonts or export settings today. If the urge strikes, write it on a template wishlist and keep cutting.", "m": 15 },
+            { "t": "Radio edit, then retention pass, then the hook-to-first-beat seam check.", "m": 45 },
+            { "t": "Apply the title styles and end card from the template instead of building them, which is the whole point of yesterday.", "m": 25 },
+            { "t": "Stop the clock and write today's edit minutes beside your Q1 average from the Day 85 scoreboard.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "The template's real value is decision removal. Every font choice you never make again is a minute plus the thirty seconds of doubt that used to follow it.",
+          "deliverable": "A fully assembled video edited inside the template, with edit minutes measured against the Q1 average"
+        },
+        {
+          "day": 117,
+          "dow": "Fri",
+          "title": "Drill ten keyboard shortcuts on scratch footage, then finish and schedule",
+          "focus": "Edit",
+          "minutes": 95,
+          "tasks": [
+            { "t": "List the ten operations you performed most yesterday, find their keyboard shortcuts, and drill each one twenty times on a scratch copy of the timeline until your hand does it without looking. Remap anything that needs two hands onto a single key.", "m": 20 },
+            { "t": "Finish pass inside the template: levels, music, colour preset, phone check at low volume.", "m": 35 },
+            { "t": "Produce the thumbnail from the template's thumbnail layout, write metadata, and schedule for the usual slot.", "m": 25 },
+            { "t": "Update the template with the three things you reached for and could not find, then log total production hours for the week.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Schedule this week's video in the usual slot with description, chapters and end screen set" }
+          ],
+          "lever": "Drill shortcuts on footage you do not care about. Learning them mid-edit means you quietly revert to the mouse the second the work gets real.",
+          "deliverable": "Ten drilled shortcuts, a finished scheduled video, and a template updated from real use"
+        },
+        {
+          "day": 118,
+          "dow": "Sat",
+          "title": "Publish, then build the vertical template so shorts stop costing an hour each",
+          "focus": "Publish",
+          "minutes": 80,
+          "tasks": [
+            { "t": "Publish and run the first hour: pinned question, real replies, and a phone watch of your own opening with the sound low.", "m": 15 },
+            { "t": "Build a vertical template with safe-zone guides so captions never sit under the interface, your caption style saved, a two-second hook text layer, and an export preset. Save it beside the long-form template.", "m": 25 },
+            { "t": "Cut two shorts inside the new vertical template and time both. The second one is the real measurement, because the first still contains you learning the template.", "m": 25 },
+            { "t": "Post both shorts and push the long video to your two satellites with captions written natively for each platform.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish and pin a comment asking which section they would have cut" },
+            { "p": "Shorts", "a": "Post two vertical cuts built inside the new vertical template, timed" },
+            { "p": "Community", "a": "Post one line on what this video fixes, written as the viewer's complaint" }
+          ],
+          "lever": "Templates pay off on repetition, so build for the thing you do most. You will cut hundreds of shorts and film maybe fifty long videos.",
+          "deliverable": "The video live, a saved vertical shorts template, and two shorts cut inside it with the second one timed"
+        },
+        {
+          "day": 119,
+          "dow": "Sun",
+          "title": "Light day: judge the three formats at equal age and read the new edit-hours number",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            { "t": "Compare formats A, B and C using their 7-day numbers only, never today's running totals. Equal age is the only fair comparison: format A has had three extra weeks to accumulate views, and comparing raw totals will hand you the wrong winner with total confidence.", "m": 20 },
+            { "t": "Write the verdict against the Day 92 win conditions: which format won on views, which on retention, which on hours, and whether any gap was large enough to trust from a single video each. If two formats sit within a whisker of each other, the honest tiebreak is production hours.", "m": 15 },
+            { "t": "Write this week's total production hours next to your Q1 average, then block the week 18 sessions.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Compare videos at equal age, never at equal date. A four-week-old video beats a one-week-old video at nothing except having existed longer.",
+          "deliverable": "A written three-format verdict based on equal-age numbers, plus a production-hours comparison against Q1"
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "phase": "Traction",
+      "theme": "Audience research: comments, community posts, surveys",
+      "goal": "Replace the viewer you imagined on Day 3 with the viewer you actually have, in their own words. This week's video comes out of your comment section rather than your head.",
+      "milestone": "The idea bank holds at least ten new rows sourced from real audience wording, a survey is live with its first responses in, and the Day 3 viewer portrait has been rewritten from evidence.",
+      "kpi": "Number of distinct viewer questions collected in their exact words, and how many of them repeat. Repetition is the signal - a question asked once is a person, a question asked six times is a video.",
+      "watchOut": "Treating twelve comments as a focus group, or letting the single loudest commenter set your content plan. The quieter risk is discovering your real audience is not the audience you wanted, and then ignoring the finding.",
+      "days": [
+        {
+          "day": 120,
+          "dow": "Mon",
+          "title": "Mine every comment you have ever received and tag it into five buckets",
+          "focus": "Research",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Open the Comments tab in YouTube Studio and read every comment on every video, oldest first. Paste each substantive one into a sheet with its video name. Skip nothing on the grounds that you remember it - memory over-weights the two that stung and forgets the eight that were useful.", "m": 30 },
+            { "t": "Tag every row as question, correction, request, praise with a specific reason, or off-topic. The praise-with-a-reason rows tell you which part of the work is landing; generic praise tells you nothing and gets tagged off-topic without guilt.", "m": 25 },
+            { "t": "Sort by tag and count. Any question asked twice or more goes on a shortlist, written in the viewer's exact wording rather than your tidied-up paraphrase.", "m": 20 },
+            { "t": "Pick this week's video from the top of that shortlist. It is the highest-demand idea you own and it arrived for free.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Read and tag every comment across the library in Studio, replying to unanswered ones as you pass them" }
+          ],
+          "lever": "Your comment section is unpaid demand research written in the exact words your future titles need. Paraphrasing is where the value leaks out.",
+          "deliverable": "A tagged comment sheet, a shortlist of repeated questions in viewer wording, and this week's video chosen from it"
+        },
+        {
+          "day": 121,
+          "dow": "Tue",
+          "title": "Package in the viewer's words, then build the community poll as a real instrument",
+          "focus": "Package",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Write the title using wording lifted from the comment shortlist rather than your own vocabulary. If four people described being stuck at the same place using the same phrase, that phrase belongs in the title.", "m": 20 },
+            { "t": "Sketch two thumbnail concepts and shrink-test them, using the strategy that won your Day 109 three-second test.", "m": 20 },
+            { "t": "Script the video so the viewer's question is read out in the first ten seconds and answered in one sentence before you expand on it. Answer first, then earn the rest of the watch time.", "m": 35 },
+            { "t": "Write a community poll where all four options are real titles you would genuinely make, and schedule it. Never run a poll whose result would not change what you produce, because a poll that changes nothing teaches people that voting is decoration.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "Community", "a": "Schedule a four-option poll where every option is a real title candidate for a future video" }
+          ],
+          "lever": "Answer the question inside the first thirty seconds and then earn the rest. Withholding the answer to pad watch time is the fastest way to train people to skip you.",
+          "deliverable": "A video packaged in viewer language, scripted answer-first, and a community poll scheduled with four real title options"
+        },
+        {
+          "day": 122,
+          "dow": "Wed",
+          "title": "Record the answer video and name the original question out loud in the opening",
+          "focus": "Record",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Setup drill, shoot log clock started, thumbnail frames shot first.", "m": 15 },
+            { "t": "Record the opening naming the question as it was actually asked. Quote the wording, credit the asker by first name only if they would clearly be comfortable with it, otherwise keep them anonymous. Never screenshot a commenter in order to mock them, at any subscriber count.", "m": 20 },
+            { "t": "Shoot the body in beat order, including the beat where you say what you tried that failed. On question-led videos that honest failure beat is routinely the most quoted section.", "m": 45 },
+            { "t": "Shoot the cutaways, back up to both locations, and log the minutes.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Naming the real question out loud does two jobs at once: it proves you read comments, and it makes the video's relevance obvious inside ten seconds.",
+          "deliverable": "Footage for the audience-sourced video, opening with the question in the viewer's own words"
+        },
+        {
+          "day": 123,
+          "dow": "Thu",
+          "title": "Assemble the answer video and cut every sentence that is not answering the question",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Radio edit inside the Day 115 template, then the retention pass with the hook-to-first-beat seam check.", "m": 45 },
+            { "t": "Run an answer audit as a separate pass: scrub the timeline and mark every stretch over 20 seconds that does not move the answer forward, then cut or compress each one. On a question-led video, tangents read as evasion rather than generosity.", "m": 35 },
+            { "t": "Add on-screen text quoting the original question at the exact moment you answer it, so a skimming viewer gets the payoff visually even with the sound off.", "m": 20 }
+          ],
+          "platform": [],
+          "lever": "On a question-led video every tangent reads as stalling. The answer audit is a different pass from the retention pass and it catches a different set of sins.",
+          "deliverable": "A tight, answer-audited cut with the original question quoted on screen at the payoff moment"
+        },
+        {
+          "day": 124,
+          "dow": "Fri",
+          "title": "Finish and schedule, then build a seven-question survey that asks about behaviour",
+          "focus": "Edit",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Finish pass, thumbnail, metadata, and schedule in the usual slot.", "m": 35 },
+            { "t": "Build a survey in any free form tool with a maximum of seven questions and a stated completion time of about 90 seconds. Ask what they searched for before they found you, what they have already tried, what they are stuck on right now, and how they watch - phone or TV, headphones or speaker.", "m": 25 },
+            { "t": "Ask about behaviour rather than preference. What did you do last week beats what kind of videos do you like, because people describe their aspirations accurately and their habits badly. Finish with one open text box and make nothing else required.", "m": 25 },
+            { "t": "Write the exact one-line ask you will use in the outro, the pinned comment and the community post, then put the survey link into all three places.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Schedule the video with the survey link in the description and the pinned comment drafted" }
+          ],
+          "lever": "Surveys about preferences produce flattering fiction. Surveys about last week's behaviour produce something you can actually build a content plan on.",
+          "deliverable": "The video scheduled and a live seven-question behaviour survey linked from description, pinned comment and community post"
+        },
+        {
+          "day": 125,
+          "dow": "Sat",
+          "title": "Publish, ask for the survey in three places, and close the loop on the poll",
+          "focus": "Publish",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Publish, pin the comment that names the original question and links the survey, then reply to the first wave with follow-up questions instead of thanks.", "m": 15 },
+            { "t": "Cut two shorts, making one of them the failure beat from Day 122, and post them a few hours apart.", "m": 25 },
+            { "t": "Post the survey ask to your community tab and both satellite platforms, phrased as a request for help with one specific decision rather than a broadcast. Specific asks get answered; general ones get scrolled past.", "m": 25 },
+            { "t": "Read the Day 121 poll, write the winning option into the idea bank as a scheduled video, and reply in the poll thread telling people exactly what you are making because they voted.", "m": 20 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish and pin the comment naming the original question with the survey link" },
+            { "p": "Shorts", "a": "Post two vertical cuts, one of them the honest failure beat" },
+            { "p": "Community", "a": "Announce the poll winner, say what you are making because of it, and repeat the survey ask" }
+          ],
+          "lever": "Close the loop out loud. Telling people what you built because they voted is what turns a poll from decoration into a habit they keep participating in.",
+          "deliverable": "The video live, two shorts out, the survey promoted in three places, and the poll winner written into the idea bank"
+        },
+        {
+          "day": 126,
+          "dow": "Sun",
+          "title": "Light day: rewrite the Day 3 viewer portrait using evidence instead of imagination",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            { "t": "Read the first survey responses beside the comment shortlist, then rewrite your Day 3 viewer portrait in five lines using their words: what they have already tried, where they are stuck, what they call the problem, how they watch, and what they are afraid of getting wrong.", "m": 20 },
+            { "t": "Add at least ten audience-sourced rows to the Day 18 idea bank, each carrying the exact quote as its source, and mark which of your three pillars each belongs to. If one pillar attracts nothing at all, that is a decision waiting for the week 26 review, not a panic for tonight.", "m": 10 },
+            { "t": "Write one honest line about the gap between the audience you imagined and the audience you have, then block the week 19 sessions.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "The viewer you invented on Day 3 was a hypothesis. Eighteen weeks in you have evidence, and updating the portrait quietly updates every title you write after it.",
+          "deliverable": "A rewritten, evidence-based viewer portrait and ten new audience-sourced ideas in the idea bank"
+        }
+      ]
+    }
+  ]
+}

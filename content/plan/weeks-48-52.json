@@ -1,0 +1,1126 @@
+{
+  "weeks": [
+    {
+      "week": 48,
+      "phase": "Monetize",
+      "theme": "Evergreen library audit and the compounding back catalog",
+      "goal": "Turn the back catalogue from a pile of published files into an asset that earns while you sleep: find the videos still working months after launch, rewire them to point at each other and at what you sell, and ship one definitive video that supersedes three older ones.",
+      "milestone": "The library is ranked by the share of views each video earns after its first 30 days, the ten compounders have rewritten descriptions, chapters, end screens and pinned answers, and the consolidation flagship is live with its three parent videos pointing at it.",
+      "kpi": "Share of the last 28 days of views coming from videos older than 90 days, logged as a permanent row in the Day 263 dashboard.",
+      "watchOut": "Library work feels productive and has no natural end, so it eats the whole week and the new video never ships. The second trap is changing five things at once on an old video: when the numbers move you will have no idea which change did it, which is exactly what the Day 245 one-variable rule exists to prevent.",
+      "days": [
+        {
+          "day": 330,
+          "dow": "Mon",
+          "title": "Rank the whole library by what it earns after day 30, not by lifetime views",
+          "focus": "Analyze",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Open the library sheet from Day 211 and add four columns: views in the last 28 days, share of lifetime views earned after the first 30 days, dominant traffic source, and whether the video carries a live link to the resources page from Day 291. Pull across the earnings-by-video column you prepared on Day 329 and fill the rest from the export routine you set up on Day 261.",
+              "m": 30
+            },
+            {
+              "t": "Sort by the after-day-30 share, high to low. That one column separates an asset from a firework better than any other number you have: a video above roughly 70 percent is still working for you, one under 20 percent finished its life in launch week. Directionally, search and suggested traffic will dominate the top of that sort and browse traffic the bottom.",
+              "m": 20
+            },
+            {
+              "t": "Name your top ten compounders, then write one sentence per video answering: what does a stranger type or want before this video finds them. If you cannot answer in plain words, that video is compounding by luck and you cannot repeat it on purpose.",
+              "m": 25
+            },
+            {
+              "t": "Lay the ten compounders beside the fireworks-versus-assets piles you sorted on Day 268 and mark every video where the two reads disagree. The disagreements are where you learn something this week.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Lifetime views tell you how good a launch was. The share of views earned after day 30 tells you whether you own an asset.",
+          "deliverable": "The Day 211 library sheet extended with an after-day-30 column, sorted, with ten compounders named and the entry question written under each"
+        },
+        {
+          "day": 331,
+          "dow": "Tue",
+          "title": "Split the near-misses into packaging problems and content problems, then package the consolidation flagship",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Filter to videos with above-median retention and below-median CTR. Those are packaging problems and the cheapest wins in your library. Then filter the inverse - above-median CTR, below-median retention - and mark those as content problems, where repackaging only sends more people to a video that disappoints them. Write PACKAGE or CONTENT beside every video using the CTR-against-retention plot from Day 213.",
+              "m": 25
+            },
+            {
+              "t": "Take the three CONTENT videos that keep resurfacing in comments and check whether they serve the same underlying job. If they do, you have this week's episode: one definitive video that supersedes all three. Write the single job it does and name the three videos it retires.",
+              "m": 20
+            },
+            {
+              "t": "Package it above your usual standard, because this one has to survive a year. Write 20 titles against the Day 22 formulas, keep the three a stranger would understand with zero channel context, and build the thumbnail concept in the Day 256 template. Search-durable beats clever here: the title has to still make sense to somebody who finds it in eleven months.",
+              "m": 35
+            },
+            {
+              "t": "Outline it as the spine of the three source videos plus everything you have learned since, one chapter per job, so the chapter list itself reads like a table of contents somebody would scan and trust.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "High retention with low CTR is a packaging problem you can fix in an hour. High CTR with low retention is a content problem, and repackaging it just sends more people to be disappointed.",
+          "deliverable": "Every library video labelled PACKAGE or CONTENT, and the consolidation flagship packaged with three candidate titles, a thumbnail concept and a chapter outline"
+        },
+        {
+          "day": 332,
+          "dow": "Wed",
+          "title": "Record the definitive version chapter by chapter, plus patch inserts for two ageing videos",
+          "focus": "Record",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Record the flagship in one clean pass per chapter with a hard stop between each, so a single chapter can be re-recorded next year without reshooting the whole video. Evergreen means re-shootable in parts, and that is a recording decision, not an editing one.",
+              "m": 55
+            },
+            {
+              "t": "Record two 40-second patch inserts for the ageing videos flagged on Day 330 - the ones where a price, a version number or a step has moved. Match the original framing and lens so the editor can drop them in without a visual jolt.",
+              "m": 25
+            },
+            {
+              "t": "Strip dated language as you go: no this year, no last month, no the new version. Every one of those phrases is an expiry date you are writing into your own asset. Re-take any line that carries one, and add the rule to the Day 191 script skeleton so you never record another.",
+              "m": 15
+            },
+            {
+              "t": "Ingest, name to the Day 14 convention, back up to the second location, and hand off with the chapter map plus a note that this is a keeper video and wants a cleaner cut than a weekly.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Record evergreen in chapters. A video you can patch one section of at a time stays alive for years; a single continuous take expires the moment one fact moves.",
+          "deliverable": "The flagship recorded chapter by chapter with no dated language, two patch inserts shot to match their originals, and everything ingested and handed off"
+        },
+        {
+          "day": 333,
+          "dow": "Thu",
+          "title": "Rewire the ten compounders to point at each other and at the things you sell",
+          "focus": "Build",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "For each of the ten compounders, rewrite the first two lines of the description to answer that video's entry question from Day 330 in plain words, then add a three-link block: the next video in the journey, the relevant playlist, and one link to either the resources page from Day 291 or the product from week 43 - whichever this specific viewer would actually want. One relevant offer beats three generic ones.",
+              "m": 35
+            },
+            {
+              "t": "Add or repair chapters on all ten. Chapters are how a search viewer decides in about four seconds whether your video contains their answer, and every one of these videos is found by search viewers.",
+              "m": 20
+            },
+            {
+              "t": "Repoint end screens and cards on the compounders to the next step in the journey rather than your newest upload. Your newest video is the least relevant thing you can offer someone who just arrived on a two-year-old tutorial.",
+              "m": 20
+            },
+            {
+              "t": "Pin one comment per compounder carrying the most-asked question and its answer, so the top of the comment section does work you would otherwise do forty more times by hand.",
+              "m": 15
+            },
+            {
+              "t": "Review your editor's assembly of the flagship and send one consolidated pass of timecoded notes against the Day 193 edit checklist. One pass, not three.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Rewrite descriptions, chapters, end screens and pinned comments on the ten compounding videos"
+            }
+          ],
+          "lever": "An old video is a doorway with nothing behind it until you build the corridor. Descriptions, chapters, end screens and a pinned answer are that corridor and they cost an hour once.",
+          "deliverable": "Ten compounding videos with rewritten descriptions, working chapters, repointed end screens and a pinned answer each"
+        },
+        {
+          "day": 334,
+          "dow": "Fri",
+          "title": "Rebuild playlists as entry funnels, retire the dead, and run the affiliate maintenance pass you diaried on Day 294",
+          "focus": "Build",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Rebuild playlists so each compounder sits at the head of a playlist that continues, rather than being buried in the middle of a chronological dump. A playlist is a session-length machine and ordering it by publish date wastes it. Reuse the journey structure from Day 243.",
+              "m": 30
+            },
+            {
+              "t": "Deal with the dead. For every video under 20 percent after-day-30 share and under a hundred lifetime views, decide keep, repackage-later, or unlist - and log the decision with a date so you do not re-litigate it every quarter. Unlist rather than delete, and never touch anything that still gets comments.",
+              "m": 20
+            },
+            {
+              "t": "Run the quarterly affiliate maintenance pass you diaried on Day 294: strip anything you have stopped using from the resources page, refresh the who-it-is-not-for lines, and click every link to catch the ones that now redirect somewhere unexpected. A broken link on a compounding video leaks for months before anybody bothers to tell you.",
+              "m": 25
+            },
+            {
+              "t": "Approve the final cut, produce the thumbnail in the Day 256 template, write metadata with the entry question in the first line of the description, and schedule the flagship.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Playlists are the only place you control what plays next. Head each one with a compounder and the video that finds strangers keeps them for a second and third view.",
+          "deliverable": "Playlists rebuilt as journeys headed by compounders, every dead video decided and dated, the resources page maintained, and the flagship scheduled"
+        },
+        {
+          "day": 335,
+          "dow": "Sat",
+          "title": "Publish the flagship, retire its three parents into it, and cut shorts from the archive instead of this week",
+          "focus": "Publish",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Publish and run the launch checklist from Day 195, then do the retirement immediately: add a top-of-description line and a card on each of the three superseded videos pointing to the new one. Leave the old videos up - they still carry search history and they now feed the flagship rather than competing with it.",
+              "m": 30
+            },
+            {
+              "t": "Cut two shorts from the archive rather than from this week's video: take the two strongest 40-second moments from compounders published more than six months ago. Almost nobody in your current audience has seen them, and the archive is a shorts library you already paid to make.",
+              "m": 30
+            },
+            {
+              "t": "Post the flagship to your two satellites with the entry question as the caption, and send the list a short note framing it as the one page you would hand a beginner.",
+              "m": 20
+            },
+            {
+              "t": "Reply to comments for the first two hours and log every question the flagship failed to answer. Those become chapter patches next quarter, not a whole new video.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the consolidation flagship and add pointer lines and cards to the three superseded videos"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post two shorts cut from compounding videos published over six months ago"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Send the flagship as the one page you would give a beginner"
+            }
+          ],
+          "lever": "Your archive is an unspent shorts library. Clips from a six-month-old video are brand new to almost everyone watching you now.",
+          "deliverable": "The flagship live with its three parents pointing at it, two archive shorts published, and a logged list of the questions the video did not answer"
+        },
+        {
+          "day": 336,
+          "dow": "Sun",
+          "title": "Light day: measure what share of your views came from old videos and set the refresh cadence",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Compute one number: what share of the last 28 days of views came from videos older than 90 days. Add it to the Day 263 dashboard as a permanent row. Directionally, a channel with a working back catalogue climbs here every quarter, and if it falls while you keep publishing you are manufacturing fireworks.",
+              "m": 12
+            },
+            {
+              "t": "Write the refresh cadence into the ops page from Day 196: compounders get a link and description check every quarter, a patch insert when a fact moves, and a full remake only when the whole method changes. Diary the next pass so it happens without you remembering.",
+              "m": 12
+            },
+            {
+              "t": "Apply the Day 245 repackaging rule to the two worst-CTR compounders: change one variable each, log the date, then leave them alone for a fortnight. Changing two things teaches you nothing.",
+              "m": 10
+            },
+            {
+              "t": "Book next week's blocks. Week 49 decides what year two is about, and the compounding column you built on Day 330 is the evidence you will choose with.",
+              "m": 6
+            }
+          ],
+          "platform": [],
+          "lever": "Track the share of views coming from videos older than 90 days. It is the closest thing you have to a balance sheet, and it moves slowly enough to be honest.",
+          "deliverable": "A permanent older-than-90-days row in the dashboard, a written and diaried refresh cadence, and two one-variable repackaging tests logged and dated"
+        }
+      ]
+    },
+    {
+      "week": 49,
+      "phase": "Monetize",
+      "theme": "Next-year content pillars and the big bets",
+      "goal": "Decide what year two is about before the year starts, using a year of your own evidence instead of a January mood: three pillars the library earned, one committed quarter of slate, and two big bets that already have kill dates written down.",
+      "milestone": "Three named pillars with at least 20 validated ideas each, a 13-week slate for the first quarter of year two with every row tagged to a pillar and nothing marked TBD, and two big bets each carrying a hypothesis, an hour cost and a kill date.",
+      "kpi": "Validated ideas per pillar. A pillar that cannot produce 20 from the Day 18 bank plus this week's research is a topic, not a pillar.",
+      "watchOut": "Choosing pillars from what you enjoy making rather than what your compounders prove people come for. The second failure is a beautiful 52-row plan that collapses in February - a committed 13 beats an imagined 52, every time.",
+      "days": [
+        {
+          "day": 337,
+          "dow": "Mon",
+          "title": "Re-derive your pillars from the library instead of defending the three you wrote on Day 6",
+          "focus": "Analyze",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "List every video you published this year and sort them into piles by the job the viewer hired them for, ignoring your own topic labels. Do this before you open the Day 6 pillars, so you are describing the channel you actually built rather than the one you announced in week one.",
+              "m": 30
+            },
+            {
+              "t": "Bring in the compounding column from Day 330 and total the after-day-30 views by pile. One pile is carrying the channel. It is frequently not the pile you most enjoy making, and sitting with that for a few minutes is the real work of today.",
+              "m": 20
+            },
+            {
+              "t": "Now open the Day 6 pillars and mark each one earned, drifted, or dead. Say which one is dead out loud and delete it from the ops page today, rather than dragging it into year two out of sentiment for the person who wrote it.",
+              "m": 20
+            },
+            {
+              "t": "Draft three candidate pillars for year two in this exact shape: for [this viewer] who wants [this job], the channel [does this]. Anything you cannot phrase that way is a topic list wearing a pillar's clothes.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Your pillars are not what you declared in week one. They are whatever your compounding videos have quietly proved, and the library will tell you if you sort it by job instead of by topic.",
+          "deliverable": "The full year of videos sorted into job piles with after-day-30 views totalled per pile, one original pillar formally killed, and three candidate pillars written in viewer-job-channel form"
+        },
+        {
+          "day": 338,
+          "dow": "Tue",
+          "title": "Stress-test each candidate pillar for a full year of demand, then package this week's episode",
+          "focus": "Research",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Run the Day 15 autocomplete sweep and the Day 16 outlier hunt again for each candidate pillar, this time with a year of taste behind you: log ten fresh validated ideas per pillar with the demand evidence beside each. Add what is still unused in the Day 18 idea bank and count. Any pillar under 20 ideas does not survive today.",
+              "m": 40
+            },
+            {
+              "t": "Check ceiling as well as demand. For each pillar find three channels bigger than yours serving it, and note whether their format is one you could run weekly for a year with the setup you own and the hours you have. A pillar you can only serve with a crew is not a pillar for year two, however much you admire it.",
+              "m": 20
+            },
+            {
+              "t": "Package and script this week's episode: the strongest single idea from the pillar you intend to double, made to the standard you hold now rather than the one you had in March. Use the Day 191 script skeleton and the Day 22 title formulas.",
+              "m": 35
+            }
+          ],
+          "platform": [],
+          "lever": "A pillar has to survive two tests, not one: enough demand to fill a year, and a format you can actually run weekly with the gear and hours you have.",
+          "deliverable": "Thirty freshly validated ideas split across three pillars with demand evidence, a ceiling check on each, and this week's episode packaged and scripted"
+        },
+        {
+          "day": 339,
+          "dow": "Wed",
+          "title": "Record the pillar-defining episode and a 45-second commitment you cannot quietly drop",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Record the episode and treat it as the reference example of the pillar you are doubling. The test: if a new viewer watched only this one video, could they describe what your channel does in a sentence.",
+              "m": 55
+            },
+            {
+              "t": "Record a 45-second segment stating in plain language what the channel is about next year - the pillars, and the one thing you are stopping. Saying it on camera is a commitment device. A private plan is a wish, and wishes do not survive a busy February.",
+              "m": 20
+            },
+            {
+              "t": "Shoot the series furniture for the doubled pillar while the lights are already up, using the Day 199 approach: an intro plate, a chapter card and an outro that names the pillar, so every episode next year looks like it belongs to something.",
+              "m": 15
+            },
+            {
+              "t": "Ingest, back up to the second location, and hand off to your editor with notes marking the commitment segment as a separate deliverable for a short.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Say the plan on camera. A commitment made in public to people who will notice is a different object from a plan in a document only you can see.",
+          "deliverable": "The pillar-defining episode recorded, a 45-second on-camera year-two commitment, and a year of series furniture shot in one setup"
+        },
+        {
+          "day": 340,
+          "dow": "Thu",
+          "title": "Write two big bets with a hypothesis, an hour price and a kill date - and formally refuse the third",
+          "focus": "Business",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "List every ambitious thing you deferred this year: the documentary-length video, the second format going weekly, the live event, the collaboration you never asked for, the paid cohort. Write them all down unfiltered, then price each one in real hours using the production numbers from Day 215 rather than optimism.",
+              "m": 25
+            },
+            {
+              "t": "Choose two. For each write four lines: the hypothesis as if this works, X changes; the hour cost; the date it ships; and the kill criterion - the specific number or date at which you stop. Decide the kill criterion now while you are calm, because you will not be able to decide it later while you are invested.",
+              "m": 30
+            },
+            {
+              "t": "Refuse the third in writing. Put it on the ops page under not in year two with the reason beside it. An unrefused idea quietly taxes your attention all year; a written refusal costs nothing and can be reversed deliberately later.",
+              "m": 15
+            },
+            {
+              "t": "Review the editor's cut against the Day 193 checklist and send one consolidated pass of timecoded notes.",
+              "m": 25
+            }
+          ],
+          "platform": [],
+          "lever": "A bet without a kill date is not a bet, it is a hole. Decide the stopping condition while you are calm and detached, because you will be neither when it is time to use it.",
+          "deliverable": "Two big bets written with hypothesis, hour cost, ship date and kill criterion, one ambition formally refused in writing, and the week's cut reviewed"
+        },
+        {
+          "day": 341,
+          "dow": "Fri",
+          "title": "Build a committed 13-week slate instead of an imaginary 52, then schedule",
+          "focus": "Build",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Build the first quarter of year two as 13 rows: date, working title, pillar tag, format, and which job pile from Day 337 it serves. Fill every row from the ideas you validated on Day 338. No blanks, no TBD - a TBD written in December becomes a panic in February and a skipped upload by March.",
+              "m": 35
+            },
+            {
+              "t": "Apply a pillar ratio and write it down: roughly 60 percent of the slate to the pillar that compounds, 30 to the pillar you are growing, 10 to deliberate experiments. Move rows until the slate matches, then put the ratio on the ops page as a rule rather than a preference you can talk yourself out of.",
+              "m": 20
+            },
+            {
+              "t": "Place the two big bets on that same calendar with their production weeks blocked around them, and mark which normal episodes get displaced. A bet always displaces something; pretending otherwise is precisely how bets get abandoned in week three.",
+              "m": 20
+            },
+            {
+              "t": "Produce the thumbnail, write metadata, and schedule this week's episode.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Plan one quarter in full rather than a year in outline. Thirteen filled rows you will actually shoot beat fifty-two aspirational ones you will renegotiate every Sunday.",
+          "deliverable": "A 13-week slate with every row filled and pillar-tagged, a written pillar ratio, the two bets calendared with their displaced episodes marked, and this week's video scheduled"
+        },
+        {
+          "day": 342,
+          "dow": "Sat",
+          "title": "Publish, then ask the audience a forced choice about the pillars rather than an open question",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the launch checklist, then post the 45-second commitment segment as a short and as a community post so the plan is visible to people who will not watch a full video this week.",
+              "m": 30
+            },
+            {
+              "t": "Ask a forced choice, not an open question: give the three pillars as three options and ask which one they would genuinely watch every week. What should I make next produces noise and flattery; a forced choice produces a ranking you can act on.",
+              "m": 25
+            },
+            {
+              "t": "Send the list the year-two note - what the channel is becoming, what is stopping, and the same forced-choice question. The list is your most invested audience and their ranking usually carries more signal than the tab's.",
+              "m": 20
+            },
+            {
+              "t": "Reply for the first two hours and watch for the pillar people keep naming that you did not offer. One mention is noise. Five is a pillar you missed, and it is cheaper to hear it now than in March.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the pillar-defining episode and run the launch checklist"
+            },
+            {
+              "p": "Community",
+              "a": "Post the three pillars as a forced-choice poll asking which they would watch weekly"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Send the year-two note with what is starting, what is stopping, and the same forced choice"
+            }
+          ],
+          "lever": "Never ask an audience what you should make. Give them a forced choice between things you would actually build, and you get a ranking instead of a wishlist.",
+          "deliverable": "The episode live, the commitment segment posted as a short, and a forced-choice pillar ranking collected from both the community tab and the list"
+        },
+        {
+          "day": 343,
+          "dow": "Sun",
+          "title": "Light day: reconcile the vote against the data, then lock the slate and stop editing it",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Put the forced-choice results beside the compounding totals from Day 337. Where the vote and the data agree, the slate is safe. Where they disagree, trust the data: people vote for what they admire and watch what they need, and the gap between those two is where channels get lost.",
+              "m": 15
+            },
+            {
+              "t": "Lock the 13-week slate and stop editing it. Write the change rule beside it: rows may be reordered freely, a row may only be replaced by an already-validated idea, and never on the day it is due.",
+              "m": 10
+            },
+            {
+              "t": "Write the three pillars and the ratio onto the one-page brand sheet from Day 259, including the line about what this channel now refuses to make. The refusal is the part that makes the pillars real.",
+              "m": 8
+            },
+            {
+              "t": "Book next week's blocks. Week 50 hands the running of this slate to other people, which is the only reason 13 committed weeks will survive contact with your job.",
+              "m": 7
+            }
+          ],
+          "platform": [],
+          "lever": "When the audience vote and your own data disagree, follow the data. People vote for what they admire and watch what they actually need.",
+          "deliverable": "A locked 13-week slate with a written change rule, and the pillars, ratio and refusal added to the Day 259 brand sheet"
+        }
+      ]
+    },
+    {
+      "week": 50,
+      "phase": "Monetize",
+      "theme": "Systems handoff: SOPs, hiring, and buying back your time",
+      "goal": "Convert what currently only exists in your head into documents somebody else can run, then actually hand two jobs away and price the hours you buy back in money rather than in relief.",
+      "milestone": "Two written SOPs that a person outside your channel completed without asking you a single question, one new candidate on a paid trial against a written scorecard, and a one-page ownership map naming who does what and exactly where your approval gates sit.",
+      "kpi": "Hours you personally spent on this week's video against the Day 190 pipeline map and the Day 210 count, divided into the money you paid out - your real cost per hour bought back.",
+      "watchOut": "Writing SOPs nobody reads because they describe intentions rather than keystrokes. The other failure is delegating the taste: hand over the mechanical work and keep the judgement, or the channel stops sounding like you and the audience notices well before you do.",
+      "days": [
+        {
+          "day": 344,
+          "dow": "Mon",
+          "title": "Time audit v2: price your hour honestly, then pick the two jobs that leave your hands",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Track your last full production cycle against the Day 190 pipeline map: real minutes on research, packaging, scripting, filming, editing, thumbnail, metadata, publishing and community. Compare against the Day 204 audit and the hours you recovered on Day 210, and note where the savings actually landed - and where they quietly refilled with something else.",
+              "m": 30
+            },
+            {
+              "t": "Price your hour with arithmetic rather than ego. Total what the channel earned in the last 90 days across the three streams you chose on Day 278, divide by the hours you put in, and write the number down. It is probably uncomfortable. It is also the only honest basis for deciding what you can pay somebody else.",
+              "m": 20
+            },
+            {
+              "t": "Rank every job on two axes: hours it eats per month, and how much of your specific taste it needs. High hours plus low taste leaves first. The thumbnail concept is taste; producing the file is not. The script voice is taste; the caption pass is not. Be strict about which side each job sits on.",
+              "m": 20
+            },
+            {
+              "t": "Pick exactly two jobs to hand off this quarter and name them in writing. Two is the number a person with a day job can actually train. Three is how you end up doing all three yourself in January while apologising to people.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Delegate high-hour, low-taste work first. The test is not whether you could do it better - you probably could - but whether doing it better changes what the viewer experiences.",
+          "deliverable": "A refreshed time audit against Day 190 and Day 210, an honest hourly figure for your own time, and two named jobs committed to handoff this quarter"
+        },
+        {
+          "day": 345,
+          "dow": "Tue",
+          "title": "Write the first SOP in keystrokes rather than intentions, then hand it to a stranger and shut up",
+          "focus": "Build",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Write SOP one for the higher-frequency of the two jobs in this exact shape: the trigger that starts it, the inputs and where they live, numbered steps naming the actual clicks and file names, the definition of done, and the three failures you already know it produces. Screenshot every step that involves finding a menu.",
+              "m": 35
+            },
+            {
+              "t": "Run the stranger test: give it to somebody who does not make videos and watch them attempt it without answering a single question. Every question they ask is a missing step, and you write the step in rather than answering out loud. This is the same unflattering test you ran on the ops page on Day 196, and it works for the same reason.",
+              "m": 25
+            },
+            {
+              "t": "Package and script this week's episode inside the Day 191 skeleton, timing yourself as you go, because from next month somebody else may be preparing parts of this stage and you will need the real numbers to brief them.",
+              "m": 35
+            }
+          ],
+          "platform": [],
+          "lever": "An SOP is finished when a stranger completes it without asking you anything. Until then you have written a reminder for yourself and called it a system.",
+          "deliverable": "SOP one written in keystrokes with screenshots, corrected by a live stranger test, and this week's episode packaged and scripted with real stage timings"
+        },
+        {
+          "day": 346,
+          "dow": "Wed",
+          "title": "Record the episode, then screen-record yourself working as the SOP you cannot write down",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Record the episode. Run the Day 12 setup drill and log the time it took, because that number belongs in the SOP as well - a job with no time estimate cannot be scheduled by anybody but you.",
+              "m": 50
+            },
+            {
+              "t": "Screen-record 15 minutes of yourself doing the job you are handing off, narrating why you make each choice rather than only what you click. Some judgement is far faster to demonstrate than to write, and a narrated recording attached to a written SOP is the difference between a document and a trainable job.",
+              "m": 25
+            },
+            {
+              "t": "Write the definition of done for the recording stage itself: what a usable take sounds like, what triggers a re-shoot, and how footage is named and delivered. Attach it to the Day 205 editor brief so both documents live in one place instead of two.",
+              "m": 15
+            },
+            {
+              "t": "Ingest, back up, and hand off to your editor.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Write the steps, record the judgement. Some of what you know is faster to show in fifteen narrated minutes than to write in three pages nobody finishes.",
+          "deliverable": "The episode recorded with a logged setup time, a 15-minute narrated screen recording of the delegated job, and a written definition of done attached to the editor brief"
+        },
+        {
+          "day": 347,
+          "dow": "Thu",
+          "title": "Write the role scorecard and put a real paid trial in front of three people",
+          "focus": "Business",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Write a one-page scorecard for the role: the outcome it owns, the four things it must do well, the turnaround time, the rate, and exactly how you will judge the trial. A job description lists duties; a scorecard names an outcome, and only the second one lets you end it kindly and clearly if it does not work.",
+              "m": 25
+            },
+            {
+              "t": "Source three candidates through the route that actually worked on Day 206 - the communities where people who do this work already gather - and send an identical paid test built from real work you need done rather than a hypothetical. Pay for it. Unpaid tests reliably attract the people with nothing better to do.",
+              "m": 30
+            },
+            {
+              "t": "Write the escalation rule before you need it: what they decide alone, what they ask about, and what only you approve. Ambiguity here is exactly what turns a helpful hire into a second job that also costs money.",
+              "m": 15
+            },
+            {
+              "t": "Review the editor's cut and send one consolidated pass of timecoded notes.",
+              "m": 25
+            }
+          ],
+          "platform": [],
+          "lever": "Hire against an outcome, not a duty list, and always pay for the trial. What you pay for the test is the cheapest information you will buy all quarter.",
+          "deliverable": "A one-page role scorecard, an identical paid test sent to three sourced candidates, and a written escalation rule covering decide, ask and approve"
+        },
+        {
+          "day": 348,
+          "dow": "Fri",
+          "title": "Draw the ownership map with your three approval gates on it, then schedule",
+          "focus": "Build",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Redraw the Day 190 pipeline and write a name against every step: you, your editor, the new hire, or nobody yet. Mark exactly three gates where nothing moves without you - packaging, the final cut, and anything that speaks publicly in your voice. Everything else is designed to move without you, and saying so on paper is what makes it true.",
+              "m": 30
+            },
+            {
+              "t": "Build the shared workspace properly: one folder structure, one project doc per video from the Day 191 template, one status column, and a single weekly handoff time. Two people guessing at each other's status is genuinely worse than doing the job yourself.",
+              "m": 25
+            },
+            {
+              "t": "Write the payment and cadence terms in plain text: rate, invoicing day, turnaround, and what happens when a deadline is missed. Apply the same clarity you demanded from sponsors when you wrote contracts in week 46 - you were right about it then and it works in both directions.",
+              "m": 20
+            },
+            {
+              "t": "Approve the cut, produce the thumbnail, write metadata, and schedule.",
+              "m": 25
+            }
+          ],
+          "platform": [],
+          "lever": "Delegation is not handing over tasks, it is naming the two or three gates you keep and letting everything else move without you. Without written gates you become the bottleneck you hired to remove.",
+          "deliverable": "A one-page ownership map with a name on every pipeline step and three marked approval gates, a shared workspace with a weekly handoff time, and written payment terms"
+        },
+        {
+          "day": 349,
+          "dow": "Sat",
+          "title": "Publish through the new ownership map and deliberately do not touch the job you handed over",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the launch checklist, but stop at your gates. Approve the packaging and the cut, and let the delegated steps happen without your hands on them even when you could do them faster today. Doing it yourself once teaches the other person that you will always do it yourself, and then you will.",
+              "m": 30
+            },
+            {
+              "t": "Cut and post two shorts - or hand the cutting to whoever now owns it and review only the first three seconds of each. Reviewing only the hook is a real reviewing skill, it catches most of what matters, and it costs a tenth of the time.",
+              "m": 25
+            },
+            {
+              "t": "Score the paid tests against the scorecard rather than against your gut, then reply to all three candidates the same day, including a clear no with a reason. That costs five minutes and buys a reputation among freelancers, who talk to each other far more than you would guess.",
+              "m": 25
+            },
+            {
+              "t": "Reply to comments for an hour. This one does not get delegated: the comment section is the promise, and the promise is yours.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish through the ownership map, approving only at your three gates"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post two shorts, reviewing only the first three seconds of each if somebody else cut them"
+            }
+          ],
+          "lever": "The first time you take back a delegated job because you would be faster, you have cancelled the delegation. Let the slower version ship once and it gets fast permanently.",
+          "deliverable": "A video published through the ownership map with no gate-jumping, three paid tests scored against the scorecard, and all three candidates answered the same day"
+        },
+        {
+          "day": 350,
+          "dow": "Sun",
+          "title": "Light day: count the hours bought back, price them, and write the never-delegate list",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Count the hours you personally spent on this video and compare with the Day 190 map and the Day 210 count. Multiply the difference by your hourly figure from Day 344 and set it against what you actually paid out this week. If the trade is negative today, write that down and check again in a month - training costs are front-loaded and the first cycle always looks bad.",
+              "m": 15
+            },
+            {
+              "t": "Write the never-delegate list on the Day 259 brand sheet: your face, your voice on the page, the packaging decision, the final approval, and the comment section. Everything else stays negotiable forever, and writing that down stops you re-arguing it every quarter.",
+              "m": 10
+            },
+            {
+              "t": "Name what the bought-back hours are for, specifically, and book them in the calendar with a title. Unnamed free time gets reabsorbed by admin inside a fortnight and you will swear you never had it.",
+              "m": 8
+            },
+            {
+              "t": "Book next week's blocks. Week 51 is the rest week, and everything you built today is exactly what makes stopping possible without the channel going quiet.",
+              "m": 7
+            }
+          ],
+          "platform": [],
+          "lever": "Judge a handoff on cost per hour bought back, not on how relieved you feel. And book the reclaimed hours with a name on them, or admin will silently take them.",
+          "deliverable": "A costed hours-bought-back calculation, a written never-delegate list on the brand sheet, and the reclaimed hours booked in the calendar with a specific purpose"
+        }
+      ]
+    },
+    {
+      "week": 51,
+      "phase": "Monetize",
+      "theme": "Rest, recover, and burnout-proof the operation",
+      "goal": "Prove the channel can run for a fortnight without your hands on it, then actually stop for long enough to notice what you feel, and build the instrument that warns you before the next wall instead of after it.",
+      "milestone": "Three weeks of content scheduled with the auto-pilot running, one full day where you did not open the analytics at all, and a written burnout instrument naming your own early warning signs and the three levers you pull when they appear.",
+      "kpi": "Consecutive days you did not open the analytics, and whether the hands-off scheduled week performed materially differently from a hands-on one.",
+      "watchOut": "Resting by doing admin. Answering email, tidying folders and reading analytics all feel like rest and none of them are - they are just work you feel less guilty about. The opposite failure is real too: some people stop and find it very hard to start again, which is why the return date gets written down before the break begins.",
+      "days": [
+        {
+          "day": 351,
+          "dow": "Mon",
+          "title": "Count the runway: how many weeks does the channel survive without you touching it",
+          "focus": "Business",
+          "minutes": 80,
+          "tasks": [
+            {
+              "t": "Count what is genuinely publish-ready: banked footage, cuts in progress with your editor, shorts already exported, and community posts written. Write the honest number of weeks the feed survives with you doing nothing. Most people find it is smaller than they assumed and larger than zero.",
+              "m": 25
+            },
+            {
+              "t": "Fill the gap to three weeks on paper: which rows from the Day 341 slate can be produced this week, which compounders can carry a scheduled re-share, and where a genuinely lighter format is honest rather than lazy. Write down which is which so you are not fooling yourself in the last column.",
+              "m": 20
+            },
+            {
+              "t": "Write the away policy in one paragraph: publishing continues, comments get one batched reply session a week, sponsor mail and direct messages get an auto-reply carrying a return date, analytics stay closed, and the membership obligation you calendared on Day 312 either gets delivered on schedule or gets moved with a message sent before the date rather than after it. People paying you monthly are the one audience genuinely entitled to notice you are away. A policy written today survives the guilt you will feel on Thursday; a good intention will not.",
+              "m": 20
+            },
+            {
+              "t": "Put the return date in the calendar as a hard event and tell one person about it. Breaks without an end date turn into quiet quitting, and quiet quitting in week 51 would be a genuinely stupid way to throw away a year of work.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "A break is only restful if the feed is already covered. Count the runway first, then rest - resting on top of an empty schedule is just worrying somewhere else.",
+          "deliverable": "An honest runway count in weeks, a plan filling it to three, a one-paragraph away policy, and a hard return date in the calendar told to one other person"
+        },
+        {
+          "day": 352,
+          "dow": "Tue",
+          "title": "Not the usual one-video Tuesday: film two episodes of your cheapest format back to back",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Pick two rows from the Day 341 slate that share a single setup and use the format with the lowest cost per finished minute. That number is on the Day 215 views-per-production-hour sheet, not in your memory, and your memory is biased toward the format you enjoy.",
+              "m": 15
+            },
+            {
+              "t": "Run the Day 187 prep and the Day 12 setup drill once, then record both episodes back to back with a five-minute reset in between. This mini-batch exists for exactly one reason: it buys you the right to disappear without the channel going silent.",
+              "m": 60
+            },
+            {
+              "t": "Package both while the material is still fresh in your head - titles against the Day 22 formulas, thumbnail concepts in the Day 256 template - so nothing sits waiting on your judgement while you are away.",
+              "m": 15
+            },
+            {
+              "t": "Ingest, back up, and hand both to your editor with delivery dates that land inside the break.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Bank the cheapest format, not the best one, when you are buying time off. The point of these two episodes is not to grow the channel, it is to hold the door open while you are not in the room.",
+          "deliverable": "Two episodes recorded in one setup, both packaged, and both handed to the editor with delivery dates inside the break"
+        },
+        {
+          "day": 353,
+          "dow": "Wed",
+          "title": "Build the auto-pilot: everything that should happen while you are not there",
+          "focus": "Build",
+          "minutes": 75,
+          "tasks": [
+            {
+              "t": "Schedule three weeks of community posts from the Day 225 calendar and write one evergreen newsletter that is genuinely useful rather than an apology for being away. Nobody needs to be told you are resting; they need the thing they originally subscribed for.",
+              "m": 25
+            },
+            {
+              "t": "Set auto-replies with the return date on sponsor mail and direct messages, and route anything genuinely urgent to one inbox you check for ten minutes once a week. Name the single thing worth interrupting you for - a contract ready to sign, and nothing else.",
+              "m": 15
+            },
+            {
+              "t": "Hand your editor and any new hire the fortnight in writing: which videos, which dates, what they decide alone, and who they ask if you are unreachable. This is the Day 348 ownership map doing its first real work, and if it fails here it was never a map.",
+              "m": 20
+            },
+            {
+              "t": "Take the apps off your phone's home screen. Friction is a far more reliable discipline than willpower, and on Thursday you are going to need friction rather than resolve.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "Community",
+              "a": "Schedule three weeks of posts from the Day 225 calendar"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Schedule one evergreen useful issue that does not mention the break"
+            }
+          ],
+          "lever": "Design the away week so the audience notices nothing. An announced absence invites people to check out with you; a full schedule simply carries on.",
+          "deliverable": "Three weeks of scheduled posts, one evergreen newsletter queued, auto-replies with a return date, the fortnight briefed in writing, and the apps off your home screen"
+        },
+        {
+          "day": 354,
+          "dow": "Thu",
+          "title": "The dark day: do not open the analytics, and write down what you go looking for",
+          "focus": "Rest",
+          "minutes": 20,
+          "tasks": [
+            {
+              "t": "Do not open Studio. Not once. Each time you catch yourself reaching for it, write down the exact thing you were about to check and the feeling that sent you there, then close the tab. That list is more honest than anything you could write about yourself on a calm day, and tomorrow you will use it.",
+              "m": 10
+            },
+            {
+              "t": "Do something with your hands that produces no content. Do not film it, do not photograph it, do not think this would make a good short. Converting every experience into material is the specific occupational hazard of this job, and today you are practising not doing it.",
+              "m": 5
+            },
+            {
+              "t": "Write one line tonight: what you noticed when the input stopped. That is the whole task, and it is a real one.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "The withdrawal you feel on a day away from your own numbers is data about your relationship with the channel, and it is only visible when you stop long enough to feel it.",
+          "deliverable": "A full day with the analytics unopened, plus a written list of every impulse-check you caught yourself starting and what was underneath it"
+        },
+        {
+          "day": 355,
+          "dow": "Fri",
+          "title": "Build the burnout instrument from your own year, not from a wellness article",
+          "focus": "Business",
+          "minutes": 65,
+          "tasks": [
+            {
+              "t": "Go back through the year and mark the weeks you dreaded: the week 9 slump, the video that flopped, the week the comparison trap got you, the week you nearly missed the upload. For each one write what was actually true - too many hours, a run of bad numbers, a format you had quietly come to hate, or something outside the channel entirely. Patterns, not vibes.",
+              "m": 25
+            },
+            {
+              "t": "Write your three early warning signs in your own words, taken from what showed up in those weeks before things went wrong. Common shapes: filming feels like a chore two weeks running, you start reading analytics more often than you make things, you stop replying to comments. Yours will be specific to you, and yesterday's impulse list is raw material.",
+              "m": 15
+            },
+            {
+              "t": "Write the three levers you pull when a sign appears, each with a size attached: publish the cheapest format for a fortnight, skip a week using the bank, or hand one more job over. Deciding the levers now means you do not have to make good decisions while depleted, which is exactly when you cannot.",
+              "m": 15
+            },
+            {
+              "t": "Add a standing quarterly appointment called check the instrument, and put the whole page on the Day 196 ops page where you will actually find it rather than in a note you will never open again.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Write your stopping rules while you are well. Depleted people do not make good decisions about rest, which is why the decision has to be made in advance and simply followed.",
+          "deliverable": "A one-page burnout instrument listing your three early warning signs, three sized levers, and a standing quarterly check, filed on the ops page"
+        },
+        {
+          "day": 356,
+          "dow": "Sat",
+          "title": "Publish from the bank on the short checklist and find out which launch rituals were only anxiety",
+          "focus": "Publish",
+          "minutes": 55,
+          "tasks": [
+            {
+              "t": "Publish the banked episode and run only the short version of the launch checklist: metadata, thumbnail, one pinned comment, one satellite post. Then stop. You are testing whether the launch ritual you built over the year has parts that were never doing anything except managing your nerves.",
+              "m": 25
+            },
+            {
+              "t": "Post one short and one community post from the scheduled queue, and write nothing new today. The queue exists so that today can be small.",
+              "m": 10
+            },
+            {
+              "t": "Do one batched 20-minute comment session and then close the tab. Batched replies at a set time is the version of community that survives a decade; refreshing all day is the version that ends careers around month eighteen.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the banked episode using only the short launch checklist"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post one short from the scheduled queue"
+            }
+          ],
+          "lever": "Run a deliberately reduced launch once and compare. Whatever the numbers do not miss was never a growth tactic, it was a ritual you built to feel less nervous.",
+          "deliverable": "An episode published on the short checklist, one queued short and community post out, and a single batched comment session done"
+        },
+        {
+          "day": 357,
+          "dow": "Sun",
+          "title": "Light day: read three numbers, then write the letter to your Day 1 self",
+          "focus": "Rest",
+          "minutes": 30,
+          "tasks": [
+            {
+              "t": "Open the dashboard once, read exactly three numbers - views in the last 28 days, subscribers gained, and the older-than-90-days share from Day 336 - then close it. Compare the hands-off week against a hands-on one. If the difference is small, that fact is worth considerably more to you than the numbers themselves.",
+              "m": 10
+            },
+            {
+              "t": "Write a short honest letter to the person who wrote the promise sentence on Day 4: what you got wrong about the work, what nobody told you, and what you would keep. Do not perform it and do not publish it today. It is the raw material for the year-one video you script next week, and it is only useful if it is true.",
+              "m": 15
+            },
+            {
+              "t": "Book next week's blocks. Week 52 closes year one and it deserves the good hours of your week rather than whatever is left after everything else.",
+              "m": 5
+            }
+          ],
+          "platform": [],
+          "lever": "If a week you barely touched performs about the same as a week you worried through, the worry was never the input. That is the most useful thing rest teaches you.",
+          "deliverable": "A three-number read comparing the hands-off week to a normal one, and an unpublished honest letter to your Day 4 self"
+        }
+      ]
+    },
+    {
+      "week": 52,
+      "phase": "Monetize",
+      "theme": "Annual review and the Year Two roadmap",
+      "goal": "Close year one on the record: one scoreboard covering every video, every stream and every hour, a year-one video that shows the real numbers including the bad ones, and a year-two roadmap specific enough that somebody else could run it.",
+      "milestone": "The year-one video is published with real figures on screen, the full-year money and hours audit is written, and the year-two operating document exists as one page naming the promise, the pillars, the bets, the money plan, the team and the single number you steer by.",
+      "kpi": "Every headline number for the year read against the Day 42 baseline and the Day 91, Day 182 and Day 273 quarterly reviews, plus return per hour by income stream.",
+      "watchOut": "Writing a review that flatters you. The numbers you skip are the ones you most need to see, and the failures you leave out of the video are the parts other people would actually learn from. The second trap is finishing the roadmap and never opening it again - a plan with no dated first actions is a mood board.",
+      "days": [
+        {
+          "day": 358,
+          "dow": "Mon",
+          "title": "Build the annual scoreboard: every video of the year in one sheet, the last rows typed by hand",
+          "focus": "Analyze",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Extend the Day 211 library sheet to cover the full year, one row per video: publish date, format, pillar, length, views, CTR, average view duration, subscribers gained, the after-day-30 share from Day 330, and production hours. Type the last stretch by hand rather than importing it. The typing is what makes you actually see it.",
+              "m": 35
+            },
+            {
+              "t": "Add a channel block at the top: videos shipped, total views, subscribers gained, watch time, and total production hours for the year. Put the Day 42 baseline beside it in the same units. The gap between those two columns is the year, stated without adjectives.",
+              "m": 25
+            },
+            {
+              "t": "Sort by views, then sort by after-day-30 share, and read both lists. Mark every video that sits high on one and low on the other. Those disagreements are the most useful thing in the sheet, because they separate the videos that made a good week from the videos that are still working.",
+              "m": 20
+            },
+            {
+              "t": "Write the three sentences that are true and unflattering. You will use them on camera on Wednesday, and they are the reason anybody outside your subscriber count will watch this video at all.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Read the year twice - once ranked by views and once by what each video still earns. The videos that appear on only one list are where the lesson is hiding.",
+          "deliverable": "A full-year scoreboard with one row per video, a channel block set against the Day 42 baseline, and three unflattering true sentences written down"
+        },
+        {
+          "day": 359,
+          "dow": "Tue",
+          "title": "Package and script the year-one video around the numbers you would rather not show",
+          "focus": "Script",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Package it as a video for somebody in their first month, not as a lap of honour. The title should promise what a stranger learns, not what you achieved. Write 15 titles against the Day 22 formulas and keep the one that would still work if your subscriber count were zero. Build the thumbnail in the Day 256 template with one real number on it.",
+              "m": 30
+            },
+            {
+              "t": "Script it in the Day 191 skeleton across four beats: what you expected, what actually happened with the figures on screen, the three things that made the real difference, and the one thing you would do differently on day one. Pull the honest lines out of the letter you wrote on Day 357 rather than writing new polished ones.",
+              "m": 40
+            },
+            {
+              "t": "Build the on-screen number cards from the scoreboard: the growth curve, the total hours, and the flop. Showing the flop is not humility theatre - it is the thing that makes every other number in the video believable.",
+              "m": 15
+            },
+            {
+              "t": "Write the specific thank-you list: the commenters who kept turning up, the collaborator from week 21, your editor. Names, not a category. A category thanks nobody.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Package the annual video for a stranger in month one, not for your existing subscribers. Milestone videos that only make sense to people who already watch you are the ones that go nowhere.",
+          "deliverable": "The year-one video packaged with a stranger-proof title and a number on the thumbnail, scripted across four beats, with number cards built and a named thank-you list"
+        },
+        {
+          "day": 360,
+          "dow": "Wed",
+          "title": "Record the year-one video and shoot the failure segment first, while you still have the nerve",
+          "focus": "Record",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Record the failure beat first: the video that flopped, the month the numbers went sideways, the format you had to abandon. It is the beat people quietly skip and re-record into something softer, and it is the only part of this video nobody else could make.",
+              "m": 45
+            },
+            {
+              "t": "Record the numbers segment reading real figures straight off the scoreboard rather than approximating from memory, and frame them as one channel's evidence rather than a rule. What happened to you is directional information for the viewer, not a law of the platform, and saying so is what separates you from every other annual recap.",
+              "m": 20
+            },
+            {
+              "t": "Record the closing 60 seconds naming what year two is: the pillars from Day 343 and the two bets from Day 340. The video should end forward rather than backward, and now the commitment is public as well as written.",
+              "m": 20
+            },
+            {
+              "t": "Ingest, back up, and hand off with a note that this cut wants a slower pace than your usual - it is the one video this year that should breathe.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Record the failure segment first. Left until last it gets softened, shortened, or dropped entirely, and it is the part that earns the trust the rest of the video spends.",
+          "deliverable": "The year-one video recorded with the failure beat intact, real figures read off the scoreboard, and a forward-facing close naming the pillars and bets"
+        },
+        {
+          "day": 361,
+          "dow": "Thu",
+          "title": "The money and hours audit: what each stream actually returned per hour of your life",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Total the full year of income by stream against the three you chose on Day 278, including the sponsorship work from week 41, affiliates from week 42, the product from week 43 and anything from weeks 45 and 47. Use banked money only - not invoiced, not promised, not verbally agreed.",
+              "m": 25
+            },
+            {
+              "t": "Total the costs honestly: gear, software subscriptions, your editor, the new hire from Day 347, and everything you bought for one video and never touched again. Subtract. Look at the number for a minute without narrating it into a story about yourself.",
+              "m": 20
+            },
+            {
+              "t": "Extend the Day 327 revenue sheet from one quarter to the full year and compute return per hour by stream using the hours column from Day 358. The annual ranking will not match how much attention each stream consumed, and it will not always match the quarterly ranking either. That mismatch is the single clearest instruction you have for year two.",
+              "m": 25
+            },
+            {
+              "t": "Review the editor's cut against the Day 193 checklist and send one consolidated pass of timecoded notes.",
+              "m": 20
+            }
+          ],
+          "platform": [],
+          "lever": "Rank income streams by return per hour, not by total. The stream that ate the most attention is rarely the one that paid best, and you cannot see that without both columns.",
+          "deliverable": "A full-year income and cost audit using banked figures only, and every stream ranked by return per hour of your own time"
+        },
+        {
+          "day": 362,
+          "dow": "Fri",
+          "title": "Read the four quarters side by side, name the inflection point, then finish and schedule",
+          "focus": "Package",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Open the Day 91, Day 182 and Day 273 reviews and read them in sequence with today's numbers at the end. Name the actual inflection point - the specific week the channel changed - and write down what caused it. Most people find it was a format decision or a packaging change rather than working harder, and that is worth knowing before you plan year two.",
+              "m": 30
+            },
+            {
+              "t": "Write the keep, kill and double list for the whole year in the same shape as the Day 85 and Day 176 reviews, but with twelve months of evidence behind it. Three items per column, no more. A list of nine decisions gets executed; a list of thirty gets admired.",
+              "m": 20
+            },
+            {
+              "t": "Approve the final cut, produce the thumbnail, and write metadata with the headline figures in the description so the video is findable by people searching for what a first year actually looks like. Schedule for tomorrow.",
+              "m": 30
+            },
+            {
+              "t": "Prepare the numbers post: the same headline figures formatted natively for your two satellites. Annual transparency numbers travel further off YouTube than on it, and the post is often what brings the new viewer to the video.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Read all four quarterly reviews in one sitting. The inflection point is invisible quarter by quarter and obvious when you see the whole year at once.",
+          "deliverable": "The named inflection point with its cause written down, a three-by-three keep-kill-double list for the year, the video scheduled, and the satellite numbers post drafted"
+        },
+        {
+          "day": 363,
+          "dow": "Sat",
+          "title": "Publish the year-one video, post the real numbers, and thank people by name",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the full launch checklist from Day 195 - the full one, not the reduced version you tested on Day 356. This is the video where the whole ritual earns its place.",
+              "m": 25
+            },
+            {
+              "t": "Post the numbers natively to your two satellites: the growth curve as an image, the three lessons as text, and the flop named out loud in the first line. Transparency posts travel; vague celebration posts sit still.",
+              "m": 25
+            },
+            {
+              "t": "Send the list the long version with the figures and the thank-you list from Day 359, and ask exactly one question: what do you want more of next year. It is the last ask of year one and it feeds directly into the Day 341 slate.",
+              "m": 20
+            },
+            {
+              "t": "Reply to comments for two hours. Today the comment section is the point rather than a task on a list. Where you can find them, thank the people who have been there since the early videos by name.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the year-one video on the full launch checklist and reply for two hours"
+            },
+            {
+              "p": "X",
+              "a": "Post the growth curve, the three lessons, and the flop named in the first line"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Send the long version with the figures, the named thank-you list, and one question about next year"
+            }
+          ],
+          "lever": "Name the failure in the first line of the transparency post. It is the line that makes people read the rest, and it is the only part a competitor would never write.",
+          "deliverable": "The year-one video live with two hours of replies, native numbers posts on both satellites, and the list emailed with a single forward-looking question"
+        },
+        {
+          "day": 364,
+          "dow": "Sun",
+          "title": "Light day: read the launch quietly, then measure yourself against the person on Day 1",
+          "focus": "Rest",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read the first-24-hours numbers on the year-one video once, note them in the dashboard, and close it. Annual videos usually behave differently from your normal ones, so do not draw any conclusion about your format from today's figures either way.",
+              "m": 12
+            },
+            {
+              "t": "Re-read the twenty candidate lanes you dumped on Day 1 and the single viewer you defined on Day 3, then write two paragraphs comparing that person to you now. Be specific about skills rather than feelings: name what you can do in 20 minutes today that took you three hours in February.",
+              "m": 18
+            },
+            {
+              "t": "Clear the decks for tomorrow. Put the annual scoreboard, the pillar page and the money audit in one folder, close everything else, and block two clear hours. Tomorrow is the last day of year one and it is the one day this year that deserves an unhurried desk.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Measure the year in capabilities, not in feelings. What used to take three hours and now takes twenty minutes is the most reliable evidence of progress you own.",
+          "deliverable": "A logged 24-hour read on the annual video, two written paragraphs comparing your Day 1 skills to today's, and one folder holding everything tomorrow needs"
+        },
+        {
+          "day": 365,
+          "dow": "Mon",
+          "title": "Day 365: close year one on the record, then write the year-two operating document and rewrite the promise from Day 4",
+          "focus": "Business",
+          "minutes": 120,
+          "tasks": [
+            {
+              "t": "Write the year-one closing record on one page from the three documents in yesterday's folder: what shipped, what it earned, what it cost in hours, the inflection point from Day 362, and the keep-kill-double list. One page. If it will not fit on one page you are still narrating rather than deciding.",
+              "m": 25
+            },
+            {
+              "t": "Write the year-two operating document as six blocks and nothing else: the promise, the three pillars and their ratio from Day 343, the two bets with their kill dates from Day 340, the money plan with a target and the streams ranked by return per hour from Day 361, the team and ownership map from Day 348, and the operating week you can genuinely sustain alongside the rest of your life.",
+              "m": 35
+            },
+            {
+              "t": "Choose the single number you steer by next year and write it at the top of that page. One number, with the reason you chose it and what you will do differently because of it. Total views is almost never the right answer at this stage; returning viewers, the older-than-90-days share, or income per production hour usually are.",
+              "m": 15
+            },
+            {
+              "t": "Rewrite the promise sentence you wrote on Day 4 with a year of evidence behind it, and put the old and new versions side by side on the Day 259 brand sheet. Watching that one sentence change is the most accurate measure of the year that exists. If it has not changed at all, ask honestly whether you learned anything or simply got busier.",
+              "m": 20
+            },
+            {
+              "t": "Date the first three actions of year two and put them in the calendar before you close the laptop: the first row of the Day 341 slate, the production week for bet one, and the first quarterly check of the Day 355 instrument. A roadmap without dated first actions is a mood board, and you did not spend a year to finish on a mood board.",
+              "m": 15
+            },
+            {
+              "t": "Then stop properly. Publish nothing else, plan nothing further, and read the letter from Day 357 one more time now that you know how the year ended. You shipped roughly a video a week for a year while holding the rest of a life together, which is a thing almost nobody who starts actually does. Year two is easier than this one was - not because the work gets simpler, but because you are no longer learning all of it from zero.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "A year of work becomes an asset only once it is written down as decisions somebody could act on - including you, in February, when you no longer remember why you chose any of it.",
+          "deliverable": "A one-page year-one closing record and a six-block year-two operating document with a single steering number, the rewritten promise sentence beside the original from Day 4, and the first three actions of year two dated in the calendar"
+        }
+      ]
+    }
+  ]
+}

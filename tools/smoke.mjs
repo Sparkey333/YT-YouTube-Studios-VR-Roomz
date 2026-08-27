@@ -83,6 +83,19 @@ async function walk(baseUrl, label) {
     if (!hits) errors.push('[http] palette search returned nothing for "thumbnail"')
     await page.keyboard.press('Escape')
 
+    // plan day 1 is a Monday; the rendered calendar date must agree with each
+    // day's weekday label or the day view contradicts itself
+    const dowBad = await page.evaluate(() => {
+      const out = []
+      for (const d of window.YTS.DAYS) {
+        const dateIso = window.YTS.addDays(window.YTS.S.startDate, d.day - 1)
+        const real = new Date(dateIso + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short' })
+        if (real !== d.dow) out.push(`day ${d.day}: plan ${d.dow} vs date ${real}`)
+      }
+      return out.slice(0, 5)
+    })
+    dowBad.forEach((m) => errors.push('[data] weekday/date mismatch - ' + m))
+
     const idx = await page.evaluate(() => {
       const D = window.YTS.D
       return {

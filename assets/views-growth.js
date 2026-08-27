@@ -273,7 +273,7 @@ A.views['distribute'] = function (params) {
   }
   else if (tab === 'platforms') {
     body = '<div class="grid g2">' + (X.platforms || []).map(function (p) {
-      return '<a class="concept" href="#/distribute/' + esc(p.id) + '" style="text-decoration:none;display:block">' +
+      return '<a class="concept" href="#/distribute/' + esc(p.id) + '" style="display:block">' +
         '<div class="top"><div class="row" style="margin-bottom:8px">' +
           '<span class="pill ' + ({ Home: 'vio', Satellite: 'cy', Owned: 'gr', Optional: '' }[p.role] || '') + '">' + esc(p.role) + '</span>' +
           '<span class="pill ' + ({ High: 'gr', Medium: 'am', Low: 'red' }[p.payoff] || '') + '">' + esc(p.payoff) + ' payoff</span>' +
@@ -466,7 +466,8 @@ A.views['settings'] = function () {
       card('Start date',
         '<p class="mut tiny" style="margin-bottom:10px">Day 1 of the plan. Changing this only shifts which day the app calls "today" - your ticks stay attached to their day numbers.</p>' +
         '<label class="fld"><span>Day 1</span><input class="in" type="date" value="' + esc(S.startDate) + '" data-change="setStart"></label>' +
-        '<p class="tiny dim" style="margin-top:8px">Today is day ' + A.currentDayNumber() + ' of ' + (A.DAYS.length || 365) + '.</p>') +
+        '<p class="tiny dim" style="margin-top:8px">Day 1 is always a Monday, so whatever you pick snaps back to that week\'s Monday. ' +
+        'Today is day ' + A.currentDayNumber() + ' of ' + (A.DAYS.length || 365) + '.</p>') +
       card('Appearance',
         '<div class="seg">' + ['auto', 'dark', 'light'].map(function (t) {
           return '<button class="' + (S.theme === t ? 'on' : '') + '" data-act="setTheme" data-t="' + t + '">' + t + '</button>';
@@ -497,7 +498,7 @@ A.views['settings'] = function () {
         '<button class="btn sm ghost" data-act="print">Print this page</button></div>') +
     '</div></div>';
 };
-A.act.setStart = function (el) { if (el.value) { S.startDate = el.value; A.save(true); A.rerender(); } };
+A.act.setStart = function (el) { if (el.value) { S.startDate = A.mondayOf(el.value); A.save(true); A.rerender(); } };
 A.act.setTheme = function (el) {
   S.theme = el.getAttribute('data-t'); A.save(true);
   var t = S.theme;

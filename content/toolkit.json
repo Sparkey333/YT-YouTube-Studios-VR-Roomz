@@ -1,0 +1,673 @@
+{
+  "intro": "Gear does not make videos. Gear removes one specific obstacle at a time, and if you cannot name the obstacle, the purchase is entertainment. This module gives you four budget tiers, the software that actually gets used, the room fixes that beat any microphone upgrade, a file system that survives a dead drive, and an honest map of where AI saves you real minutes. Read the buying laws first, then find the tier that matches the number of videos you have actually published, not the channel you picture in your head. If you have 30 minutes right now, skip to Room and do the clap test - it is the highest-value unpaid upgrade on this page.",
+  "buyingLaws": [
+    "Buy audio before camera. Viewers scroll past a soft image and quit over echo, hiss and volume that jumps between shots. Until your sound is clean, a better sensor buys you nothing.",
+    "Fix the room before you fix the mic. A 20 dollar microphone in a rug-and-curtains room beats a 300 dollar microphone in an empty box. Hang two moving blankets, then decide whether you still have a mic problem.",
+    "Buy the thing that removes your current bottleneck. Write the bottleneck as a sentence before you open a shop: 'my footage is unusable after 4pm because the window dies' points at one light, not a new body.",
+    "Never buy for a channel you do not have yet. If your last video took 11 hours and got 40 views, the constraint is reps and packaging, not resolution. Spend the money after the tenth published video, not before the first.",
+    "One upgrade per video cycle, then judge it. Change one variable, publish, and watch whether **average view duration** moves. Change three things at once and you will never know which one worked, so you will keep buying.",
+    "Rent, borrow or buy used for anything you will touch fewer than ten times. Cameras and lenses hold value; cables, cards, arms and stands do not, so buy those new and boring.",
+    "Every purchase must survive the time test: does it cut minutes out of every future shoot, or does it add a step? A light you have to rebuild for 15 minutes each session will quietly stop being used."
+  ],
+  "tiers": [
+    {
+      "tier": "Tier 0 - Phone first",
+      "budget": "0 - 75 USD",
+      "whoFor": "You have published fewer than 10 videos. Your only real job right now is finishing and shipping so you learn what your channel actually is. Everything here is either free or costs less than one takeaway meal, and every item is something you keep using at Tier 2.",
+      "items": [
+        {
+          "cat": "Camera",
+          "pick": "The rear camera on the phone you already own, locked to 1080p at 30fps",
+          "why": "The rear camera is two to four times better than the selfie camera. Lock the resolution and frame rate in settings so every clip cuts together, and turn the exposure lock on so the image stops pulsing when you move your hands.",
+          "budgetAlt": "Any phone from the last five years. If you must use the selfie camera to frame yourself, prop a mirror behind the phone instead of switching cameras."
+        },
+        {
+          "cat": "Audio",
+          "pick": "A wired lavalier microphone that plugs straight into your phone, clipped one hand's width below your chin",
+          "why": "Getting the mic 20 cm from your mouth instead of 100 cm cuts room echo more than any treatment does. Wired means no batteries, no pairing, no dropouts, and nothing to charge on shoot day.",
+          "budgetAlt": "Wired earbuds with an inline mic, tucked inside your collar. Or the phone at arm's length in a room with a bed, a rug and curtains in it."
+        },
+        {
+          "cat": "Light",
+          "pick": "A window at 45 degrees to your face, filmed in the 2 hours after sunrise or before sunset",
+          "why": "A large soft source close to you is exactly what a 400 dollar softbox is trying to imitate. Face into the window, never with it behind you, and hang a white bedsheet over it if the sun is direct.",
+          "budgetAlt": "A desk lamp with a daylight bulb bounced off a white wall or ceiling, never pointed straight at your face."
+        },
+        {
+          "cat": "Support",
+          "pick": "A stack of books with the phone wedged against a wall, marked with tape on the floor and the desk",
+          "why": "Handheld footage reads as amateur in the first 3 seconds. The tape marks matter more than the stand: they let you rebuild the identical framing in 60 seconds next week, which is what makes a series look like a series.",
+          "budgetAlt": "Gaffer tape the phone to the back of a chair, or a 10 dollar flexible tripod that grips the edge of a shelf."
+        },
+        {
+          "cat": "Compute",
+          "pick": "The laptop or phone you already own, plus one free editor you commit to for 20 videos",
+          "why": "Editor-hopping is a procrastination habit that costs you 3 to 5 hours per switch in relearning. Pick one, learn its 8 keyboard shortcuts, and do not look at another for six months.",
+          "budgetAlt": "Edit on the phone itself. A 10 minute talking-head cut is completely achievable on a phone editor and forces you to keep the edit simple."
+        },
+        {
+          "cat": "Storage",
+          "pick": "One 1 TB external drive plus a free cloud tier for finished exports only",
+          "why": "Phone storage fills up and then you start deleting source footage, which is the one thing you can never recreate. Offload the card the same evening you shoot, before you sleep.",
+          "budgetAlt": "A 128 GB memory card treated as a shoot-and-offload shuttle, never as an archive. Cards fail without warning."
+        },
+        {
+          "cat": "Immersive",
+          "pick": "No 360 gear yet - shoot one locked-off wide establishing shot of your space at the top of every video",
+          "why": "The sense of place that makes a studio channel feel immersive comes from a repeated establishing shot and consistent framing, not from a spherical camera. Build the habit now so the room is already camera-ready when you do buy one.",
+          "budgetAlt": "A slow handheld orbit of the room, stabilised in the edit, used once per video for 3 seconds."
+        }
+      ],
+      "upgradeWhen": "You have published 10 videos, you can name the single complaint that keeps appearing (echo, dim, shaky, quiet), and you have edited enough to know which part of the process you hate. Buy against that sentence, not against a review video."
+    },
+    {
+      "tier": "Tier 1 - First real kit",
+      "budget": "300 - 700 USD",
+      "whoFor": "You have shipped 10 to 30 videos, you have a repeatable format, and something specific is now capping the quality. You still have a day job, so every item here is chosen to cut minutes off the shoot, not just add pixels.",
+      "items": [
+        {
+          "cat": "Audio",
+          "pick": "A USB cardioid microphone on a desk boom arm, positioned a fist's width from your mouth and slightly off-axis",
+          "why": "Buy audio first even here. A boom arm gets the mic close and out of frame without you thinking about it, and off-axis placement kills the plosives that make a voice sound amateur. Cardioid rejects the wall behind the mic.",
+          "budgetAlt": "A wired lavalier into a small handheld recorder in your pocket, which also frees you to stand and move."
+        },
+        {
+          "cat": "Camera",
+          "pick": "A used mirrorless or entry-level interchangeable-lens body with a fully articulating screen and unlimited or long record times",
+          "why": "The articulating screen is the feature you use every single shoot: you cannot check focus and framing alone without it. Buy used from a shop with a returns window and spend the saving on light.",
+          "budgetAlt": "Keep the phone and put the entire budget into microphone, light and tripod. This is a genuinely better outcome for a talking-head channel."
+        },
+        {
+          "cat": "Light",
+          "pick": "One bi-colour LED panel with a large softbox or diffusion dome as your key, 45 degrees off your nose and just above eye line",
+          "why": "One controllable key light makes 9pm footage match 9am footage, which is what actually lets someone with a day job film on a Tuesday night. Large and close equals soft; small and far equals harsh.",
+          "budgetAlt": "A clamp light with a high-wattage daylight bulb fired into a 1 metre white foam board. Roughly 15 dollars, genuinely soft."
+        },
+        {
+          "cat": "Support",
+          "pick": "An aluminium tripod rated to at least twice your camera's weight, plus one light stand with a sandbag",
+          "why": "Underrated tripods drift and sag mid-take and you will not notice until the edit. The sandbag is not optional once a light is above head height near a cable.",
+          "budgetAlt": "A used photo tripod plus a cheap ball head. Fluid heads only matter once you actually pan, which most desk channels never do."
+        },
+        {
+          "cat": "Compute",
+          "pick": "The computer you already own, editing 1080p proxies instead of native 4K",
+          "why": "Proxy workflows turn an unusable laptop into a usable one for free and are built into every major editor. Learn proxies before you conclude you need a new machine - it saves you 800 dollars for about 20 minutes of setup.",
+          "budgetAlt": "Record in 1080p rather than 4K. Unless you crop or reframe heavily, nobody watching on a phone will tell."
+        },
+        {
+          "cat": "Storage",
+          "pick": "Two portable SSDs or hard drives: one working drive, one backup drive that lives in a different room",
+          "why": "Two drives is the cheapest insurance in this entire guide. Different room means a spilled drink, a dropped bag or a burst pipe cannot take both.",
+          "budgetAlt": "One external drive plus a cloud sync folder for project files and finished exports, accepting that raw footage is not covered."
+        },
+        {
+          "cat": "Immersive",
+          "pick": "A consumer 360 action camera on a thin monopod, used for one establishing or transition shot per video",
+          "why": "Used sparingly it gives you reframeable footage: shoot once, pull two or three virtual camera angles out of it in the edit. That is a real time saver for a solo shooter with no second camera.",
+          "budgetAlt": "Borrow or rent one for a single weekend and bank six months of establishing shots in one afternoon."
+        }
+      ],
+      "upgradeWhen": "Your bottleneck has moved from quality to time: the shoot is fine but the edit takes 8 hours, or you are turning down a collaboration because you only have one camera. Upgrade the step that eats the most hours per video."
+    },
+    {
+      "tier": "Tier 2 - Comfortable creator",
+      "budget": "1,200 - 2,500 USD",
+      "whoFor": "You have shipped 40 or more videos, the channel is earning something or is about to, and the format is stable enough that a permanent set makes sense. You are now buying speed and consistency, not novelty.",
+      "items": [
+        {
+          "cat": "Camera",
+          "pick": "A current-generation mirrorless body with dependable subject-tracking autofocus and 10-bit recording, plus one fast prime around 24mm or 35mm equivalent",
+          "why": "Reliable autofocus is what lets you shoot alone without checking every take. 10-bit gives you room to fix a colour mistake in the grade instead of reshooting a whole evening.",
+          "budgetAlt": "Last generation's body of the same line. Autofocus is the only spec that meaningfully improved for a solo talking-head shooter."
+        },
+        {
+          "cat": "Audio",
+          "pick": "A shotgun or hypercardioid microphone boomed overhead just outside frame, pointed down at your mouth, into a small field recorder",
+          "why": "Overhead boom is the cleanest-sounding option for on-camera work and puts nothing on your shirt, so wardrobe stops mattering. Recording to a separate device means a camera crash never costs you the audio.",
+          "budgetAlt": "Keep the desk USB mic and spend the difference on acoustic panels. In a bad room the shotgun will sound worse, not better."
+        },
+        {
+          "cat": "Light",
+          "pick": "A three-point set: large soft key, weak fill or bounce board opposite, and a rim light behind you separating your head from the background",
+          "why": "The rim light is the single change that makes footage read as produced rather than recorded. Keep the fill weak - around one third the key - or you flatten the face into a passport photo.",
+          "budgetAlt": "Two lights and a white foam board as the fill. The board costs 5 dollars and never needs power."
+        },
+        {
+          "cat": "Support",
+          "pick": "A video tripod with a genuine fluid head, plus a boom arm stand and floor marks taped for every camera and light position",
+          "why": "Marked positions turn a 40 minute set rebuild into a 5 minute one, which is the difference between filming on a weeknight and not filming at all.",
+          "budgetAlt": "Keep the photo tripod and buy the second stand. Marks on the floor deliver most of the benefit for the cost of a roll of tape."
+        },
+        {
+          "cat": "Compute",
+          "pick": "An edit machine with hardware video decoding, 32 GB of RAM and a fast internal NVMe drive used as scratch and cache",
+          "why": "Scrubbing a timeline without lag is worth more than raw render speed - you spend hours scrubbing and minutes exporting. Cache on the internal drive, media on the external.",
+          "budgetAlt": "Add RAM and an NVMe drive to the machine you own. This is often a 200 dollar fix for a problem that felt like a 2,000 dollar one."
+        },
+        {
+          "cat": "Storage",
+          "pick": "A two-bay desktop enclosure running mirrored disks as the working archive, plus an automated offsite cloud backup",
+          "why": "Mirroring protects you from one disk dying, which is the common failure. The cloud copy protects you from theft, fire and your own accidental delete, which mirroring does not.",
+          "budgetAlt": "Three rotating portable drives, one of which lives at a friend's house or your workplace and gets swapped monthly."
+        },
+        {
+          "cat": "Immersive",
+          "pick": "An 8K-class 360 camera on an invisible selfie stick, plus an ambisonic or stereo field recorder for room sound",
+          "why": "At 8K-class capture the reframed flat crop is finally sharp enough to intercut with your main camera. Spatial audio is what makes a 360 shot feel like a place rather than a curved photo.",
+          "budgetAlt": "Keep the consumer 360 camera and record room tone on the field recorder you already own for the boom."
+        }
+      ],
+      "upgradeWhen": "You are turning down work or formats because of the room itself: you cannot film two people, you cannot leave the set up between shoots, or noise from outside kills half your takes. That is a space problem, and space is Tier 3."
+    },
+    {
+      "tier": "Tier 3 - Dedicated studio and immersive room",
+      "budget": "4,000 - 9,000 USD",
+      "whoFor": "The channel pays for itself, you film weekly or more, and you have a room you control permanently. Everything here is bought to make the set rebuild in under 5 minutes and to make two people, or a full 360 capture, a normal Tuesday rather than a project.",
+      "items": [
+        {
+          "cat": "Camera",
+          "pick": "Two matched bodies from the same line so A-cam and B-cam grade identically, plus a third locked-off wide",
+          "why": "Matched bodies remove the colour-matching step from every multi-camera edit, which is 20 to 40 minutes per video. The static wide is your safety net when the main angle has a flub.",
+          "budgetAlt": "One good body plus your Tier 2 body as B-cam, colour matched once with a chart and saved as a reusable preset."
+        },
+        {
+          "cat": "Audio",
+          "pick": "An audio interface with clean preamps feeding a broadcast dynamic or hypercardioid mic, recording a safety track about 10 dB lower in parallel",
+          "why": "The safety track saves the take when someone laughs into a peak. A dynamic mic in a treated room is far more forgiving of a guest who leans in and out than a condenser is.",
+          "budgetAlt": "A two-channel field recorder doing the same job, which also travels for on-location shoots."
+        },
+        {
+          "cat": "Light",
+          "pick": "Colour-accurate dimmable fixtures on ceiling rails or fixed stands, each at a marked height and angle, controllable from your seat",
+          "why": "Getting stands off the floor is what makes a room shootable in 5 minutes and safe with a guest in it. Dimming from your chair means you stop leaving the frame to fix exposure.",
+          "budgetAlt": "Fixed stands with sandbags and a strip of tape on every leg and column, plus a remote or app control if the fixtures support it."
+        },
+        {
+          "cat": "Support",
+          "pick": "A teleprompter for the camera-facing segments, plus one slider or motorised head used for two or three moves per video",
+          "why": "A prompter cuts a scripted 10 minute video from 12 takes to 3 and buys back an hour of shooting and an hour of editing. Use motion sparingly - constant movement reads as filler.",
+          "budgetAlt": "Bullet-point notes taped just under the lens. It preserves eyeline for the cost of a sticky note."
+        },
+        {
+          "cat": "Compute",
+          "pick": "A dedicated edit workstation with a colour-calibrated main monitor and a second screen for the timeline",
+          "why": "Calibration is the only way to know that the grade you approve at midnight is the grade a stranger sees on their phone. Two screens saves roughly 10 percent of edit time by removing panel-juggling.",
+          "budgetAlt": "Calibrate the monitor you own with a borrowed probe and add a cheap second display. Most of the gain, almost none of the cost."
+        },
+        {
+          "cat": "Storage",
+          "pick": "A network attached storage box on a wired gigabit link as the single source of truth, with scheduled nightly cloud sync",
+          "why": "One authoritative location ends the 'which drive has the good version' problem, which costs you real hours and eventually costs you a project. Nightly and automatic, because manual backups stop happening in month two.",
+          "budgetAlt": "Mirrored desktop enclosure plus a scheduled sync script. Same discipline, no network hardware."
+        },
+        {
+          "cat": "Immersive",
+          "pick": "A permanent 360 capture corner: a thin ceiling-drop or floor pole rig at about 1.6 m eye height, an ambisonic mic, and a mapped clutter-free safe zone of at least 1.5 m radius",
+          "why": "Eye height is what makes a viewer feel present instead of floating. The mapped safe zone means the nadir patch and the stitch lines land in the same place every shoot, so your cleanup becomes a saved template rather than a fresh job.",
+          "budgetAlt": "A thin monopod on a marked floor cross, taken down between shoots. You lose the ceiling-drop cleanliness but keep the repeatability."
+        }
+      ],
+      "upgradeWhen": "Stop. Past this point extra gear does not move the numbers - people, systems and better ideas do. The next spend is an editor, a thumbnail designer or a researcher, not another body."
+    }
+  ],
+  "software": [
+    {
+      "cat": "Edit",
+      "options": [
+        {
+          "name": "DaVinci Resolve",
+          "cost": "Free version; paid Studio version is a one-time purchase",
+          "os": "Windows, macOS, Linux",
+          "bestFor": "One app that covers cutting, colour, audio and titles, so you never outgrow it. The free version is genuinely complete for a YouTube workflow.",
+          "watchOut": "Heavier on your machine than the alternatives and the page-based layout takes about 2 hours to click into place. Build proxies before you fight the playback."
+        },
+        {
+          "name": "Adobe Premiere Pro",
+          "cost": "Subscription",
+          "os": "Windows, macOS",
+          "bestFor": "Working with other editors and freelancers, since it is the most common project file you can hand over without a conversion argument.",
+          "watchOut": "The subscription runs whether you publish that month or not. Budget it as a fixed cost, and export a self-contained copy of any project before you ever cancel."
+        },
+        {
+          "name": "Final Cut Pro",
+          "cost": "One-time purchase, free trial period",
+          "os": "macOS only",
+          "bestFor": "Fastest timeline on Apple hardware, and the least likely to stutter on a laptop. Strong choice if you edit on a machine you also work on.",
+          "watchOut": "Mac only, so it locks your hardware path. Its magnetic timeline behaves differently from every other editor, which makes switching later feel like relearning."
+        },
+        {
+          "name": "CapCut",
+          "cost": "Free tier plus paid tier",
+          "os": "Windows, macOS, iOS, Android, browser",
+          "bestFor": "Vertical shorts and fast auto-captions on a phone during a commute. Turns dead time into published clips.",
+          "watchOut": "Auto-caption styling changes over time and some effects are gated behind the paid tier. Never make it the only place your master edit exists."
+        },
+        {
+          "name": "Kdenlive or Shotcut",
+          "cost": "Free, open source",
+          "os": "Windows, macOS, Linux",
+          "bestFor": "A no-account, no-subscription cut on an older or Linux machine. Nothing phones home and nothing expires.",
+          "watchOut": "Fewer built-in effects and a rougher edge on long timelines. Save often and keep incremental project versions."
+        }
+      ]
+    },
+    {
+      "cat": "Audio",
+      "options": [
+        {
+          "name": "The audio page inside your video editor",
+          "cost": "Included",
+          "os": "Same as your editor",
+          "bestFor": "Doing 90 percent of your audio work without exporting anything. Normalise, high-pass filter, light compression, done.",
+          "watchOut": "Do not stack noise reduction until the voice sounds underwater. Fix the room first, then apply the gentlest setting that works."
+        },
+        {
+          "name": "Audacity",
+          "cost": "Free, open source",
+          "os": "Windows, macOS, Linux",
+          "bestFor": "Quick surgical repairs on a single clip: a cough, a clip of clipping, a hum. Opens in seconds when a full editor would not.",
+          "watchOut": "Destructive by default, so work on a copy. Its noise reduction is aggressive - use the mildest setting that removes the problem."
+        },
+        {
+          "name": "Adobe Audition",
+          "cost": "Subscription",
+          "os": "Windows, macOS",
+          "bestFor": "Repairing genuinely damaged dialogue and matching loudness across a series so nobody reaches for the volume between your videos.",
+          "watchOut": "Overkill if your room is treated and your levels are right. Fixing capture is always cheaper than fixing a file."
+        },
+        {
+          "name": "Reaper",
+          "cost": "Paid licence with an unlimited-length evaluation period",
+          "os": "Windows, macOS, Linux",
+          "bestFor": "Multi-track interview and podcast audio, where you need each speaker on their own track with their own processing.",
+          "watchOut": "Extremely configurable, which means you can lose an evening to settings. Copy a template project rather than building a session from scratch."
+        }
+      ]
+    },
+    {
+      "cat": "Thumbnail",
+      "options": [
+        {
+          "name": "Canva",
+          "cost": "Free tier plus subscription",
+          "os": "Browser, Windows, macOS, iOS, Android",
+          "bestFor": "Building one reusable thumbnail template with locked positions for face, subject and 3 to 4 words of text, then filling it in 10 minutes per video.",
+          "watchOut": "Template-hopping destroys the visual consistency that makes your videos recognisable in a sidebar. Pick one layout and hold it for at least 20 videos."
+        },
+        {
+          "name": "Photopea",
+          "cost": "Free with ads; paid ad-free tier",
+          "os": "Browser",
+          "bestFor": "Layered editing with no install, including opening layered files a designer sends you. Works on a locked-down work laptop.",
+          "watchOut": "Browser-based, so a crashed tab can cost you work. Save to your drive every few minutes rather than trusting the session."
+        },
+        {
+          "name": "GIMP or Krita",
+          "cost": "Free, open source",
+          "os": "Windows, macOS, Linux",
+          "bestFor": "Full offline layered editing with proper masking and no account. Krita is the better one if you draw or paint elements yourself.",
+          "watchOut": "Interface conventions differ from the mainstream tools, so tutorials for other software will not map cleanly. Budget 2 hours to learn masks and text."
+        },
+        {
+          "name": "Affinity Photo",
+          "cost": "One-time purchase",
+          "os": "Windows, macOS, iPadOS",
+          "bestFor": "Professional-grade layered work without a subscription, including cutting yourself out of a background cleanly.",
+          "watchOut": "No free tier beyond the trial, and a real learning curve. Only worth it if you make thumbnails weekly."
+        },
+        {
+          "name": "Adobe Photoshop",
+          "cost": "Subscription",
+          "os": "Windows, macOS, iPadOS",
+          "bestFor": "Handing a layered file to a freelance designer and getting it back without any format friction.",
+          "watchOut": "The most expensive way to place a face and four words. Only justified once someone else is doing the design work."
+        }
+      ]
+    },
+    {
+      "cat": "Research",
+      "options": [
+        {
+          "name": "Your own channel analytics",
+          "cost": "Free",
+          "os": "Browser, mobile app",
+          "bestFor": "The only data about your actual audience. Live in the traffic sources and the audience retention graph; they tell you what to make next better than any external tool.",
+          "watchOut": "Numbers under a few hundred views are noisy. Compare a video to your own last 10, never to a stranger's screenshot, and wait 14 days before judging."
+        },
+        {
+          "name": "Search autocomplete and the related searches on the platform itself",
+          "cost": "Free",
+          "os": "Browser",
+          "bestFor": "Harvesting the exact phrasing real people type. Type your topic, then a, b, c after it, and write down every completion verbatim as a candidate title.",
+          "watchOut": "Autocomplete shows phrasing, not volume. Something can be a common phrase and still have almost no audience, so cross-check demand elsewhere."
+        },
+        {
+          "name": "Google Trends",
+          "cost": "Free",
+          "os": "Browser",
+          "bestFor": "Telling seasonal spikes apart from a topic that is quietly dying, and choosing between two phrasings of the same idea.",
+          "watchOut": "It reports relative interest, not absolute volume, and it covers web search rather than the video platform. Use it for direction only."
+        },
+        {
+          "name": "Forums and communities in your niche",
+          "cost": "Free",
+          "os": "Browser",
+          "bestFor": "Finding the question people ask in their own words, including the frustration attached. Sort a relevant community by top of the month and read 20 threads.",
+          "watchOut": "Loud minorities are not your audience. Only treat a question as demand if you see it asked at least 3 separate times by 3 separate people."
+        },
+        {
+          "name": "A spreadsheet",
+          "cost": "Free",
+          "os": "Browser, Windows, macOS, mobile",
+          "bestFor": "One idea per row with columns for promise, search phrase, format, effort in hours and status. This is the research tool you will actually keep using.",
+          "watchOut": "Do not build a 30-column tracker. Five columns you fill in every week beat a beautiful system you abandon in month two."
+        }
+      ]
+    },
+    {
+      "cat": "Captions",
+      "options": [
+        {
+          "name": "The platform's own automatic captions",
+          "cost": "Free",
+          "os": "Browser",
+          "bestFor": "A baseline caption track with zero effort. Download it, fix the errors, re-upload it as your corrected file.",
+          "watchOut": "It reliably mangles names, jargon and numbers, which are exactly the words that matter. Always read the transcript before you leave it published."
+        },
+        {
+          "name": "Whisper (open-source speech recognition)",
+          "cost": "Free to run locally; paid if you use a hosted API",
+          "os": "Windows, macOS, Linux",
+          "bestFor": "Accurate offline transcripts of your own footage, including timestamped subtitle files you can edit. Nothing leaves your machine.",
+          "watchOut": "Needs a bit of command-line comfort and real processing time on an older machine. Run it while you eat dinner, not while you edit."
+        },
+        {
+          "name": "Subtitle Edit or Aegisub",
+          "cost": "Free, open source",
+          "os": "Windows (Subtitle Edit), Windows, macOS, Linux (Aegisub)",
+          "bestFor": "Fixing timings and typos in an existing subtitle file quickly, with waveform-accurate nudging.",
+          "watchOut": "Utilitarian interfaces built for subtitlers, not creators. Learn 3 shortcuts, ignore the rest of the menus."
+        },
+        {
+          "name": "Descript",
+          "cost": "Free tier plus subscription",
+          "os": "Windows, macOS",
+          "bestFor": "Editing video by deleting words in a transcript, which is the fastest possible way to cut filler out of an interview.",
+          "watchOut": "Pricing tiers and feature names change. Keep your master edit in a conventional editor so you are never locked into one company's project format."
+        }
+      ]
+    },
+    {
+      "cat": "Storage",
+      "options": [
+        {
+          "name": "A cloud backup service that backs up whole drives",
+          "cost": "Subscription, usually per machine or per terabyte",
+          "os": "Windows, macOS",
+          "bestFor": "The offsite copy in your 3-2-1 plan, running automatically so it does not depend on you remembering.",
+          "watchOut": "First upload of a full drive can take days or weeks on a home connection. Start it before you need it, and check the restore path once."
+        },
+        {
+          "name": "A consumer sync service (Drive, Dropbox, OneDrive or similar)",
+          "cost": "Free tier plus subscription",
+          "os": "Windows, macOS, Linux, mobile",
+          "bestFor": "Project files, scripts, thumbnails and finished exports - anything small that you would hate to retype.",
+          "watchOut": "Sync is not backup: delete a file here and it deletes everywhere. Rely on version history, and never point a sync folder at raw footage."
+        },
+        {
+          "name": "rsync or robocopy on a schedule",
+          "cost": "Free, built in",
+          "os": "macOS and Linux (rsync), Windows (robocopy)",
+          "bestFor": "Mirroring one drive to another on a schedule with no subscription and no account. Ten lines of script, runs for years.",
+          "watchOut": "A mistyped delete flag will happily wipe the destination. Test the command with a dry-run flag first, on a folder you can afford to lose."
+        },
+        {
+          "name": "A network attached storage box",
+          "cost": "One-time hardware purchase",
+          "os": "Accessed from any OS",
+          "bestFor": "One authoritative location for everything once you pass roughly 4 TB, so 'which drive is it on' stops being a question.",
+          "watchOut": "Disk mirroring is not a backup - it copies your deletes too. It still needs an offsite copy alongside it."
+        }
+      ]
+    },
+    {
+      "cat": "Scheduling",
+      "options": [
+        {
+          "name": "The platform's own upload scheduler",
+          "cost": "Free",
+          "os": "Browser, mobile app",
+          "bestFor": "Setting the publish moment days ahead so you never publish tired at 1am. Upload as unlisted first, watch it back once, then schedule.",
+          "watchOut": "Confirm the timezone on the scheduled time. Also confirm your thumbnail and end screen survived the upload before you walk away."
+        },
+        {
+          "name": "Your calendar app",
+          "cost": "Free",
+          "os": "Browser, Windows, macOS, mobile",
+          "bestFor": "Booking the actual work as named blocks - 'script ep014', 'film ep014' - because videos die from being one giant undated task.",
+          "watchOut": "A block with no defined output gets moved. Put the deliverable in the event title so you know what finishing looks like."
+        },
+        {
+          "name": "A kanban board (Trello, a Notion board, or index cards)",
+          "cost": "Free tier plus subscription",
+          "os": "Browser, mobile, desktop",
+          "bestFor": "Seeing every video's stage at a glance across 6 columns: idea, packaged, scripted, filmed, edited, published.",
+          "watchOut": "Cards pile up in 'idea'. Cap that column at 20 and force yourself to kill or promote before adding another."
+        },
+        {
+          "name": "A spreadsheet content calendar",
+          "cost": "Free",
+          "os": "Browser, desktop, mobile",
+          "bestFor": "One row per video with publish date, title, status and the derived assets. Sorts, filters and prints, which no fancier tool does better.",
+          "watchOut": "Keep it to one tab. The moment it needs a second tab to be understood, it has become a hobby instead of a tool."
+        }
+      ]
+    },
+    {
+      "cat": "Notes",
+      "options": [
+        {
+          "name": "Plain text or Markdown files in a synced folder",
+          "cost": "Free",
+          "os": "Every platform",
+          "bestFor": "Scripts and idea capture that will still open in 15 years with no app, no account and no export step.",
+          "watchOut": "No structure means no structure. Impose a naming convention on day one or you will have 400 files called Untitled."
+        },
+        {
+          "name": "Obsidian",
+          "cost": "Free for personal use; paid sync is optional",
+          "os": "Windows, macOS, Linux, iOS, Android",
+          "bestFor": "Linking research notes to video ideas while keeping everything as plain files on your own disk.",
+          "watchOut": "The plugin ecosystem is a productivity trap. Install nothing for the first month and just write."
+        },
+        {
+          "name": "Notion",
+          "cost": "Free tier plus subscription",
+          "os": "Browser, desktop, mobile",
+          "bestFor": "One database that doubles as your idea list, script store and publishing checklist, shareable with an editor.",
+          "watchOut": "It is slow offline and your content lives in someone else's format. Export your scripts to text quarterly."
+        },
+        {
+          "name": "Your phone's default notes or voice memo app",
+          "cost": "Free",
+          "os": "iOS, Android",
+          "bestFor": "Capturing an idea in the 20 seconds you have before it evaporates. The best capture tool is the one already on your lock screen.",
+          "watchOut": "Capture is not a system. Empty it into your real idea list once a week or the good ideas rot in there."
+        }
+      ]
+    }
+  ],
+  "room": {
+    "intro": "Your room is doing more to your video than your camera is. Before you spend anything, do the clap test: stand where you film, clap once, hard, and listen. If you hear a ring or a slap trailing after the clap, the room is adding echo to every word you say and no microphone will remove it. Everything below is ordered by value per dollar, and most of the audio list costs nothing but a Saturday afternoon.",
+    "audio": [
+      "Get the microphone closer before you change anything else. Halving the distance from your mouth to the mic roughly doubles your voice relative to the room. Aim for 15 to 25 cm on a boom or desk arm, or clipped a hand's width below the chin on a lav.",
+      "Hang soft mass on the two walls that face each other across your filming position. Moving blankets, a duvet on a clothes rail, or a heavy curtain on a tension rod kills the flutter echo between parallel walls. This is the single biggest free win.",
+      "Put a rug on the floor and something soft on the ceiling path between you and the mic. Hard floor plus hard ceiling gives you a slap you will hear on every consonant. A rug with underlay beats a thin rug by a wide margin.",
+      "Fill the corners. Stuff the corner behind you with a beanbag, a stack of pillows or a duvet in a bag. Low-frequency build-up lives in corners and is what makes a small room sound like a small room.",
+      "Never sit in the middle of a bare square room. Move off-centre, film into the longest diagonal, and put the soft stuff behind the microphone as well as behind you, since a cardioid mic is still listening to the wall it faces.",
+      "Kill the noise floor before you record: fridge off, air conditioning off, phone on airplane mode, laptop fan managed by closing background apps, and the router or fish tank pump moved out of the room. Then record 30 seconds of silence as room tone for the editor.",
+      "A bookshelf that is actually full of irregularly sized books is a real diffuser and looks good on camera. A styled shelf with three vases and a plant is not - it needs depth and clutter to scatter sound.",
+      "Test in the file, not in your ears. Record 20 seconds, listen on cheap earbuds and on a phone speaker, and only then decide what to change. Your ears in the room lie to you; the recording does not."
+    ],
+    "lighting": [
+      "Make your key light big and close. A small source far away is harsh; the same source through a large diffuser one metre from your face is flattering. If you can only change one thing, move the light closer and add diffusion.",
+      "Place the key about 45 degrees off the line of your nose and slightly above your eye line, angled down. Straight-on light flattens your face; light from below reads as unsettling; light from above your eye line looks like every professional interview you have ever seen.",
+      "Set the fill at roughly one third the brightness of the key, or use a white foam board bounced back at your shadow side. Some shadow is what gives a face shape, so do not fill it flat.",
+      "Add a rim or hair light behind you at about 45 degrees on the opposite side to the key, pointed at the back of your head. It separates you from the background and is the cheapest single upgrade to how produced your footage looks.",
+      "Match every light's colour temperature to the same number, and match your camera's white balance to it manually rather than leaving it on auto. Mixing a daylight panel with a warm lamp gives you a green or magenta face that is painful to fix in the grade.",
+      "Turn off or curtain the window once you own lights, or commit fully to it. Half daylight and half LED changes colour as clouds pass, and you will only notice at the edit.",
+      "Light the background separately and more dimly than yourself, around one half to one third of your face. If the background is brighter than you, the viewer's eye goes to your bookshelf instead of your mouth.",
+      "Mark the floor position and stand height of every fixture with tape and write the numbers on a card taped to the stand. The point is a 5 minute rebuild on a weeknight, which is what makes filming with a day job possible."
+    ],
+    "background": [
+      "Create depth: get at least 1.5 to 2 metres between you and whatever is behind you. Depth plus a wide aperture is what produces natural background blur, and it works better than any software blur.",
+      "Choose 3 anchor objects at different heights and leave everything else clean. A plant, a lamp with a warm bulb and one shelf of books reads as intentional; nine objects reads as a room you did not tidy.",
+      "Put one small practical light in frame - a lamp, a light strip behind a shelf, a bulb in a corner. Practicals give a flat wall depth and are the fastest way to make a home office look like a set.",
+      "Keep your face the brightest thing in the shot and pick a background tone that contrasts with your hair and shoulders. A dark jumper against a dark wall makes you disappear on a phone screen.",
+      "Do not use a green screen unless you can light it separately, evenly and 1.5 metres behind you. A badly lit green screen looks worse than the actual wall you are trying to hide.",
+      "Frame it once, photograph the framing, and print or save that photo as your reference. Rebuilding the identical background every episode is what makes 30 videos look like one channel."
+    ],
+    "immersive": [
+      "Set the camera at seated or standing eye height, around 1.2 m seated and 1.6 m standing. Anything much lower makes the viewer feel like a child, anything higher makes them feel like they are floating, and both cause the vague unease people quit over.",
+      "Know where your stitch lines fall - on a two-lens 360 camera they run down the sides between the lenses. Point one lens straight at the main action and keep faces, hands and any straight edge like a doorframe or a table edge out of the seam, since stitching errors show up worst on straight lines.",
+      "Plan the nadir, which is the spot directly below the camera where the tripod lives. Use a thin monopod or invisible selfie stick so the stitch mostly removes it, then patch what remains with a logo plate or a copied patch of floor. Do this once, save it as a template, and reuse it every episode.",
+      "Hide yourself and your crew during a locked-off shot: step behind the camera's stitch line, leave the room, or shoot two passes from opposite sides and blend the clean halves together in post.",
+      "Give the viewer somewhere to look. In a spherical frame, attention needs an anchor: put your main subject in the forward view at the start of the shot, add a sound cue from the direction you want them to turn, and hold each shot at least 8 to 10 seconds so they have time to look around before you cut.",
+      "Follow the comfort rules or people leave feeling ill: do not move the camera quickly, avoid rotating it at all, never shake it, keep cuts infrequent, and keep the horizon perfectly level. Level horizon is non-negotiable - use the camera's own levelling and check it before every take."
+    ]
+  },
+  "workflow": {
+    "naming": "Name every file YYYY-MM-DD_ep###_slug_TYPE_v##.ext with a two-digit version and no spaces, so the folder sorts chronologically by itself and any file can be traced to its episode in one glance. Example: 2026-03-14_ep012_studio-lighting-cheap_ACAM_v01.mp4, and its exports 2026-03-14_ep012_studio-lighting-cheap_MASTER_v03.mp4 and 2026-03-14_ep012_studio-lighting-cheap_THUMB_v04.png. TYPE is one of ACAM, BCAM, WIDE, AUD, BROLL, 360, GFX, THUMB, MASTER, SHORT. Never write 'final' - use v04.",
+    "folders": [
+      "YT/",
+      "  00_admin/            contracts, invoices, sponsor briefs, tax docs",
+      "  01_ideas/            one text file per idea, named by slug",
+      "  02_brand/            logo, fonts, colour codes, thumbnail template, lower thirds",
+      "  03_music_sfx/        licensed audio, with the licence PDF stored beside each track",
+      "  04_episodes/",
+      "    ep012_studio-lighting-cheap/",
+      "      01_script/       outline, script, teleprompter text",
+      "      02_footage/      ACAM, BCAM, WIDE, 360 - copied from card, never edited in place",
+      "      03_audio/        boom, lav, room tone, music picks for this episode",
+      "      04_broll/        cutaways, screen recordings, stills",
+      "      05_graphics/     titles, overlays, exported PNGs with transparency",
+      "      06_project/      editor project file plus dated incremental saves",
+      "      07_exports/      MASTER, SHORT_01, SHORT_02, THUMB, captions",
+      "      08_publish/      title options, description, tags, chapter list, end screen notes",
+      "  05_shorts/           vertical cuts that are not tied to one episode",
+      "  06_archive/          finished episodes moved here 90 days after publish",
+      "  07_templates/        project template, description template, brief templates"
+    ],
+    "backup": "Run 3-2-1 concretely: **3 copies** of anything you cannot recreate, on **2 different kinds of media**, with **1 copy offsite**. In practice that is (1) the working drive you edit from, (2) an automated nightly mirror to a second drive or a network box in the same house, and (3) a cloud backup or a drive that physically lives somewhere else. The memory card is not a copy - it gets reused. Copy the card the same evening you shoot, verify the file count and the total size match before you format anything, and never format a card at the start of a shoot day when you are rushed. Test a restore once a quarter by pulling one random old file back from the offsite copy; a backup you have never restored from is a hypothesis, not a backup.",
+    "archive": "Ninety days after publish, an episode stops being a project and becomes an archive. Delete the obvious waste first - failed takes you would never use, duplicate card copies, editor cache and proxy files, which are often 30 to 50 percent of the folder and are all regenerable. Keep the master export, the project file, the graphics with transparency, the thumbnail source file with layers intact, the caption file, and any footage of a place, person or event you cannot restage. Move the whole folder to 06_archive, keep it in the offsite copy, and write a one-line index entry with the episode number, the title and what reusable footage is inside, so future you can find that 20 seconds of b-roll without opening 40 folders.",
+    "storageMath": "Do the arithmetic before you buy, using rough directional figures: 1080p at 30 to 50 Mbps is about 13 to 22 GB per hour; 4K at 100 Mbps is about 45 GB per hour; 8K-class 360 footage runs roughly 55 to 90 GB per hour. A typical 12 minute talking-head video shot in 4K with two cameras, a wide safety angle and b-roll generates about 60 to 120 GB of raw footage, and the project plus exports adds 10 to 20 GB more. At one video a week in 4K that is roughly 4 to 7 TB a year before backups, and 3-2-1 means multiplying by three. Two practical levers: shoot 1080p unless you genuinely reframe or crop, which cuts the number by roughly half or better, and delete failed takes at ingest rather than at archive, which typically removes 20 to 40 percent of the bulk on the day you can still remember which take was bad."
+  },
+  "aiAssists": [
+    {
+      "job": "Transcribe the video and make it searchable",
+      "how": "Run your finished master or your raw audio through a speech-to-text tool to get a timestamped transcript. Use it to find the exact second a quote happens, to pull short-form clips without scrubbing, and as the base for your caption file. Saves roughly 30 to 60 minutes per video versus scrubbing manually.",
+      "caution": "It mis-hears names, jargon, brand terms and numbers - exactly the words that carry the meaning. Read the transcript once before you publish it as a caption track, since wrong captions are worse than none for accessibility and for viewers watching on mute."
+    },
+    {
+      "job": "Draft chapter markers from the transcript",
+      "how": "Paste the timestamped transcript and ask for chapter breaks at genuine topic changes with short labels. Then check every timestamp against the timeline and rewrite the labels in your own voice. Turns a 20 minute job into about 5 minutes.",
+      "caution": "Timestamps drift, especially after the first chapter, and the labels come back generic. Always keep the first chapter at 00:00, and rewrite labels so they promise a payoff rather than describing a section."
+    },
+    {
+      "job": "Generate title variants to react against",
+      "how": "Give it your one-sentence promise, your target viewer and 5 titles from your own channel that performed well, then ask for 20 variants. Your job is to pick the 2 or 3 that contain a real idea and rewrite them. Best use is escaping the first phrasing you got stuck on.",
+      "caution": "Generated titles trend generic, over-punctuated and interchangeable. Never publish one unedited, and never let it write a promise the video does not actually keep - a title the video does not pay off costs you retention and the trust of the exact people who clicked."
+    },
+    {
+      "job": "Concept thumbnails before you open a design tool",
+      "how": "Describe the video and ask for 10 single-image concepts, each as one visual subject plus at most 3 or 4 words of text. Sketch the 2 strongest on paper, then shoot or build them yourself. This is a 10 minute idea-generation step, not a production step.",
+      "caution": "Do not publish AI-generated imagery as if it were a photograph of a real thing you did - it sets an expectation the video breaks. Check any platform requirements for disclosing synthetic or altered media, and never put a real person's likeness in a generated image."
+    },
+    {
+      "job": "Summarise research so you can decide faster",
+      "how": "Feed it your own collected notes, forum threads or documentation and ask for the 5 recurring questions and the disagreements between sources. Use it to decide what the video should cover, then go and verify each claim at the source before it enters the script.",
+      "caution": "It will state confident specifics that are wrong or out of date, and it cannot tell you what changed last month. Anything you assert on camera as fact must be verified by you at a primary source - your credibility is the whole asset."
+    },
+    {
+      "job": "Repurpose one video into short-form and social drafts",
+      "how": "Give it the transcript and ask for 5 self-contained 40 second segments that make sense with no setup, plus a thread outline and a newsletter angle. Cut the actual clips yourself from the timestamps it gives you. Saves 45 to 90 minutes of the repurposing block.",
+      "caution": "It reliably picks the segments that read well as text rather than the ones that play well as video. Watch each suggested clip before cutting, and rewrite every hook line yourself - the first 2 seconds are the whole job and generated openers are flat."
+    },
+    {
+      "job": "Draft descriptions, briefs and outreach from your own templates",
+      "how": "Paste your description template, your editor brief template or your sponsor email template with the episode facts, and let it fill the slots. You keep the structure and the voice; it does the typing. Roughly 15 minutes saved per video.",
+      "caution": "Check every link, timestamp, price and deliverable it produces, because it will invent plausible ones. Never send a sponsor email containing a number you have not personally verified - one fabricated figure ends a business relationship before it starts."
+    },
+    {
+      "job": "Clean up the script's structure without losing your voice",
+      "how": "Ask it to mark where the script repeats itself, where a sentence takes 3 clauses to say one thing, and where the promise from the title is not paid off. Then you make the cuts. Use it as a reader, not as a writer.",
+      "caution": "If you let it rewrite prose, your script comes back smoother and completely voiceless, and audiences leave channels that sound like nobody. Accept structural notes, reject sentence rewrites, and read the final script aloud to check it still sounds like you talking."
+    }
+  ],
+  "costLadder": [
+    {
+      "stage": "Videos 1-10 - prove you will finish",
+      "monthly": "0 - 10 USD",
+      "buyNow": [
+        "A wired lavalier microphone for your phone, around 20 to 30 USD",
+        "Two moving blankets or a spare duvet for the walls, around 25 USD or free from a cupboard",
+        "A roll of gaffer tape for floor marks, around 8 USD",
+        "One 1 TB external drive, around 50 to 60 USD"
+      ],
+      "waitOn": [
+        "Any camera body",
+        "Any editing subscription - free editors are complete at this stage",
+        "Lights, until you have filmed at night and seen the problem yourself",
+        "A logo, an intro animation or branded merchandise"
+      ]
+    },
+    {
+      "stage": "Videos 11-30 - find the format that works",
+      "monthly": "10 - 30 USD",
+      "buyNow": [
+        "One key light with a large softbox or diffuser, around 80 to 150 USD",
+        "A USB microphone plus a desk boom arm, around 100 to 180 USD",
+        "A second external drive kept in a different room, around 60 USD",
+        "A tripod rated to twice your camera's weight, around 50 to 80 USD"
+      ],
+      "waitOn": [
+        "A second camera body",
+        "Any 360 or immersive gear beyond a rental weekend",
+        "A new computer - try proxy editing first",
+        "Paid research or scheduling tools"
+      ]
+    },
+    {
+      "stage": "Videos 31-75 - buy back your hours",
+      "monthly": "30 - 80 USD",
+      "buyNow": [
+        "Cloud backup running automatically, around 7 to 12 USD per month",
+        "A licensed music subscription so no video ever gets a copyright claim, around 10 to 20 USD per month",
+        "A rim light and a second stand with sandbags, around 120 USD",
+        "RAM or an NVMe drive for the machine you already own, around 150 to 250 USD",
+        "A prompter or a proper note setup under the lens, around 100 USD"
+      ],
+      "waitOn": [
+        "A studio build-out or room rental",
+        "A full camera system change",
+        "Hiring anyone before your process is written down"
+      ]
+    },
+    {
+      "stage": "Videos 76+ - buy people, not objects",
+      "monthly": "80 - 400 USD",
+      "buyNow": [
+        "A freelance editor for the first pass on one video a month, so you can see what it frees up",
+        "A thumbnail designer on a per-thumbnail rate once your template is locked",
+        "The immersive or 360 rig, if and only if a format you already publish is being held back by not having it",
+        "A network attached storage box with scheduled offsite sync"
+      ],
+      "waitOn": [
+        "Full-time hires",
+        "A dedicated studio lease before the channel covers 12 months of it from money already in the bank",
+        "Any purchase over 500 USD that does not remove a bottleneck you can name in one sentence"
+      ]
+    }
+  ]
+}

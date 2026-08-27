@@ -1,0 +1,1103 @@
+{
+  "weeks": [
+    {
+      "week": 43,
+      "phase": "Monetize",
+      "theme": "Build your first digital product",
+      "goal": "Turn the one job your audience keeps asking you to do for them into a small, finished, downloadable thing. Scope it so tightly that it exists by Sunday night instead of living in a folder called v0.9 until March.",
+      "milestone": "A v1 product exists as a finished set of files a stranger could complete without you, five named beta buyers have it in hand, and a tagged waitlist is collecting names for next week's launch.",
+      "kpi": "Waitlist signups per 100 views on this week's episode, and how many of the five beta testers finish the thing without emailing you a question.",
+      "watchOut": "Scope. The instinct is to build the complete course, and it is the most reliable way to arrive at week 44 with nothing to sell. The second trap is building in secret: if nobody has heard the promise before you build it, you are guessing with your only free week.",
+      "days": [
+        {
+          "day": 295,
+          "dow": "Mon",
+          "title": "Pick the one job people keep asking you to do for them",
+          "focus": "Research",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Reopen the buying-signal buckets from Day 275 and the comment bank from Day 120, and pull every message where somebody asked you to do the work rather than explain it: send me your template, what settings do you use, can you just look at mine. Requests to do the work have money behind them. Requests to explain are what your free videos are already for.",
+              "m": 25
+            },
+            {
+              "t": "Cluster those requests into three to five jobs and count instances per job. Then cross-check against the library sheet from Day 211: a job that matches your best-performing videos has an audience already assembled, and a job that matches nothing you have made well is a new channel wearing a product costume.",
+              "m": 20
+            },
+            {
+              "t": "Write the outcome sentence for the winning job in three brackets: after this you can [specific outcome] in [amount of time], even if [the blocker they keep naming]. If you cannot fill all three brackets with real words, the job is too broad and you will build a course you never finish.",
+              "m": 20
+            },
+            {
+              "t": "Name the trigger moment: the specific situation a person is in ten minutes before they would go looking for this. If your honest answer is someday, choose the runner-up job. Products get bought at trigger moments, not at moments of general interest.",
+              "m": 15
+            },
+            {
+              "t": "Assign this week's episode: you teach the free method for that same job. The video is the proof, the product is the shortcut, and the pairing is what makes the sale obvious next week without you arguing for it.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Sell the shortcut to a job people have already asked you to do for them. Requests to do the work, not requests to explain it, are the ones with money attached.",
+          "deliverable": "One chosen job with its outcome sentence filled in three brackets, a named trigger moment, and this week's episode assigned as the free method for that job"
+        },
+        {
+          "day": 296,
+          "dow": "Tue",
+          "title": "Write the sales page before you build, then cut v1 to ten hours",
+          "focus": "Script",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Write the sales page first, in this order: the promise headline taken straight from yesterday's outcome sentence, who this is not for, four bullets that each name a file or a result rather than a module, the price bracket, and what happens in the sixty seconds after somebody pays. Writing the page before the product is the cheapest scoping tool there is.",
+              "m": 30
+            },
+            {
+              "t": "Cut the scope to what you can genuinely build in about ten hours across Thursday and Friday evenings. Choose the format by what removes work for the buyer: files they open and use beat videos they must watch, unless the job can only be understood by watching it done. Then write the done-definition, an exact list of the files that must exist by Friday night.",
+              "m": 25
+            },
+            {
+              "t": "Package and script the episode as the free method. Teach the entire job honestly and do not hold back the good part. The product sells time and packaging, not secrets, and the week you withhold the useful step is the week the free work stops being trusted.",
+              "m": 30
+            },
+            {
+              "t": "Write one line into the script at the natural end of the method that points to a waitlist rather than a sale. This week you collect names and next week you sell to them, which means Saturday costs your audience nothing.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Write the sales page before the product. A bullet you cannot write today is a feature you were never going to finish by Friday.",
+          "deliverable": "A drafted sales page, a v1 scope with a written done-definition file list, and the episode packaged and scripted with a waitlist line at the end"
+        },
+        {
+          "day": 297,
+          "dow": "Wed",
+          "title": "Record the free method, the 60-second waitlist ask, and the honest limits take",
+          "focus": "Record",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Record the episode: the whole method, taught properly, with the demonstration on camera rather than described. Somebody should be able to do the job from this video alone, and that is the point rather than a problem.",
+              "m": 55
+            },
+            {
+              "t": "Record a standalone 60-second waitlist ask that names the outcome, names the person it is for, and says plainly that it will cost money. Filming it now, a week before launch nerves arrive, is how you get a take without a flinch in it.",
+              "m": 20
+            },
+            {
+              "t": "Record a short take naming what the product will not do and who should skip it entirely. This goes on the sales page next week and it is the single element that makes a small creator's page read as a person rather than a landing template.",
+              "m": 15
+            },
+            {
+              "t": "Hand the footage to your editor with timecoded notes and Friday's deadline, and mark the two moments you want pulled as verticals so you are not scrubbing the timeline on Saturday morning.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Teach the whole method for free. Selling the shortcut is honest; selling the step you deliberately left out is a trust trade you cannot buy back later.",
+          "deliverable": "The episode recorded, a 60-second waitlist ask filmed, an honest limits take in the can, and footage handed off with timecoded notes"
+        },
+        {
+          "day": 298,
+          "dow": "Thu",
+          "title": "Build the ugly working core before anything gets formatted",
+          "focus": "Build",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Build in the only order that survives a short week: the thing that does the work first, formatting last. If it is a template, build it and then use it on a real example of your own from start to finish. If it is a checklist system, run yourself through it in real time and write down every place you paused.",
+              "m": 45
+            },
+            {
+              "t": "Steal from yourself before you invent anything. Pull from the studio OS folder built on Day 196, the script skeleton from Day 191, the edit template, the metadata snippet library from Day 194. The fastest honest v1 is your own internal tooling cleaned up for a stranger, and rebuilding what already exists as a file is how the ten hours becomes thirty.",
+              "m": 25
+            },
+            {
+              "t": "Add the layer that makes it hard to copy: your reasoning. Write a why-line beside every non-obvious choice in the files. Your files alone are a download that anyone could assemble; your files plus the reasons are a product.",
+              "m": 25
+            },
+            {
+              "t": "Stand up the waitlist as a single-field form on the same email tool you set up on Day 173, tagged so these names stay separable from the general list forever. Everything about next week's launch depends on being able to email these people and only these people.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "Newsletter",
+              "a": "Create a single-field waitlist form with its own tag, and put the link in your channel About and email signature"
+            }
+          ],
+          "lever": "Your internal tooling is the product. The thing that quietly saves you two hours a week saves a stranger the same two hours, and they have no way to build it themselves.",
+          "deliverable": "A working, unformatted v1 core proven on a real example, a why-line annotation layer, and a tagged waitlist form live and tested"
+        },
+        {
+          "day": 299,
+          "dow": "Fri",
+          "title": "Finish v1, run the stranger test, then approve the cut and schedule",
+          "focus": "Build",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Finish v1 against the done-definition list from Day 296: name every file the way a buyer will read it rather than the way you saved it, write a one-page start-here that says what to do first, and export in formats a normal person can open rather than the one your software prefers.",
+              "m": 30
+            },
+            {
+              "t": "Run the stranger test. Open the folder as though you have never seen it, complete the job from scratch with a timer running, and mark every place you paused. Fix those and only those. Fixing anything else today is procrastination wearing a productive hat.",
+              "m": 25
+            },
+            {
+              "t": "Approve the editor's cut with one consolidated pass of timecoded notes, produce the thumbnail in the template from Day 256, write the metadata, and schedule the episode for tomorrow morning.",
+              "m": 40
+            },
+            {
+              "t": "Write the beta offer in five sentences: what they get, what you want back, the deadline, the price - a founding price or free in exchange for a real critique - and the promise that their answers actually change v2. Three questions, never a survey.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "The stranger test is the entire quality bar for a first product. Every place you paused is a place a buyer emails you, or quietly asks for their money back.",
+          "deliverable": "v1 finished to its done-definition, stranger-tested with those fixes applied, a five-sentence beta offer written, and the episode scheduled"
+        },
+        {
+          "day": 300,
+          "dow": "Sat",
+          "title": "Publish the free method, open the waitlist, and hand v1 to five named people",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the first hour: pinned comment carrying the waitlist link and one sentence about what is coming, the same link in the top two lines of the description, and replies in your own voice to the first fifteen comments.",
+              "m": 30
+            },
+            {
+              "t": "Cut and post one vertical built from the moment in the method where people usually say wait, go back. The confusion point is the hook, because it is the exact place a viewer already knows they have a problem.",
+              "m": 20
+            },
+            {
+              "t": "Email the list the free method with a plain waitlist ask, then send the beta offer individually to five people you can name from your comments and replies. Five named invitations get feedback; one anonymous call for volunteers gets silence and you will think it means nobody cares.",
+              "m": 25
+            },
+            {
+              "t": "Post the waitlist link once to your community tab and once to your strongest satellite, then log signups by source into the link sheet from Day 289 so you know on Sunday which surface actually produced names.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the free method episode with the waitlist link pinned and in the top two description lines"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post the vertical cut from the go-back-a-second confusion point, ending on the waitlist"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Send the free method plus a plain waitlist ask, and send the beta offer to five named people individually"
+            }
+          ],
+          "lever": "Ask five named people, not one anonymous audience. Beta feedback arrives from individuals who feel personally asked, and from essentially nobody else.",
+          "deliverable": "The episode live with a waitlist path in four places, one vertical published, and v1 in the hands of five named beta buyers"
+        },
+        {
+          "day": 301,
+          "dow": "Sun",
+          "title": "Light day: read signups per 100 views and send the three beta questions",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Read waitlist signups against views and against email opens, then compute signups per 100 views and log it in the dashboard from Day 263. It is the one number that predicts next week's launch while there is still time to change anything about it.",
+              "m": 15
+            },
+            {
+              "t": "Send the three beta questions with a Tuesday deadline: where did you get stuck, what did you expect that was not there, and what would you have paid. Three specific questions get answered; a survey gets opened and closed.",
+              "m": 15
+            },
+            {
+              "t": "Block Thursday and Friday evenings next week for launch build and tell anyone who shares your calendar that they are gone. Launch weeks do not fail on strategy, they fail on the two evenings that got taken by something ordinary.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "One leading indicator beats a page of statistics. Signups per 100 views tells you the size of next week's launch while you can still do something about it.",
+          "deliverable": "A signups-per-100-views figure logged in the dashboard, three beta questions sent with a Tuesday deadline, and two launch evenings defended in the calendar"
+        }
+      ]
+    },
+    {
+      "week": 44,
+      "phase": "Monetize",
+      "theme": "Launch mechanics: sell without burning trust",
+      "goal": "Run a real launch that a small audience can survive: one product, one window, four emails, a price you can say out loud, and a video worth watching by somebody who never buys. Success is a working machine and a first buyer, not a number you can screenshot.",
+      "milestone": "The product is on sale through a checkout you have tested with your own money, all four launch emails are written and scheduled, and at least one stranger has paid you for something you made.",
+      "kpi": "The funnel in four numbers - sales page views, checkout starts, completed purchases, refunds - plus unsubscribes for the week read against a normal week.",
+      "watchOut": "Both failure modes are real. One is going quiet from embarrassment, mentioning it once apologetically so nobody hears it. The other is turning every surface into a billboard for five days. The trust budget you wrote on Day 280 exists to settle that argument before your nerves do.",
+      "days": [
+        {
+          "day": 302,
+          "dow": "Mon",
+          "title": "Fix what the beta buyers broke, then price it against three anchors",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Read the five beta replies and mark every sentence that appears twice or more. Those are real problems; a single person's opinion is a data point with a personality attached. Fix the one place people got stuck, and delete the two sections nobody mentioned at all. Unused parts make a product feel larger and finish slower.",
+              "m": 30
+            },
+            {
+              "t": "Price against three anchors and then choose. First: what the buyer's alternative costs, in hours multiplied by what an hour of their time is worth. Second: what comparable things in your lane actually sell for, checked in a browser rather than guessed. Third: the number you can say out loud without your voice rising at the end. The third anchor is not a joke - a price you cannot say confidently gets discounted the moment anyone hesitates.",
+              "m": 25
+            },
+            {
+              "t": "Set a founding price with an honest reason attached: this is v1, it is small, it will grow, and the price rises on a date you write down today. Then keep that date. Manufactured scarcity is detectable and the damage is permanent; a real dated change is neither.",
+              "m": 20
+            },
+            {
+              "t": "Write the window into the calendar: a quiet open to the waitlist on Thursday evening, the public launch with Saturday's video, and the close on Monday night. Five days is long enough for people to decide and short enough that you stop asking. Write the close time in the calendar as an appointment, because you will want to move it.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Price the buyer's alternative, not your effort. The hours you spent building are invisible to the person deciding; the hours they save are the whole product.",
+          "deliverable": "A fixed v1 with two sections deleted, a founding price with a dated increase, and a five-day launch window written into the calendar with real times"
+        },
+        {
+          "day": 303,
+          "dow": "Tue",
+          "title": "Finish the sales page with objections answered in the buyer's own words",
+          "focus": "Script",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Rewrite the page using the beta replies verbatim. Take the promise from how they described the result to you, then list the five objections you actually heard as headings and answer each in two sentences. A page written in your language sells to you; a page built from their sentences sells to them.",
+              "m": 30
+            },
+            {
+              "t": "Add the four things that make a small seller trustworthy: a plain what-this-is-not section, the limits take from Day 297 embedded as video, the refund line in one sentence, and your real name and email address at the bottom of the page. Anonymity is free for big companies and expensive for you.",
+              "m": 20
+            },
+            {
+              "t": "Package and script this week's episode. It teaches something adjacent and genuinely useful, mentions the product once at the natural moment for roughly 20 seconds, and stops. Apply the test hard: if this video would not be worth publishing with the product removed entirely, rewrite it before you record it.",
+              "m": 40
+            },
+            {
+              "t": "Outline the four launch emails with one job each - teach, proof, objections, last call - and put a send date beside each. Outlining today is how the last-call email gets written by rested you instead of by exhausted Monday-night you.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Answer objections in the buyer's exact words. Their sentences are already tested on the only audience that matters, and yours are not.",
+          "deliverable": "A finished sales page with five objections answered, a refund line and the limits video embedded, plus the episode scripted and the four-email sequence outlined"
+        },
+        {
+          "day": 304,
+          "dow": "Wed",
+          "title": "Record the episode plus a 90-second screen demo of the actual files",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Record the episode with the single product mention performed exactly as scripted: no apology, no long preamble, one sentence about who it is for, then straight back to teaching. Rehearse that sentence three times before the take, because it is the one line where your voice will flinch.",
+              "m": 50
+            },
+            {
+              "t": "Record a 90-second screen demo of the real thing: files opening, the template being filled in on a genuine example, the checklist being used. A digital product is invisible until somebody watches the inside of it, and this clip removes more doubt than any paragraph on the page.",
+              "m": 25
+            },
+            {
+              "t": "Record one 30-second vertical that is purely the most useful step of the free method, with no mention of the product at all. Saturday needs at least one asset that asks the audience for nothing.",
+              "m": 15
+            },
+            {
+              "t": "Hand off with notes: the episode, the demo cut separately at 90 seconds for the sales page, and the vertical. Mark them as three separate exports so nothing has to be re-cut on launch morning.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Show the inside. Nobody can picture a folder of files they have never seen, and the demo answers the question a page cannot: what exactly am I getting.",
+          "deliverable": "The episode recorded with one clean unapologetic mention, a 90-second screen demo, and a product-free vertical, all handed off as separate exports"
+        },
+        {
+          "day": 305,
+          "dow": "Thu",
+          "title": "Write all four launch emails in one sitting, test a real purchase, open quietly",
+          "focus": "Build",
+          "minutes": 110,
+          "tasks": [
+            {
+              "t": "Write all four emails now, in one sitting, and schedule them. Rules: one link per email, one job per email, and the last-call email states exactly what happens at the deadline. Writing them together also keeps the tone consistent, which is what stops a sequence reading like escalating pressure.",
+              "m": 40
+            },
+            {
+              "t": "Build checkout and delivery: connect payments, upload the files, write the receipt and delivery email so they read as though a person wrote them, and set the buyer tag that removes purchasers from the remaining launch emails the moment they buy. Nothing burns goodwill faster than being sold something you already own.",
+              "m": 30
+            },
+            {
+              "t": "Buy your own product with a real card at full price. Check the receipt, the download link, the file opening on your phone, the refund path and the tax fields, then refund yourself and check that the refund works too. Untested checkouts fail at nine o'clock on Saturday night, which is exactly when you cannot fix them.",
+              "m": 20
+            },
+            {
+              "t": "Open quietly: send launch email 1 to the waitlist tag only, a few hours before you go to bed. The people who asked to be told get told first, and their two or three real orders will expose the bugs your own test missed while the wider audience is not watching.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "Newsletter",
+              "a": "Send launch email 1 to the waitlist tag only, then watch the first real orders complete end to end"
+            }
+          ],
+          "lever": "Open quietly to the waitlist first. The eager buyers get what they asked for, and they debug your checkout for you before the public ever sees it.",
+          "deliverable": "Four launch emails written and scheduled, a checkout tested with a real card and refunded, and a quiet waitlist open with the first genuine orders in"
+        },
+        {
+          "day": 306,
+          "dow": "Fri",
+          "title": "Fix what the first orders exposed, count your asks, and schedule the launch video",
+          "focus": "Package",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Read the first orders like a bug report: where did people hesitate, what did they email you about, did the file arrive and open. Fix the checkout copy and the delivery wording. Leave the product itself alone unless something in it is actually broken - editing v1 the day before launch is how launches slip.",
+              "m": 25
+            },
+            {
+              "t": "Run the trust-budget check from Day 280. Count every ask you have planned this week across video, email, community and satellites, then cut back to the number you wrote when nothing was at stake. Write the sentence you will repeat to yourself when it feels like too much: I said a five-day window, then I stop.",
+              "m": 15
+            },
+            {
+              "t": "Write the refund policy in plain words and put it in three places a nervous buyer will look: the page, the receipt, and the delivery email. An easy-to-find refund policy raises sales and gets used far less than you fear, because the fear it removes is the one blocking the purchase.",
+              "m": 15
+            },
+            {
+              "t": "Approve the editor's cut in one consolidated pass of timecoded notes, produce the thumbnail in the template, write the metadata, and schedule the episode for tomorrow morning.",
+              "m": 50
+            }
+          ],
+          "platform": [],
+          "lever": "Decide the number of asks before the nerves arrive. From the inside, every launch feels either shameless or invisible, and neither feeling is data.",
+          "deliverable": "Checkout and delivery fixes shipped from real order behaviour, an ask count inside the written trust budget, a plain refund policy in three places, and the launch video scheduled"
+        },
+        {
+          "day": 307,
+          "dow": "Sat",
+          "title": "Public launch: video live, email 2 out, then reply to every buyer by name",
+          "focus": "Publish",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Publish and run the first hour: one link and one sentence in the pinned comment, the same link in the top two description lines, and an honest answer to the first product question including the part about who should not buy it. Answering that publicly does more for sales than the sales page does.",
+              "m": 25
+            },
+            {
+              "t": "Send launch email 2, the proof email built from what beta buyers actually said, then post once to your community tab and once to each satellite - written in that platform's language rather than the same paragraph pasted three times.",
+              "m": 25
+            },
+            {
+              "t": "Publish the screen demo as a vertical with a hook that shows the inside of the product in the first two seconds. On a launch day, the asset that shows the thing outperforms the asset that describes it.",
+              "m": 15
+            },
+            {
+              "t": "Reply personally to every buyer today, by name, with one question: what made you buy this. Four minutes each, and those sentences become the headline of the next launch. Buyers who hear back from a human also refund far less.",
+              "m": 20
+            },
+            {
+              "t": "Then close the laptop for the evening and do not refresh anything. Watching the number does not move the number, and the day-one shape of a small launch tells you almost nothing about the week.",
+              "m": 10
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the episode with one product link pinned and the honest who-should-not-buy answer given in the comments"
+            },
+            {
+              "p": "Shorts",
+              "a": "Post the demo vertical showing the inside of the product in the first two seconds"
+            },
+            {
+              "p": "Newsletter",
+              "a": "Send launch email 2, the proof email built from real beta buyer sentences"
+            }
+          ],
+          "lever": "Day one of a small launch is mostly noise. The signal is what buyers write back when you ask them why they bought.",
+          "deliverable": "The episode live, launch email 2 and satellite posts out, a demo vertical published, and a personal reply plus a why-you-bought answer from every day-one buyer"
+        },
+        {
+          "day": 308,
+          "dow": "Sun",
+          "title": "Light day: read the funnel in four numbers, then be honest about how it felt",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            {
+              "t": "Fill four numbers into the dashboard - sales page views, checkout starts, completed purchases, refunds - and compute the two ratios: page to checkout, and checkout to purchase. They fail for opposite reasons. A weak page-to-checkout ratio is a page and promise problem; a weak checkout-to-purchase ratio is price, trust or friction. Fixing the wrong one costs you a week and some money.",
+              "m": 20
+            },
+            {
+              "t": "Count unsubscribes against a normal week and read the comment tone under the launch video against your last three videos. Some unsubscribes are simply the price of selling anything at all. A spike combined with a change in comment tone is the actual warning sign, and it is the only one worth acting on.",
+              "m": 10
+            },
+            {
+              "t": "Write five honest lines about the week: the cringe, the refreshing, whether you undersold from nerves, whether you asked more often than you promised. Note the reality too - a first launch to a small list commonly lands in single or low double digit sales, which is directional rather than a promise. Launch one buys you a working machine and a list of real buyers.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Page-to-checkout and checkout-to-purchase break for opposite reasons. Reading them apart is the difference between rewriting your page and dropping your price for nothing.",
+          "deliverable": "Four funnel numbers with both ratios logged in the dashboard, an unsubscribe and comment-tone read, and five honest lines about how selling actually felt"
+        }
+      ]
+    },
+    {
+      "week": 45,
+      "phase": "Monetize",
+      "theme": "Membership and community monetization",
+      "goal": "Close the launch properly, then build the only revenue that arrives without you asking every month: a membership priced on work you already do, with an obligation small enough that you can still keep it on a bad week in month nine.",
+      "milestone": "The cart is closed on time with a one-page debrief written, memberships are open with two tiers at most, and the first members have been welcomed by name into a space that already has something in it.",
+      "kpi": "Founding member count, and more importantly the weekly minutes your member promise actually costs - measured on a real week rather than estimated on an optimistic afternoon.",
+      "watchOut": "Promising perks that require new work every week. A membership is a 52-week obligation signed in one enthusiastic hour, and the version that quietly kills channels is the one that adds an exclusive weekly video on top of everything you already make.",
+      "days": [
+        {
+          "day": 309,
+          "dow": "Mon",
+          "title": "Last call, close the cart tonight, and write the debrief while it still stings",
+          "focus": "Business",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Send launch email 4, the last call, at the hour your list actually opens email rather than the hour you happen to be free. State precisely what changes at midnight - the founding price ends, or the window closes - and what a late buyer should do instead. Then honour it exactly. A deadline you extend once is a deadline nobody believes again.",
+              "m": 20
+            },
+            {
+              "t": "Close the cart at the time you said, to the minute, and change the page to say what is now true: closed until a stated date, or open at the higher price. An abandoned page still saying launch ends tonight two weeks later is worse than no page.",
+              "m": 10
+            },
+            {
+              "t": "Write the one-page debrief today, while the details are sharp: the four funnel numbers, revenue, hours spent this week, revenue per hour, refunds, unsubscribes, the two things that broke, the one thing that worked better than you expected, and the three changes v2 needs. In ten days you will remember a story instead of facts, and stories do not tell you what to fix.",
+              "m": 35
+            },
+            {
+              "t": "Decide the product's future in one written line: evergreen on the page from today, or a repeated launch on a date you choose now. Both work. Drifting between them - a page that exists but is never mentioned - is the option that earns nothing and still costs maintenance.",
+              "m": 15
+            },
+            {
+              "t": "Read the why-you-bought replies collected on Day 307 and paste the three best sentences into the sales page as new headline candidates. Buyers wrote your next launch's copy for free and it is sitting unread in your inbox.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "Newsletter",
+              "a": "Send the last-call email stating exactly what changes at midnight, then close the cart at that time"
+            }
+          ],
+          "lever": "Write the debrief while it still stings. Memory smooths a launch into a narrative within a fortnight, and narratives are useless for deciding what to change.",
+          "deliverable": "The cart closed on time, a one-page launch debrief including revenue per hour, a written evergreen-or-relaunch decision, and three buyer sentences promoted onto the page"
+        },
+        {
+          "day": 310,
+          "dow": "Tue",
+          "title": "Choose one membership model, then write a promise you can keep for 52 weeks",
+          "focus": "Business",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Write out the three honest models and pick exactly one. Access: you, closer - questions answered, a call, a direct line, and it is capped because your hours are. Utility: an ongoing thing that keeps being useful - the files, the archive, the tools, updated. Identity and community: a room worth being in because of the other people in it. Choosing two is the standard way to deliver neither.",
+              "m": 25
+            },
+            {
+              "t": "Run every perk through the no-new-work test: keep only what falls out of work you already do - the raw footage, the outtakes, the full research notes, the product files from Day 298, early access, the longer version of the community post. Any perk needing an hour of new work each week must be the actual reason people join, or it gets deleted today rather than resented in March.",
+              "m": 25
+            },
+            {
+              "t": "Write the weekly member promise as one sentence containing a number and a day of the week. Then multiply the work by 52 and read it again as though you have a cold, a busy work month and no enthusiasm. Then cut it by a third. The cut version is the promise.",
+              "m": 15
+            },
+            {
+              "t": "Package and script this week's episode, and deliberately keep the membership out of the script. You have asked this audience for money twice in nine days; this week's video pays some of that back before Saturday's quiet open.",
+              "m": 35
+            }
+          ],
+          "platform": [],
+          "lever": "A membership is a subscription to your obligation, not to your content. Price the promise you can keep on your worst week, not the one you can imagine on your best.",
+          "deliverable": "One chosen membership model, a perk list that survives the no-new-work test, a 52-week promise cut by a third, and the episode packaged and scripted"
+        },
+        {
+          "day": 311,
+          "dow": "Wed",
+          "title": "Record the episode, the evergreen member welcome, and the first members-only piece",
+          "focus": "Record",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Record the episode as normal, and give it your full effort. The strongest membership pitch you will ever make is a free video good enough that somebody wonders what else you make.",
+              "m": 50
+            },
+            {
+              "t": "Film a 90-second member welcome that says what this is, what arrives and when, and what it is not. Record it now, before there are members, so the person who joins in month eleven gets the same welcome as the person who joins on Saturday and you never have to remember to make it again.",
+              "m": 20
+            },
+            {
+              "t": "Record the first members-only piece so the tier is not empty on day one: the full unedited explanation you cut from this week's episode, or a walkthrough of how the video was actually made. An empty members tab is the most common reason a first cohort quietly leaves in month two.",
+              "m": 25
+            },
+            {
+              "t": "Hand off with notes and clearly mark the members-only take as a separate export, so it does not get folded into the public episode by an editor who has not been told a membership exists.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Never open a members area with nothing in it. Day one has to feel like a room somebody already lives in, or the founding cohort leaves before they have paid twice.",
+          "deliverable": "The episode recorded, an evergreen 90-second member welcome filmed, and the first members-only piece in the can as a separate export"
+        },
+        {
+          "day": 312,
+          "dow": "Thu",
+          "title": "Build two tiers, cap the expensive one, and time the obligation for real",
+          "focus": "Build",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Choose the surface honestly, based on where your audience already spends time rather than which fee is lowest: your channel's native membership feature if you qualify and your people live on the platform, a paid tier on the email tool from Day 173 if your promise is mostly written, or a paid community space if the promise is really other members. Moving later is expensive, so decide on evidence.",
+              "m": 25
+            },
+            {
+              "t": "Build exactly two tiers. A low one anybody in your audience can afford, carrying the utility and the identity, running entirely on work you already do. A higher one carrying access - the thing that costs your hours - with a stated seat cap, because your hours have a cap whether or not you write one. Three tiers looks generous and reliably splits your attention.",
+              "m": 25
+            },
+            {
+              "t": "Put the member obligation in the calendar as a named recurring block, then actually run one week of it this week with a timer. If the promise says 60 minutes and the real week takes 150, fix the promise now while nobody is paying, not in month four when forty people are.",
+              "m": 25
+            },
+            {
+              "t": "Write the join page: who it is for, what arrives and when, what it explicitly is not, a cancel-anytime line in your own words, and the founding-member note that this price is locked for the people who join early. The locked price is the honest version of urgency and it costs you nothing today.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Two tiers, one capped. The cheap tier must run on work you already do; the expensive tier spends your hours, so a seat count is the only honest way to sell it.",
+          "deliverable": "A membership surface chosen on audience evidence, two tiers built with the higher one capped, a calendared obligation block timed on a real week, and a written join page"
+        },
+        {
+          "day": 313,
+          "dow": "Fri",
+          "title": "Build the first-week member path, rehearse a 15-second ask, and schedule",
+          "focus": "Build",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Build the path a new member walks in their first week: the welcome message, where things live, what to do first, and one small thing they can do in the first ten minutes. A member who does nothing in week one cancels in week six, and the fix is a task, not more content.",
+              "m": 25
+            },
+            {
+              "t": "Write and rehearse the in-video membership ask at 15 seconds: name who it is for, name what they get, name the price, stop. No talk of supporting the channel and no mention of what you need. People pay for a thing they want, not for your feelings about needing help, and the second framing attracts members who churn.",
+              "m": 15
+            },
+            {
+              "t": "Set the plumbing: join link in the description and the pinned comment, a members line in the channel About, a saved reply for the how-do-I-join question, and a cancellation email that says thank you and asks one question. The cancellation question is the highest-value feedback you will ever get for free.",
+              "m": 25
+            },
+            {
+              "t": "Approve the editor's cut with one consolidated pass of timecoded notes, produce the thumbnail, write the metadata, and schedule the episode.",
+              "m": 40
+            }
+          ],
+          "platform": [],
+          "lever": "Ask for support and you get charity that churns. Name the thing, the person and the price and you get members who renew without thinking about it.",
+          "deliverable": "A first-week member onboarding path, a rehearsed 15-second ask, join links live in four places with a cancellation question, and the episode scheduled"
+        },
+        {
+          "day": 314,
+          "dow": "Sat",
+          "title": "Publish, open memberships quietly, and welcome every founder by name",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the first hour as usual, then open memberships without a launch: one sentence in the pinned comment and the join link in the description. You ran a product launch nine days ago. This one opens like a door, not a parade, and the restraint is what keeps the last one from souring.",
+              "m": 25
+            },
+            {
+              "t": "Tell the people most likely to want it, where they already are: a community post written specifically for the people who comment every week, and one email to the segment that opened your last three sends rather than to the whole list. The rest of the list finds out when they are ready.",
+              "m": 20
+            },
+            {
+              "t": "Publish one vertical from the episode and one from the members-only footage that shows what members get without giving the whole thing away. A glimpse of the room sells the room.",
+              "m": 20
+            },
+            {
+              "t": "Welcome every joiner personally today by name and ask one question: what made you join. Then post the first members-only piece so the tier is full from the hour it opens. These two actions decide your month-three retention more than the perks list does.",
+              "m": 25
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the episode and open memberships with one sentence in the pinned comment and the join link in the description"
+            },
+            {
+              "p": "Community",
+              "a": "Post the membership open specifically to weekly commenters, and post the first members-only piece inside the tier"
+            },
+            {
+              "p": "Shorts",
+              "a": "Publish one vertical from the episode and one glimpse of the members-only footage"
+            }
+          ],
+          "lever": "Open the second offer quietly. Two loud launches inside a fortnight teaches an audience that your channel has become a shop, and that lesson is hard to unteach.",
+          "deliverable": "The episode live, memberships open with links in four places, two verticals out, and every founding member welcomed by name with the first members-only piece posted"
+        },
+        {
+          "day": 315,
+          "dow": "Sun",
+          "title": "Light day: measure minutes per member and write the kill condition",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Log founding member count, and beside it the minutes the member promise actually cost you this week. Revenue per member matters less right now than minutes per member, because that second number decides whether this thing is still alive in month six.",
+              "m": 15
+            },
+            {
+              "t": "Write the kill condition while you are calm and nobody has paid you much: the member count below which you close the tier at the 90-day mark, and the weekly-minutes number above which you cut a perk rather than cut sleep. Diary both dates now.",
+              "m": 15
+            },
+            {
+              "t": "Add a membership row and a product row to the dashboard from Day 263 so both appear in the Sunday read from now on. Two extra rows today means you stop opening three tabs to answer a question you will ask every week for the next year.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Track minutes per member from week one. Memberships rarely die of a low price; they die of an obligation that grows quietly until Sunday stops being yours.",
+          "deliverable": "Founding member count logged beside real weekly minutes, a dated kill condition for the tier, and product and membership rows added to the weekly dashboard"
+        }
+      ]
+    },
+    {
+      "week": 46,
+      "phase": "Monetize",
+      "theme": "Rates, negotiation, contracts, and getting paid",
+      "goal": "Turn sponsorship from a hopeful conversation into a priced, papered, collectible transaction: a rate card with a calculated floor, four sentences you can say without flinching, a one-page agreement, and an invoice process that gets paid without an awkward phone call.",
+      "milestone": "A rate card with three packages and a written floor exists, a one-page agreement template and a red-flag list are saved in the studio OS folder, and the rate card has gone out to every warm contact in the tracker.",
+      "kpi": "How many live conversations reach a stated number, and your median reply speed to inbound measured in hours - replying inside a day is the cheapest advantage a small channel has over a big one.",
+      "watchOut": "Discounting before anybody has objected. The first time a brand goes quiet after you name a price you will decide the price was wrong. Usually it was budget cycles, timing, or a person who left. Dropping your number before you get an actual no teaches every future negotiation where your real floor is.",
+      "days": [
+        {
+          "day": 316,
+          "dow": "Mon",
+          "title": "Build a rate card with a floor you calculated instead of guessed",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Cost the work honestly. List every hour a sponsored integration actually consumes: the intro call, reading the brief, writing the read, the extra takes, editing that segment, up to two approval rounds, the revisions, invoicing and chasing. Multiply the total by the hourly number that makes it worth an evening you do not get back. That is your floor, and for most people it lands higher than they expected.",
+              "m": 25
+            },
+            {
+              "t": "Build the audience-value anchor second: your typical 30-day views across the last ten videos, and what that many views of genuine attention is worth to a business. Sponsor pricing is often discussed as a cost per thousand views, and small engaged channels sit in a wide band that varies hugely by niche and buying power. Treat every number you read as directional, use it to sanity-check your floor, and never let it set your price for you.",
+              "m": 20
+            },
+            {
+              "t": "Write three packages instead of a menu: a mention, an integration, and a dedicated video. Each with exact deliverables, exact placement, what usage rights are included, and one price. A buyer choosing between three packages is deciding which. A buyer reading eleven line items is deciding whether, and negotiating every line on the way.",
+              "m": 30
+            },
+            {
+              "t": "Clear the outreach tracker from Day 284: reply to everything sitting unanswered, and give every open conversation a dated next action. A tracker without dates is a list of people you are slowly disappointing.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Price from a calculated floor, not from what you feel you are worth. Floors survive nerves and awkward pauses; self-esteem does not.",
+          "deliverable": "A rate card with three packages, a calculated hourly floor, an audience-value sanity check, and every tracker conversation carrying a dated next action"
+        },
+        {
+          "day": 317,
+          "dow": "Tue",
+          "title": "Learn the four sentences of a negotiation, then package and script",
+          "focus": "Script",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Write the four sentences and learn them by heart. The number with a reason: my integration package is X and here is exactly what it includes. The scope trade: I can work to that budget by moving to the shorter placement, not by cutting the price. The silence rule: state the number and then stop talking. The walk-away: that is below what makes this worth making, so if the budget changes, come back to me.",
+              "m": 30
+            },
+            {
+              "t": "Update the three reply scripts from Day 287 with your real numbers, then add two more. The free-product offer: politely no, unless the product exceeds your floor and you genuinely wanted it anyway. The pay-on-performance offer: no, because performance pricing moves their risk onto you while they keep the upside.",
+              "m": 20
+            },
+            {
+              "t": "Package and script this week's episode. Keep the business week out of the video entirely unless your lane is business - your audience should not be able to tell from the content which week of this plan you are in.",
+              "m": 45
+            }
+          ],
+          "platform": [],
+          "lever": "Name the number, then stop talking. The pause is uncomfortable for exactly as long as it takes the other person to answer, and whoever fills it first negotiates against themselves.",
+          "deliverable": "Four rehearsable negotiation sentences, five reply scripts updated with real numbers, and the episode packaged and scripted"
+        },
+        {
+          "day": 318,
+          "dow": "Wed",
+          "title": "Record the episode, then say your rate out loud until you stop apologising",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            {
+              "t": "Record the episode.",
+              "m": 55
+            },
+            {
+              "t": "Record yourself on your phone saying your three prices out loud, ten times, as though a brand manager just asked. Listen back and mark every hedge: just, only, I think, roughly, is that okay, we could probably. Re-record until each price is a statement with a full stop after it. This feels ridiculous and it is the highest-paid twenty minutes in the week.",
+              "m": 20
+            },
+            {
+              "t": "Refresh the spec integration from Day 283 with a 45-second version for something you have genuinely started using since. A sample that is four months old undersells the craft you have built since the brand system in week 37.",
+              "m": 15
+            },
+            {
+              "t": "Hand off with timecoded notes and mark the vertical moments so Saturday's assets are already chosen.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Hedge words cost real money. The same price said as a statement and said as a question gets two different answers out of the same budget.",
+          "deliverable": "The episode recorded, a hedge-free phone recording of your three prices, and a refreshed 45-second sample integration for the media kit"
+        },
+        {
+          "day": 319,
+          "dow": "Thu",
+          "title": "Write the eight clauses that matter and the red-flag list beside them",
+          "focus": "Business",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Write the eight clauses that decide whether a deal is good. Deliverables and exact placement. Usage rights: where else they may run your video and for how long. Exclusivity: which categories you cannot work with and for how many weeks. Payment terms and any deposit. Approval rounds capped at two with a stated turnaround. A kill fee if they cancel after you have filmed. Your right to disclose the partnership. And who owns the footage afterwards.",
+              "m": 40
+            },
+            {
+              "t": "Turn those into a one-page agreement template in plain language, with blanks for the variables, saved in the studio OS folder from Day 196. A one-pager gets signed by a small brand this month. A ten-page contract gets forwarded to a legal department and dies quietly there.",
+              "m": 25
+            },
+            {
+              "t": "Write the red-flag list and keep it beside the rate card: perpetual usage rights at no extra fee, unlimited revisions, exclusivity with no compensation and no end date, payment contingent on performance, approval over the whole video rather than the sponsored segment, and any request that you not disclose. Give each flag a one-line response you can send without rewriting it under pressure.",
+              "m": 25
+            },
+            {
+              "t": "Write the limits of all this at the top of the file: a template is a starting point, not legal advice, and for anything with real money or a long exclusivity attached, an hour with a professional in your own country is cheap insurance. Then note your own threshold - the deal size above which you make that call.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Usage rights and exclusivity are where small creators quietly lose money. A cheap deal that locks a whole category for six months can cost more than the deal ever paid.",
+          "deliverable": "A one-page plain-language agreement template, an eight-clause checklist, and a red-flag list with a one-line response written for each flag"
+        },
+        {
+          "day": 320,
+          "dow": "Fri",
+          "title": "Build the invoice and the chase sequence, then approve the cut and schedule",
+          "focus": "Business",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Build the invoice template with the fields that actually get paid: invoice number, issue and due dates, their purchase order or reference if they use one, the deliverable described the way their finance system will recognise it, the payment terms, your payment details, and the late fee you would actually enforce. A missing reference number is the single most common reason an invoice sits untouched for a month.",
+              "m": 30
+            },
+            {
+              "t": "Write the chase sequence and save it as a dated template: invoice on the day of delivery, a friendly nudge the day after terms expire, a firmer note a week later addressed to a named human rather than an inbox, and a phone call at day 45. Chasing is a process, not a confrontation, and processes are not awkward to run.",
+              "m": 20
+            },
+            {
+              "t": "Sort the money before it arrives: a separate account for channel income, a fixed percentage moved aside for tax on the day anything lands, and a one-page running sheet of income and expenses. Nobody has ever built this system happily in a rush at tax time.",
+              "m": 25
+            },
+            {
+              "t": "Approve the editor's cut with one consolidated pass of timecoded notes, produce the thumbnail, write the metadata, and schedule the episode.",
+              "m": 30
+            }
+          ],
+          "platform": [],
+          "lever": "Invoicing is a system, not a confrontation. Terms agreed up front plus a dated chase sequence gets you paid without a single difficult conversation.",
+          "deliverable": "An invoice template with terms, a dated four-step chase sequence, a separate account with a tax set-aside rule, and the episode scheduled"
+        },
+        {
+          "day": 321,
+          "dow": "Sat",
+          "title": "Publish, then send the rate card to every warm contact with new proof attached",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the first hour: pinned comment, reply to the first fifteen comments, check the retention of the opening thirty seconds against your last three videos while it is fresh.",
+              "m": 25
+            },
+            {
+              "t": "Update the media kit from Day 282 with three things that did not exist a month ago: current 30-day view ranges, the refreshed sample integration from Day 318, and the fact that your audience has now bought something directly from you. An audience that has paid you money is the most persuasive line a small media kit can carry, and almost no channel your size can write it.",
+              "m": 25
+            },
+            {
+              "t": "Send the rate card to every warm contact in the tracker - the interested, the not-now, and the ones who went quiet after a friendly first reply. A new number and genuinely new proof is a legitimate reason to reappear, and the not-nows are the warmest list you own.",
+              "m": 25
+            },
+            {
+              "t": "Publish one vertical from this week's episode and one satellite post, so the business week still ends with the channel doing its actual job.",
+              "m": 15
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the episode and run the first-hour comment pass"
+            },
+            {
+              "p": "Shorts",
+              "a": "Publish the vertical marked during Wednesday's shoot"
+            },
+            {
+              "p": "X",
+              "a": "Post the week's satellite piece in that platform's own format, not a pasted description"
+            }
+          ],
+          "lever": "A not-now from six weeks ago is the warmest list you have. New proof is your permission to reopen a conversation that never actually said no.",
+          "deliverable": "The episode live, a media kit updated with real buyer proof, the rate card sent to every warm contact, and a vertical plus a satellite post published"
+        },
+        {
+          "day": 322,
+          "dow": "Sun",
+          "title": "Light day: count conversations that reached a number, then write your no list",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Count the pipeline in three honest columns: conversations open, conversations that reached a stated number, deals closed. Only the middle column is under your control this month, so judge yourself on that one and let the third arrive when budgets do.",
+              "m": 15
+            },
+            {
+              "t": "Measure your median reply speed to inbound across the last ten emails. Small channels beat bigger ones on responsiveness far more often than on audience size. If your median is over a day, put a fixed 15-minute inbox slot on two weekdays and treat it as part of production.",
+              "m": 10
+            },
+            {
+              "t": "Write your no list while nobody is offering you anything: the categories you will not take money from, the floor you will not go under, and the two conditions under which you decline a deal that clears the floor anyway. Every rule written with money already on the table bends toward the money.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Write the no list before the first real offer arrives. Rules made with cash on the table are not rules, they are negotiations you have already lost.",
+          "deliverable": "A three-column pipeline count, a measured median reply speed with a fix booked if it is slow, and a written no list saved beside the rate card"
+        }
+      ]
+    },
+    {
+      "week": 47,
+      "phase": "Monetize",
+      "theme": "Diversify: newsletter sponsors, licensing, brand work",
+      "goal": "Stop treating the channel as the only inventory you own. The email list, the footage archive and the studio itself are three separate assets, each sold to a different buyer in a different way, and each one is insurance against the month a single stream goes quiet.",
+      "milestone": "A newsletter sponsor slot is specified and priced on opens, a licensing rate and canned reply exist beside a logged clip library, a one-page service offer with a portfolio is live, and a revenue sheet shows every stream with its own revenue per hour.",
+      "kpi": "Revenue per hour by stream on the one-page sheet, plus the concentration check: what share of the last 90 days of income came from a single source.",
+      "watchOut": "Starting four businesses in one week. All four of these are real, and running all four at once means none of them get the follow-up that turns an enquiry into money. Pick the one that fits the week you actually have and put the other three on a dated shelf.",
+      "days": [
+        {
+          "day": 323,
+          "dow": "Mon",
+          "title": "Specify one newsletter sponsor slot and price it on opens, not subscribers",
+          "focus": "Business",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Audit the list you started on Day 173 as an advertising product: total subscribers, how many actually opened the last five sends, and which two topics produced the highest reply rates. The openers are the inventory you can deliver. The subscriber count is a number sponsors have already learned to discount, so quoting it first marks you as new.",
+              "m": 25
+            },
+            {
+              "t": "Specify exactly one slot and no more: its position in the email, roughly 60 to 80 words, written by you in your own voice from the brand's brief rather than pasted from their copy deck, with a single link. One well-written slot outsells three pasted blocks and keeps the email worth opening next week.",
+              "m": 20
+            },
+            {
+              "t": "Price it directionally. Newsletter slots are commonly discussed as a cost per thousand opens, in a band that swings widely with niche and audience buying power - treat any figure you find as directional rather than a rate. Set your number, write the floor beneath it, and accept openly that the first two sponsors are priced to buy case studies, not to maximise the fee.",
+              "m": 20
+            },
+            {
+              "t": "Write two rules at the top of the sheet - you only run things you would use, and every sponsored send is labelled at the top of the email - then list eight plausible sponsors, starting with companies already advertising in the newsletters your own audience reads. They have the budget line and the habit already.",
+              "m": 25
+            }
+          ],
+          "platform": [],
+          "lever": "Sell opens, not subscribers. Quoting the number you can actually deliver makes you the honest option in an inbox full of inflated media kits.",
+          "deliverable": "A newsletter slot specification with word count and placement, a price with a floor set on opens, two written rules, and eight named plausible sponsors"
+        },
+        {
+          "day": 324,
+          "dow": "Tue",
+          "title": "Bundle three cross-platform packages, then package and script",
+          "focus": "Business",
+          "minutes": 95,
+          "tasks": [
+            {
+              "t": "Build three packages out of things you already make. Starter: a newsletter slot plus one vertical. Standard: a video integration plus a newsletter slot. Full: the integration, the slot, two verticals, and permission for the brand to use the video on their own channels for a stated window. One price each. Combine the assets you were already producing and the sale gets simpler while the number gets bigger.",
+              "m": 35
+            },
+            {
+              "t": "Write the usage-rights line into all three packages, because it is the clause brands want most and the one small creators hand over free. Their own paid use of your video is a separate fee with a stated term and a stated set of channels. Silence on this point is not generosity, it is an unpriced gift.",
+              "m": 15
+            },
+            {
+              "t": "Package and script this week's episode. Return to a straight audience-serving topic from the idea bank you built on Day 18 - after five monetization weeks the library needs a video that exists for no commercial reason at all.",
+              "m": 45
+            }
+          ],
+          "platform": [],
+          "lever": "Three packages, one number each. A menu invites negotiation on every line; a package invites a choice between yeses.",
+          "deliverable": "Three priced cross-platform packages with usage-rights terms written into each, and the episode packaged and scripted from the idea bank"
+        },
+        {
+          "day": 325,
+          "dow": "Wed",
+          "title": "Record the episode, then shoot ten deliberately generic shots for a clip library",
+          "focus": "Record",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Record the episode.",
+              "m": 50
+            },
+            {
+              "t": "While the set is still lit, shoot ten deliberately generic shots: hands working, the tool in use, a screen scrolling, a slow close-up of the object your niche cares about, an over-the-shoulder. Generic is the entire point. Shots with no dialogue, no dates and no faces you lack permission for are the ones with a commercial life measured in years.",
+              "m": 25
+            },
+            {
+              "t": "Start the clip library properly: one folder, a naming convention that describes what is in the shot rather than which day you filmed it, and a rights column noting who appears and whether you have their written permission. A clip you cannot prove you own is a clip you cannot license, no matter how good it looks.",
+              "m": 20
+            },
+            {
+              "t": "Hand off with timecoded notes and mark this week's verticals.",
+              "m": 10
+            }
+          ],
+          "platform": [],
+          "lever": "Shoot generic on purpose. The clips with the least personality in them are the ones that keep earning long after the video they came from stops.",
+          "deliverable": "The episode recorded, ten licensable generic shots captured while the set was lit, and a clip library started with a naming convention and a rights column"
+        },
+        {
+          "day": 326,
+          "dow": "Thu",
+          "title": "Turn the studio into a service: one page, three packages, one client a month",
+          "focus": "Business",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Write the licensing rate and the canned reply for the request that arrives sooner than you expect - a brand, a broadcaster or another creator asking to use your clip. Set a simple structure: a fee for a defined use over a defined term, credit required, no exclusivity by default, and a flat no to perpetual worldwide rights at a small fee. Saved as a canned reply, a two-minute answer never becomes a two-week deliberation.",
+              "m": 25
+            },
+            {
+              "t": "Build the service offer. You can now film, edit and package video to a standard most local businesses cannot buy easily, and they pay considerably more for that than they pay for a mention. Write one page: three packages, the turnaround, exactly what you need from the client, and the price.",
+              "m": 30
+            },
+            {
+              "t": "Build the portfolio from what already exists: the three videos that best show the craft, the refreshed sample integration from Day 318, and one before-and-after from the library refresh in week 35. Put it on the same page as the media kit so one link answers every question a buyer has.",
+              "m": 25
+            },
+            {
+              "t": "Write the capacity rule before you sell any of it: at most one client project a month, never during a launch week, and a turnaround you can genuinely hit in evenings. Service work pays fastest and eats channels fastest, and the written cap is the only thing that keeps the channel the main asset instead of the marketing for a small agency you did not mean to start.",
+              "m": 25
+            }
+          ],
+          "platform": [],
+          "lever": "Your studio is worth more to a local business than your audience is. Service work pays immediately and compounds nothing, so it needs a written cap or it consumes the thing that created it.",
+          "deliverable": "A licensing rate with a canned reply, a one-page service offer with three packages and a portfolio, and a written capacity rule"
+        },
+        {
+          "day": 327,
+          "dow": "Fri",
+          "title": "Build the revenue sheet, run the concentration check, then schedule",
+          "focus": "Business",
+          "minutes": 105,
+          "tasks": [
+            {
+              "t": "Build a one-page revenue sheet with one row per stream: platform revenue, affiliates, the product, the membership, sponsorship, services, licensing. For each row put this month's actual money, the hours it took, and revenue per hour. Estimate nothing. Leave a blank where you do not know and go find the number, because the blanks are usually where the unpleasant answers live.",
+              "m": 30
+            },
+            {
+              "t": "Run the concentration check: what share of the last 90 days came from one source. Any stream above roughly half your income is a boss you never interviewed, whether it is a platform, a single sponsor or one product. Write down which stream you would genuinely be in trouble without, and what you would do in the first week without it.",
+              "m": 20
+            },
+            {
+              "t": "Compare all of it against the dated 90-day sequence you committed to on Day 278: which of the three chosen streams actually happened, which quietly did not, and which unplanned one showed up anyway. Adjust the plan to the evidence, not the evidence to the plan - the unplanned stream is frequently the real business.",
+              "m": 20
+            },
+            {
+              "t": "Approve the editor's cut with one consolidated pass of timecoded notes, produce the thumbnail, write the metadata, and schedule the episode.",
+              "m": 35
+            }
+          ],
+          "platform": [],
+          "lever": "Revenue per hour ranks streams honestly. The biggest number on the sheet is often the worst business on it, once you divide it by the evenings it quietly consumed.",
+          "deliverable": "A one-page revenue sheet with revenue per hour by stream, a written concentration finding, the 90-day sequence corrected against evidence, and the episode scheduled"
+        },
+        {
+          "day": 328,
+          "dow": "Sat",
+          "title": "Publish, send eight package emails in one sitting, and make licensing findable",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            {
+              "t": "Publish and run the first hour: pinned comment, first fifteen replies, and note whether the comments feel like your channel again after five weeks of selling. That read is data, not sentiment.",
+              "m": 25
+            },
+            {
+              "t": "Send eight emails in one sitting at roughly four minutes each: five to warm newsletter and brand contacts, three to new names from Day 323, each carrying the three packages and one specific line about why them. Log every send with a dated follow-up in the tracker, because the follow-up is where these deals actually close.",
+              "m": 30
+            },
+            {
+              "t": "Make licensing findable: one line in your channel About, one line in the video description, and one satellite post saying clips are available to license with an email address attached. Most licensing enquiries arrive purely because somebody could work out how to ask.",
+              "m": 15
+            },
+            {
+              "t": "Publish one vertical, then spend twenty minutes replying to the week's comments. After five monetization weeks this is the block that keeps the channel feeling like a channel rather than a storefront with videos attached.",
+              "m": 20
+            }
+          ],
+          "platform": [
+            {
+              "p": "YouTube",
+              "a": "Publish the episode and add the clips-available-to-license line to the description and channel About"
+            },
+            {
+              "p": "Shorts",
+              "a": "Publish the vertical marked on Day 325"
+            },
+            {
+              "p": "LinkedIn",
+              "a": "Post the service offer and licensing availability where local businesses and brand managers actually read"
+            }
+          ],
+          "lever": "Make it findable. Licensing and service enquiries come from people who already want to pay you and cannot work out how to ask.",
+          "deliverable": "The episode live, eight package emails sent and logged with dated follow-ups, licensing availability posted in three places, and a vertical published"
+        },
+        {
+          "day": 329,
+          "dow": "Sun",
+          "title": "Light day: shelve two streams with dates and prepare the week 48 audit column",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            {
+              "t": "Rank the streams by revenue per hour and, beside that, by how much of your attention each one demanded this month. Then shelve two with a written date to reconsider. Shelved, not killed - four half-run experiments earn less than one properly followed up, and the shelf is what makes that choice survivable.",
+              "m": 15
+            },
+            {
+              "t": "Say the honest part out loud: most of these streams pay small at first, and diversification never shows up as a spectacular month. It shows up as the quarter a sponsor disappears and your income barely moves. If you were expecting the first version to feel like a business, that expectation is the thing to adjust, not the plan.",
+              "m": 10
+            },
+            {
+              "t": "Set up next week's audit before you close the laptop: add an earnings-by-video column to the dashboard - affiliate clicks, product sales, list signups - for every video older than 90 days. Week 48 opens with a question about which videos are still earning, and it should start with data on the screen rather than an hour of searching.",
+              "m": 15
+            }
+          ],
+          "platform": [],
+          "lever": "Diversification is never felt as a good month. It is felt as an absent disaster, so judge it by what happens the quarter one stream goes quiet.",
+          "deliverable": "Streams ranked by revenue per hour with two dated shelf decisions, and an earnings-by-video column prepared in the dashboard for the week 48 audit"
+        }
+      ]
+    }
+  ]
+}

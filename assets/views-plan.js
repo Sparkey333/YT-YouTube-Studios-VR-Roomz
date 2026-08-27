@@ -126,7 +126,7 @@ A.views[''] = function () {
 };
 
 function qlink(ic, t, s, href) {
-  return '<a class="stat" href="' + href + '" style="text-decoration:none;display:block">' +
+  return '<a class="stat" href="' + href + '" style="display:block">' +
     '<div class="row" style="gap:8px">' + A.icon(ic, 15) + '<b style="font-size:13.5px">' + esc(t) + '</b></div>' +
     '<div class="s" style="margin-top:4px">' + esc(s) + '</div></a>';
 }

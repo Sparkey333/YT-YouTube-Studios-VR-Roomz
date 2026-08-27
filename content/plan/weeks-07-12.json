@@ -1,0 +1,833 @@
+{
+  "weeks": [
+    {
+      "week": 7,
+      "phase": "Foundation",
+      "theme": "Publish #1: metadata, launch, and the first 48 hours",
+      "goal": "Get video 1 in front of actual humans with metadata that does real work, then run the first 48 hours as a checklist instead of a refresh loop. The view count will be small; the process you install this week is the part that compounds.",
+      "milestone": "Video 1 is public with a full description, chapters, end screen, playlist and pinned comment, and a written 48-hour debrief comparing what you predicted to what actually happened.",
+      "kpi": "Click-through rate and average view duration at the 48-hour mark, read once. Directional only: first videos land anywhere from low single-digit to low-teens CTR, and at this sample size the number is weather, not climate.",
+      "watchOut": "Refreshing analytics every twenty minutes and reading a first-day view count as a verdict on your ability. The other failure is publishing and going quiet - the first 48 hours is the one window where replying to every single comment costs you almost nothing.",
+      "days": [
+        {
+          "day": 43,
+          "dow": "Mon",
+          "title": "Publish week replaces idea day: write the description, chapters and pinned comment",
+          "focus": "Package",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Write the first two lines of the description to restate the title's promise in different words. That is all most viewers ever see, so treat it as a second title rather than a preamble.", "m": 20 },
+            { "t": "Write the rest of the description: four to six lines summarising what the video covers, plus only the links you genuinely have. Delete anything you copied from another channel out of habit.", "m": 20 },
+            { "t": "Scrub the export against the Day 29 outline and write a timestamp for each beat, starting at 00:00, naming each chapter with the words a viewer would type rather than an in-joke.", "m": 25 },
+            { "t": "Draft the pinned comment as a specific question about the decision point in the video, not 'let me know what you think'. Ask something a viewer can answer in six words.", "m": 15 },
+            { "t": "Write ten phrases a viewer might type to reach this video and check each one against YouTube autocomplete, keeping only the phrases the box confirms people actually type.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Run all ten candidate phrases through YouTube search and keep only the ones autocomplete confirms" }
+          ],
+          "lever": "The first two lines of a description are the only ones most people read. Write them as a second title, not as a run-up.",
+          "deliverable": "A finished description, a timestamped chapter list, a drafted pinned comment and a checked phrase list for video 1"
+        },
+        {
+          "day": 44,
+          "dow": "Tue",
+          "title": "Upload unlisted and run the pre-flight checklist while mistakes are still free",
+          "focus": "Publish",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Upload the Day 41 final export as unlisted, attach the Day 26 thumbnail, and paste in the title, description and chapters from yesterday.", "m": 20 },
+            { "t": "Open the unlisted link on your phone and watch it as a stranger would: thumbnail at feed size, first 15 seconds of audio, chapter marks in the scrubber, text readable at arm's length.", "m": 20 },
+            { "t": "Set the end screen so the subscribe element and one video element land over your outro rather than covering your last spoken sentence.", "m": 15 },
+            { "t": "Create the playlist this video belongs to, name it with words a viewer would search, and add the video as its first entry.", "m": 15 },
+            { "t": "Check the captions and fix every wrong word in the first 60 seconds at minimum, because that is the portion most likely to be watched with sound off.", "m": 15 },
+            { "t": "Schedule it for a named hour tomorrow, chosen because you can be at your phone for the two hours afterwards, and put that hour in your calendar as an event.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Upload unlisted, complete every metadata field, then schedule for a specific named hour tomorrow" }
+          ],
+          "lever": "Every first-video mistake is free while the video is unlisted and expensive the moment it is public. The unlisted watch-through on a phone is the entire point of this day.",
+          "deliverable": "Video 1 uploaded, captioned, playlisted, end-screened and scheduled for a named publish hour"
+        },
+        {
+          "day": 45,
+          "dow": "Wed",
+          "title": "Go live, then run the first three hours as a checklist rather than a refresh loop",
+          "focus": "Publish",
+          "minutes": 75,
+          "tasks": [
+            { "t": "Confirm the video went public by opening it in a logged-out browser window, and check the thumbnail and title render correctly next to other videos in a real feed.", "m": 10 },
+            { "t": "Pin your prepared comment, then reply to your own pinned comment with one extra detail that did not fit in the video.", "m": 10 },
+            { "t": "Send the link individually to the specific people you told about the channel. Separate messages, no group blast, and say exactly what you want them to tell you afterwards.", "m": 20 },
+            { "t": "Post it once to the satellite handle you claimed on Day 5, written as a standalone thought that stands up without the link, not as 'new video is up'.", "m": 15 },
+            { "t": "Reply to every comment that arrives in the first three hours, in full sentences, ending each reply with a question back.", "m": 15 },
+            { "t": "Write down the 48-hour numbers you expect - views, CTR, average view duration - seal them in a file, and close the analytics tab for the rest of the day.", "m": 5 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish video 1, pin the prepared comment and reply to every comment in the first three hours" },
+            { "p": "X", "a": "Post the video as a standalone idea with the link, leading with the point rather than the announcement" }
+          ],
+          "lever": "Predict before you measure. Writing down the numbers you expect turns the first read from an emotional event into a test of your own judgement.",
+          "deliverable": "Video 1 public with a pinned comment, personal shares sent, and a sealed written prediction of its 48-hour numbers"
+        },
+        {
+          "day": 46,
+          "dow": "Thu",
+          "title": "Hour 24: read four numbers, and only four",
+          "focus": "Analyze",
+          "minutes": 70,
+          "tasks": [
+            { "t": "Open the video's analytics and write down exactly four numbers: impressions, click-through rate, average view duration in seconds, and views. Write nothing else down.", "m": 15 },
+            { "t": "Open the audience retention graph and note the timestamp of the first steep drop. Do not diagnose it today - that is the whole of next week.", "m": 15 },
+            { "t": "Put the four numbers beside the prediction you sealed yesterday and write one line on where your judgement was wrong.", "m": 10 },
+            { "t": "Reply to every new comment and heart the ones that quote something from past the two-minute mark, because those are people who genuinely watched.", "m": 15 },
+            { "t": "Write one honest sentence about how the number makes you feel, then write what you would say to a friend who showed you the same number on their first video.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Reply to every comment and heart the ones quoting a specific moment past two minutes" }
+          ],
+          "lever": "Four numbers, once a day. Analytics checked hourly teaches you nothing and costs you the evening.",
+          "deliverable": "A 24-hour reading of four metrics, the first drop-off timestamp, and a written comparison against your prediction"
+        },
+        {
+          "day": 47,
+          "dow": "Fri",
+          "title": "Hour 48: write the launch debrief and grade your packaging against your video",
+          "focus": "Analyze",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Record the same four numbers at 48 hours and set them beside the 24-hour set, so you are reading the shape of the curve rather than its height.", "m": 15 },
+            { "t": "Open the traffic source breakdown and write down which single source delivered the most watch time - browse, suggested, search or external. That tells you what kind of video you actually made.", "m": 20 },
+            { "t": "Grade yourself with one rule: if click-through is weak, the title and thumbnail failed; if click-through is fine but view duration is short, the video failed. Write which one it was in one sentence.", "m": 20 },
+            { "t": "List the three things that would have been easier if you had done them before publishing, and add each to the pre-flight checklist you will reuse on video 2.", "m": 15 },
+            { "t": "Write the one sentence you wanted a viewer to say about this video, then check whether any comment says something close to it.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Read the traffic source breakdown and log which source delivered the most watch time" }
+          ],
+          "lever": "Weak click-through is a packaging problem. Strong click-through with short view duration is a video problem. Almost all wasted effort comes from fixing the wrong one.",
+          "deliverable": "A written launch debrief holding the 24 and 48-hour numbers, the dominant traffic source, and a packaging-or-video verdict"
+        },
+        {
+          "day": 48,
+          "dow": "Sat",
+          "title": "Choose video 2 from the bank using what the launch actually taught you",
+          "focus": "Research",
+          "minutes": 80,
+          "tasks": [
+            { "t": "Reopen the Day 19 scored idea bank and re-score the top ten rows against one new column: how close each is to the thing that just earned watch time on video 1.", "m": 25 },
+            { "t": "Pick video 2 and write the one sentence that explains why this row and not the other nine. If you cannot write the sentence, you picked on mood.", "m": 10 },
+            { "t": "Outline it with the Day 29 backwards method: write the promise first, then only the beats that pay it off, with a minute budget on each beat.", "m": 30 },
+            { "t": "Cap the target runtime at or below video 1's length. At this stage a faster loop beats a longer video every time.", "m": 5 },
+            { "t": "Add a results column to the idea bank and write video 1's four numbers next to the row it came from, so the bank starts learning from your own channel.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Your idea bank should get smarter after every publish. One results column turns a static list into a feedback loop.",
+          "deliverable": "Video 2 chosen with a written reason, a beat outline with minute budgets, and an idea bank now carrying video 1's results"
+        },
+        {
+          "day": 49,
+          "dow": "Sun",
+          "title": "Light day: 72-hour check, comment sweep, and next week's blocks in the calendar",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            { "t": "Take the four numbers one final time at 72 hours, then close analytics until Day 50.", "m": 10 },
+            { "t": "Clear the comment queue and note any question that came up more than once. Repeat questions are validated video ideas that cost you nothing to find.", "m": 15 },
+            { "t": "Add those repeat questions to the idea bank as rows, using the commenter's exact wording as the evidence.", "m": 5 },
+            { "t": "Book next week's blocks as named calendar events, with the video 2 record session on Saturday and a data session on Monday.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Clear the comment queue and log repeat questions with the commenter's exact wording" }
+          ],
+          "lever": "The comments on your first video are the cheapest audience research you will ever be handed. Two repeated questions are two pre-validated ideas.",
+          "deliverable": "A cleared comment queue, new evidence-backed idea rows, and week 8 blocked out in the calendar"
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "phase": "Foundation",
+      "theme": "Retention literacy: read the graph, fix the hook",
+      "goal": "Learn to read a retention graph as a document rather than a verdict, then act on it twice: repackage video 1 with a single change, and engineer video 2's opening before you write the rest of it.",
+      "milestone": "Video 1 has a new thumbnail live with the swap date logged, and video 2 is scripted, hook-tested and fully recorded by Saturday night.",
+      "kpi": "Video 1's retention percentage at the 30-second mark and its average view duration. Directional only: holding roughly half your viewers at 30 seconds is unremarkable for a first video, and dropping under 40 percent points at the opening rather than the topic.",
+      "watchOut": "Reading the graph as a scorecard about you instead of a map of your edit. The other trap is changing the title and the thumbnail on the same day, which leaves you permanently unable to say which one moved the number.",
+      "days": [
+        {
+          "day": 50,
+          "dow": "Mon",
+          "title": "Read video 1's retention graph as a document: mark the cliff, the slope and the bumps",
+          "focus": "Analyze",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Open the audience retention graph for video 1, screenshot it, and mark three things directly on the screenshot: the opening cliff, the steady slope, and any bump where the line flattens or rises.", "m": 20 },
+            { "t": "Play the video with the graph open beside it and write down the exact words being said on screen at the first drop and at every bump you marked.", "m": 30 },
+            { "t": "Write the percentage still watching at 30 seconds and at the halfway point. Those two numbers are your retention baseline for the rest of the year.", "m": 10 },
+            { "t": "Name the cause of the first drop from a fixed list of four: slow start, promise not restated, nothing changed visually, or the viewer already got what they came for.", "m": 15 },
+            { "t": "Write one sentence explaining what the graph says, phrased as you would say it to a friend, with no self-criticism in it at all.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Screenshot video 1's audience retention graph and save it in the video 1 folder as your retention baseline" }
+          ],
+          "lever": "A retention graph is a transcript of viewer decisions. Every cliff has a sentence attached to it, and your job is to find the sentence.",
+          "deliverable": "An annotated retention screenshot for video 1, the 30-second and halfway retention numbers, and a named cause for the first drop"
+        },
+        {
+          "day": 51,
+          "dow": "Tue",
+          "title": "Repackage video 1 with exactly one change, and log the swap date",
+          "focus": "Package",
+          "minutes": 80,
+          "tasks": [
+            { "t": "Compare video 1's click-through rate against what the thumbnail promised, and write one line stating whether your problem is the click or the watch. Yesterday's graph already told you the watch half.", "m": 15 },
+            { "t": "Rebuild the thumbnail from the Day 26 runner-up or a tighter crop: bigger subject, fewer words, one single readable idea. Export at 1280x720.", "m": 30 },
+            { "t": "Swap the thumbnail and leave the title completely alone, then write today's date and the current CTR into a repackaging log you will keep all year.", "m": 10 },
+            { "t": "Set a reminder for Day 70 to read the CTR again, so the change can be attributed to one variable rather than to a fortnight of noise.", "m": 5 },
+            { "t": "Write down which rule from your Day 28 packaging checklist you broke on the original, and add the corrected rule to the checklist.", "m": 20 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Replace video 1's thumbnail only, leaving the title untouched, and record the swap date and pre-change CTR" }
+          ],
+          "lever": "Change one variable at a time or you learn nothing. Thumbnail this fortnight, title only if the thumbnail fails to move the number.",
+          "deliverable": "A new thumbnail live on video 1, a repackaging log with date and pre-change CTR, and one new rule on the packaging checklist"
+        },
+        {
+          "day": 52,
+          "dow": "Wed",
+          "title": "Hook lab replaces record day: write six openings for video 2 and test them out loud",
+          "focus": "Script",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Write the four jobs a hook does on a card and pin it above the desk: name the viewer, state the promise, prove you can deliver it, and open a loop.", "m": 10 },
+            { "t": "Write six different 15-second openings for video 2, one per approach: cold question, result first, contradiction, stakes, live demonstration, and the mistake you made.", "m": 35 },
+            { "t": "Read all six aloud with a stopwatch and delete any that run past 20 seconds or need a warm-up sentence in front of them to make sense.", "m": 20 },
+            { "t": "Take the two survivors to the Day 34 delivery reference, read each one on camera once, then watch both back with the sound off and keep the one that holds your own eye.", "m": 20 },
+            { "t": "Write the beat that follows the winning hook and check it pays off the promise rather than introducing yourself.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "A hook is four jobs done in fifteen seconds. If your opening does not do all four, it is an introduction, and introductions are where viewers leave.",
+          "deliverable": "One chosen 15-second opening for video 2, written, timed and camera-tested against a runner-up"
+        },
+        {
+          "day": 53,
+          "dow": "Thu",
+          "title": "Rewrite the video 2 script so every 30 seconds re-earns the next 30",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Rebuild the Day 48 outline around yesterday's hook, then mark on the page the moments that structurally match the drop points you found on video 1's graph.", "m": 20 },
+            { "t": "Write the full script in spoken language, holding every beat inside the minute budget you set on Day 48. Say each line out loud before you keep it.", "m": 40 },
+            { "t": "Every 30 to 40 seconds, mark a pattern interrupt on the page: a question, a change of position, a hard number, a cut, or a prop entering frame.", "m": 15 },
+            { "t": "Delete your self-introduction entirely if you wrote one, and delete the phrase 'in this video' everywhere it appears.", "m": 5 },
+            { "t": "Read the whole script aloud on a stopwatch and cut 15 percent of the words, taking them out of explanations rather than out of examples.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Viewers do not decide to watch once, they decide roughly every thirty seconds. Write for the second decision, not just the first.",
+          "deliverable": "A finished, timed video 2 script with the chosen hook, marked pattern interrupts and no introduction"
+        },
+        {
+          "day": 54,
+          "dow": "Fri",
+          "title": "Retention field study: watch three lane videos with a stopwatch, not with envy",
+          "focus": "Research",
+          "minutes": 75,
+          "tasks": [
+            { "t": "Pick three videos in your lane, two from large channels and one from a channel your size, and watch only the first 45 seconds of each, writing down the exact second the real content begins.", "m": 25 },
+            { "t": "For each one, write which of the four hook jobs it does and which it skips. Being able to name the skip is the skill.", "m": 15 },
+            { "t": "Log every device used in those 45 seconds: on-screen text, cutaway, sound effect, cold open, cut on camera, graphic. Keep it as a running device list you add to all year.", "m": 15 },
+            { "t": "Rewatch your own video 1 opening straight afterwards and pick exactly one device from the list to add to video 2.", "m": 10 },
+            { "t": "Update the video 2 shot list in the Day 33 format so tomorrow's record already includes that new device.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Watch only the first 45 seconds of three lane videos and log the second at which each starts delivering" }
+          ],
+          "lever": "You can study openings for free all day. Watching 45 seconds of thirty videos teaches you more about hooks than watching three videos in full.",
+          "deliverable": "A hook device list drawn from three lane videos and an updated video 2 shot list containing one new device"
+        },
+        {
+          "day": 55,
+          "dow": "Sat",
+          "title": "Record video 2 in one sitting and beat your Day 36 setup time",
+          "focus": "Record",
+          "minutes": 110,
+          "tasks": [
+            { "t": "Run the Day 12 setup drill on the stopwatch and write the time down. By now it should be well under three minutes.", "m": 10 },
+            { "t": "Record the chosen hook three times maximum and stop. You chose it on Day 52 - this is execution, not another audition.", "m": 15 },
+            { "t": "Record the body beat by beat, restarting at the sentence rather than at the top of the take, exactly as you learned on Day 36.", "m": 45 },
+            { "t": "Shoot the B-roll and inserts from yesterday's updated shot list, holding every shot for a full 10 seconds so the edit has room to trim.", "m": 25 },
+            { "t": "Copy everything into the video 2 folder, rename by scene, and push the second copy to the offsite location from Day 14 before you close the laptop.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Deciding on camera is the expensive part of filming. Every decision you settle beforehand - hook, beats, devices - comes back to you as minutes saved.",
+          "deliverable": "All video 2 footage shot, renamed by scene and backed up in two locations, with a recorded setup time"
+        },
+        {
+          "day": 56,
+          "dow": "Sun",
+          "title": "Light day: video 1 at one week, the thumbnail-swap check, and the shorts shortlist",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            { "t": "Read video 1's seven-day numbers once and put them beside the 48-hour set from Day 47. You are looking for whether the line is still moving at all, not for a target.", "m": 10 },
+            { "t": "Note the CTR reading since Tuesday's thumbnail swap and write the number without drawing a conclusion. Six days of impressions is not a verdict.", "m": 5 },
+            { "t": "Clear the comment queue and add any repeat question to the idea bank with the exact wording used.", "m": 15 },
+            { "t": "Decide which single moment in video 1 you will cut a short from first and write its start and end timecode ready for tomorrow.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Clear the comment queue and log the CTR reading six days after the thumbnail swap" }
+          ],
+          "lever": "A repackage needs a week or more of impressions before the click-through number means anything. Read early, decide late.",
+          "deliverable": "A seven-day metrics row for video 1, a post-swap CTR reading, and a timecoded first short candidate"
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "phase": "Foundation",
+      "theme": "Shorts engine v1: three shorts from one long video",
+      "goal": "Build a repeatable way to get three standalone vertical videos out of one long video, written down as a recipe with times attached, while video 2's edit runs alongside it.",
+      "milestone": "Three shorts cut from video 1 are published, each with its own written hook, and video 2 is exported, packaged and scheduled for Monday morning.",
+      "kpi": "Views on each short beside video 1's views, plus the minutes each short took to cut. The second short should be visibly faster to make than the first.",
+      "watchOut": "Exporting a random 60 seconds with the video title slapped on top. A short is a self-contained video that happens to be made of existing footage, not a trailer. And this is the week the effort feels large and the numbers feel small - the comparison trap bites hardest here, so measure yourself against Day 42, not against a channel with a four-year head start.",
+      "days": [
+        {
+          "day": 57,
+          "dow": "Mon",
+          "title": "Find the three moments in video 1 that already stand alone, and prove it with the mute test",
+          "focus": "Edit",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Scrub video 1 and mark every moment that would make sense to someone who has not seen the rest: a demonstration, a surprising number, a strong opinion, a before and after.", "m": 25 },
+            { "t": "Run the mute test on each candidate - play it silent and check something visibly changes within the first three seconds. Cut any candidate that fails, however good the line is.", "m": 15 },
+            { "t": "Choose the three strongest, write each one's start and end timecode, and add a one-line reason it works without the long video around it.", "m": 15 },
+            { "t": "Write a fresh spoken hook for each short, under eight words, that does not reference the long video existing.", "m": 20 },
+            { "t": "Save a vertical project preset once: 1080x1920, your caption style, and safe margins that keep text clear of the top and bottom interface overlays.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "If a short only makes sense to someone who watched the long one, it is a trailer, and trailers do not travel. Every short must survive being someone's first contact with you.",
+          "deliverable": "Three timecoded short candidates with written under-eight-word hooks, plus a saved vertical project preset"
+        },
+        {
+          "day": 58,
+          "dow": "Tue",
+          "title": "Cut short 1, publish it, then start video 2's assembly",
+          "focus": "Publish",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Open the vertical preset, drop in candidate 1, and reframe so the subject sits in the middle third with nothing important sitting under the caption area.", "m": 20 },
+            { "t": "Replace the original opening line with your written hook, and cut the first three seconds so the clip starts mid-action instead of mid-breath.", "m": 15 },
+            { "t": "Burn in captions and check them at phone size with the sound off, since that is how most of these get watched.", "m": 15 },
+            { "t": "Publish it with a title that reads as a statement rather than a label, and no 'part 1' or 'watch the full video' anywhere in the first line.", "m": 10 },
+            { "t": "Start video 2's assembly: lay the chosen hook take, then the beats in script order, audio only, no B-roll and no music.", "m": 40 }
+          ],
+          "platform": [
+            { "p": "Shorts", "a": "Publish short 1 vertically with burned-in captions and a statement title" }
+          ],
+          "lever": "Cut the first three seconds off almost any clip and it improves. The moment before the moment is nearly always throat-clearing.",
+          "deliverable": "Short 1 published, and video 2's first assembly pass sitting on the timeline"
+        },
+        {
+          "day": 59,
+          "dow": "Wed",
+          "title": "Cut shorts 2 and 3 in one session and write down the recipe you just repeated",
+          "focus": "Edit",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Cut short 2 with the same preset and the same five steps as yesterday, starting a stopwatch the moment you open the project.", "m": 30 },
+            { "t": "Cut short 3 the same way and write both times down. The second should be noticeably faster, and if it is not, the steps are not yet stable.", "m": 30 },
+            { "t": "Write the five steps out as a numbered shorts recipe with a minute estimate on each, and save it beside your packaging checklist.", "m": 15 },
+            { "t": "Schedule short 2 for Friday and short 3 for Saturday rather than dumping all three out today.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "Shorts", "a": "Schedule short 2 for Friday and short 3 for Saturday instead of publishing both today" }
+          ],
+          "lever": "A recipe you wrote down is a system. A process you keep in your head is something you reinvent, more slowly, every single week.",
+          "deliverable": "Shorts 2 and 3 cut and scheduled, plus a written five-step shorts recipe with your real times on it"
+        },
+        {
+          "day": 60,
+          "dow": "Thu",
+          "title": "Video 2 retention pass: cut against your own graph rather than against your taste",
+          "focus": "Edit",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Watch the video 2 assembly with the Day 50 annotated retention screenshot open beside it and mark every moment that repeats the pattern that lost viewers last time.", "m": 20 },
+            { "t": "Rebuild the first 30 seconds so the promise is restated in different words by the 20-second mark and something changes visually inside the first eight seconds.", "m": 30 },
+            { "t": "Cut every silence, restart and filler word on the waveform, then cut the three slowest sentences in the video entirely.", "m": 25 },
+            { "t": "Lay B-roll only where the words need support, and check that each pattern interrupt you marked on Day 53 actually exists on the timeline.", "m": 20 }
+          ],
+          "platform": [],
+          "lever": "Edit against evidence from your own last video. Your taste is what produced the graph you already have.",
+          "deliverable": "A retention-passed video 2 edit with a rebuilt opening and every marked pattern interrupt in place"
+        },
+        {
+          "day": 61,
+          "dow": "Fri",
+          "title": "Short 2 goes out while you finish video 2's audio, text and colour",
+          "focus": "Publish",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Check short 2 published correctly and reply to every comment on shorts 1 and 2 in one pass.", "m": 15 },
+            { "t": "Level video 2's dialogue so it never clips and never drifts, duck the music hard under the hook, and match colour across A-roll and B-roll in the same sitting.", "m": 40 },
+            { "t": "Add only the on-screen text that does work: a term as you say it, a number when it matters. Delete anything decorative before you move on.", "m": 20 },
+            { "t": "Watch it on your phone at half volume and write a maximum of five fixes.", "m": 15 },
+            { "t": "Apply those five fixes and nothing else. Anything sixth goes in the lessons file for video 3.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "Shorts", "a": "Confirm short 2 is live and reply to every comment across shorts 1 and 2" }
+          ],
+          "lever": "The five-fix cap from Day 41 is not a beginner's crutch. Keep it permanently or every video takes a week longer than it needs to.",
+          "deliverable": "A finished, phone-checked video 2 edit, with short 2 live"
+        },
+        {
+          "day": 62,
+          "dow": "Sat",
+          "title": "Export video 2, write its metadata on a 40-minute timer, schedule it for Monday",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Export video 2 at full quality, name the file with the number and date, and put it in one folder with its thumbnail.", "m": 15 },
+            { "t": "Run the Day 44 pre-flight checklist from the written version rather than from memory, and time yourself doing it.", "m": 15 },
+            { "t": "Write the description, chapters and pinned comment inside 40 minutes on a timer. Video 1 taught you the shape - fill it in, do not redesign it.", "m": 40 },
+            { "t": "Upload unlisted, attach the thumbnail, set the end screen and playlist, and schedule for Monday morning.", "m": 15 },
+            { "t": "Confirm short 3 went out and reply to its comments.", "m": 5 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Upload video 2 unlisted, complete the pre-flight checklist and schedule it for Monday morning" },
+            { "p": "Shorts", "a": "Confirm short 3 published and reply to its comments" }
+          ],
+          "lever": "Metadata is a form, not a creative act. Put it on a timer or it will eat your Saturday evening every week for a year.",
+          "deliverable": "Video 2 exported, fully configured and scheduled for Monday, with all three shorts published"
+        },
+        {
+          "day": 63,
+          "dow": "Sun",
+          "title": "Light day: three shorts, one quiet long video, and one honest sentence about week 9",
+          "focus": "Analyze",
+          "minutes": 40,
+          "tasks": [
+            { "t": "Write each short's views beside video 1's views. Expect the shorts to be higher and do not treat that as a verdict on the long video - they are different distribution systems with different rules.", "m": 10 },
+            { "t": "Note which short did best and write the single thing its hook did that the other two did not.", "m": 10 },
+            { "t": "Write one honest sentence about how this week felt. If it felt like a lot of work for very little return, write exactly that - week 9 is where most channels quietly stop, and naming it out loud is most of how you get past it.", "m": 10 },
+            { "t": "Confirm video 2 is still scheduled for tomorrow morning, and put Wednesday's video 3 record block in the calendar.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Shorts views and long-form views are not comparable numbers. Judge each against its own history or you will keep reaching the wrong conclusion.",
+          "deliverable": "A shorts-versus-long comparison row, the winning short's hook lesson, and video 2 confirmed as scheduled"
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "phase": "Foundation",
+      "theme": "Videos #2 and #3: run the loop faster",
+      "goal": "Handle two long-form videos in one week for the first time: video 2 goes live Monday, and video 3 runs the whole loop from packaging to publish in five days. The target this week is elapsed hours, not ambition.",
+      "milestone": "Video 2 and video 3 are both public, and video 3's total production time is written down beside the Day 42 baseline.",
+      "kpi": "Total minutes spent on video 3 from packaging to publish, measured against the video 1 baseline from Day 42. Cutting a third off is a realistic first improvement.",
+      "watchOut": "Trying to make video 3 bigger than video 2 to prove something to yourself. This week the format should be your simplest one, because you are training the loop, not the idea. The second failure is skipping the launch checklist on video 2 because you are busy with video 3.",
+      "days": [
+        {
+          "day": 64,
+          "dow": "Mon",
+          "title": "Video 2 goes live: run the launch checklist in 30 minutes, then package video 3",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Confirm video 2 published, check it in a logged-out window, and pin the comment you wrote on Day 62.", "m": 10 },
+            { "t": "Send the link individually to the people who replied to video 1, referencing what each of them actually said last time.", "m": 15 },
+            { "t": "Write your sealed prediction of video 2's 48-hour CTR and average view duration, starting from video 1's numbers rather than from hope.", "m": 5 },
+            { "t": "Pick video 3 from the idea bank, choosing the row closest in format to whichever of your videos held attention longest.", "m": 20 },
+            { "t": "Write 15 titles for video 3, cut to three, then sketch two thumbnail concepts against the Day 28 packaging checklist.", "m": 40 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish video 2, pin the prepared comment and reply to every comment today" },
+            { "p": "X", "a": "Post video 2 as a standalone idea with the link, worded differently from the title" }
+          ],
+          "lever": "Launch is a checklist now, not an event. The whole first hour should cost you 30 minutes and no adrenaline.",
+          "deliverable": "Video 2 live with launch actions complete, and video 3 titled and sketched the same day"
+        },
+        {
+          "day": 65,
+          "dow": "Tue",
+          "title": "Script video 3 in 90 minutes by refilling the structure that already worked",
+          "focus": "Script",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Take the beat structure of whichever video held retention best and refill it with video 3's content, rather than inventing a new shape from scratch.", "m": 20 },
+            { "t": "Write the hook using the winning approach from the Day 52 lab, and time it aloud at 15 seconds or under.", "m": 20 },
+            { "t": "Draft the full script in spoken language on a timer, capping the runtime at your best-retaining video's length.", "m": 35 },
+            { "t": "Mark pattern interrupts every 30 to 40 seconds and write the shot list in filming order on the same page, so tomorrow you carry one document, not two.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Formats are reusable, ideas are not. Once a structure holds attention, refill it instead of redesigning it every week.",
+          "deliverable": "A timed video 3 script with a marked hook, pattern interrupts and an inline shot list"
+        },
+        {
+          "day": 66,
+          "dow": "Wed",
+          "title": "Record video 3 and capture the thumbnail frame in the same setup",
+          "focus": "Record",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Run the setup drill, then shoot the thumbnail frame first, while the light is fresh and you have not been talking for an hour.", "m": 15 },
+            { "t": "Record the hook twice and move on. Twice, not three times - that reduction is the speed you are training this week.", "m": 10 },
+            { "t": "Record the body beat by beat, restarting at the sentence when you fumble.", "m": 45 },
+            { "t": "Shoot the B-roll from the inline shot list and back everything up to two locations before you leave the room.", "m": 25 }
+          ],
+          "platform": [],
+          "lever": "Shooting the thumbnail frame inside the record session removes an entire separate session from every future video. Do it before you talk for an hour, not after.",
+          "deliverable": "Video 3 fully shot with its thumbnail frame captured in the same session, backed up twice"
+        },
+        {
+          "day": 67,
+          "dow": "Thu",
+          "title": "Assemble and retention-pass video 3 in a single sitting",
+          "focus": "Edit",
+          "minutes": 110,
+          "tasks": [
+            { "t": "Build the radio edit: hook take, then beats in script order, audio only, no B-roll and no music.", "m": 40 },
+            { "t": "Cut every silence and restart on the waveform, then watch it once at full speed and log the timecode of every moment you got bored by your own video.", "m": 25 },
+            { "t": "Rebuild the opening 30 seconds, then fix each logged timecode by doing one of three things: cut it, cover it, or tighten the words.", "m": 30 },
+            { "t": "Lay B-roll only where the words need it, then stop. Music, colour and text are tomorrow's job.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Assembly plus retention in one sitting is the single largest speed gain available to you. Splitting them across days means loading the whole video into your head twice.",
+          "deliverable": "A retention-passed video 3 edit with a rebuilt opening and B-roll laid in"
+        },
+        {
+          "day": 68,
+          "dow": "Fri",
+          "title": "Build video 3's thumbnail, finish the edit, schedule it for tomorrow morning",
+          "focus": "Package",
+          "minutes": 110,
+          "tasks": [
+            { "t": "Build the thumbnail from Wednesday's frame against your packaging checklist, then check it at phone size sitting beside three competing videos from your lane.", "m": 30 },
+            { "t": "Level the audio, duck the music under the hook, match colour across all clips, and add only the on-screen text that does work.", "m": 35 },
+            { "t": "Export, watch on your phone at half volume, write a maximum of five fixes, apply them and re-export.", "m": 25 },
+            { "t": "Run the pre-flight checklist and fill in the description skeleton you wrote for video 2 instead of starting from a blank field, then schedule for tomorrow morning. This is what the Day 62 timer bought you.", "m": 20 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Upload video 3 unlisted with its thumbnail and metadata, then schedule it for tomorrow morning" }
+          ],
+          "lever": "A description skeleton turns a 40-minute job into a 20-minute one. Every template you write once is time handed back to you on every video after it.",
+          "deliverable": "Video 3 finished, packaged and scheduled, with a reusable description skeleton saved"
+        },
+        {
+          "day": 69,
+          "dow": "Sat",
+          "title": "Publish video 3, cut a short from it, and read video 2 at 48 hours",
+          "focus": "Publish",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Confirm video 3 is live, pin its comment, and send it to the two people who gave you genuinely useful feedback on video 2.", "m": 15 },
+            { "t": "Read video 2's 48-hour numbers against Monday's sealed prediction and write one line on what you got wrong.", "m": 15 },
+            { "t": "Cut one short from video 3 using the Day 59 recipe, on the stopwatch, while the footage is still open on your machine.", "m": 35 },
+            { "t": "Publish the short and clear the comment queue on both long videos.", "m": 15 },
+            { "t": "Add video 2 and video 3 to the results column in the idea bank alongside the rows they came from.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish video 3, pin its comment and clear the comment queue on videos 2 and 3" },
+            { "p": "Shorts", "a": "Publish one short cut from video 3 using the Day 59 recipe" }
+          ],
+          "lever": "Cut the short while the project is still open. Coming back to that footage next week costs you three times as long for the same clip.",
+          "deliverable": "Video 3 live with a short from it published, and video 2's 48-hour numbers logged against the prediction"
+        },
+        {
+          "day": 70,
+          "dow": "Sun",
+          "title": "Light day: add up video 3's hours and put the number beside the Day 42 baseline",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            { "t": "Add up the actual minutes video 3 took from Monday's packaging to yesterday's publish and write the total beside the Day 42 baseline.", "m": 10 },
+            { "t": "Name the two specific things that made it faster, and the one step that still takes far longer than it should.", "m": 10 },
+            { "t": "Read video 1's click-through rate now that the Day 51 thumbnail has had a fortnight of impressions, and write in the repackaging log whether the swap moved it.", "m": 10 },
+            { "t": "Compare average view duration across all three videos and name which format held attention longest. That is your candidate house format.", "m": 10 },
+            { "t": "Book week 11's blocks. There is no long-form record next week, so the second short from video 3 is what keeps the feed moving.", "m": 5 }
+          ],
+          "platform": [],
+          "lever": "Speed comes from removing decisions, not from working faster. Every template and skeleton you built this week is a decision you never have to make again.",
+          "deliverable": "A recorded production time for video 3 against the baseline, a repackaging verdict, and a named candidate house format"
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "phase": "Foundation",
+      "theme": "Channel packaging: banner, trailer, playlists, about",
+      "goal": "Turn the channel page from a default grid into a page that answers a stranger's three questions in ten seconds: what is this, who is it for, and why you. This is the one week where the thing you publish is the channel itself rather than a new long-form video.",
+      "milestone": "A person who has never heard of you can land on your channel page and say out loud what the channel is for, verified by actually testing it on two different humans.",
+      "kpi": "The number of seconds it takes a test person to say what your channel is about, timed on Monday and again on Saturday. Secondarily, the returning-versus-new viewer split.",
+      "watchOut": "Spending four days inside a design tool on a banner most people never scroll to, while the About text and the playlists - the parts that genuinely get read and clicked - stay empty. Also: the trailer is a 45-second pitch, not a short film.",
+      "days": [
+        {
+          "day": 71,
+          "dow": "Mon",
+          "title": "Audit your own channel page as a stranger, on a phone, with a stopwatch",
+          "focus": "Analyze",
+          "minutes": 75,
+          "tasks": [
+            { "t": "Open your channel in a logged-out browser on your phone and screenshot exactly what appears above the fold. That screenshot is your entire first impression.", "m": 15 },
+            { "t": "Write down what a stranger could tell about the channel from that screenshot alone, in their words rather than yours.", "m": 15 },
+            { "t": "Show it to one person who does not know what you are making, start a stopwatch, and record how many seconds pass before they say what the channel is for. Write the number down.", "m": 20 },
+            { "t": "List the three questions they could not answer and assign each one to a specific fix this week: banner, About text, playlists or trailer.", "m": 15 },
+            { "t": "Open three lane channels on the same phone and note the one thing each does above the fold that you do not.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Open your own channel logged out on a phone and screenshot everything above the fold" }
+          ],
+          "lever": "Your channel page gets judged on a phone in about ten seconds by someone who has just finished one of your videos. Design for that exact moment, not for your desktop monitor.",
+          "deliverable": "A phone screenshot of the channel above the fold, a timed stranger test result, and three gaps assigned to named fixes"
+        },
+        {
+          "day": 72,
+          "dow": "Tue",
+          "title": "Write the About text and the banner line before you open any design tool",
+          "focus": "Package",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Rewrite the Day 6 About text now that three videos exist and you know what people actually asked in the comments. Lead with who it is for and what they get, not with your history.", "m": 25 },
+            { "t": "Write the first 100 characters as a separate exercise, because that fragment is what shows in previews and search results.", "m": 10 },
+            { "t": "Write ten one-line banner candidates that state the promise plainly. Ban wordplay - a stranger reads this once, at speed, at thumb distance.", "m": 20 },
+            { "t": "Cut to one line and check it still makes sense with your channel name covered up. If it does not work without the name, it is decoration.", "m": 10 },
+            { "t": "Add your posting cadence in plain words only if you are certain you can hold it. If you are not certain, leave it out entirely.", "m": 5 },
+            { "t": "Paste the finished About text into the channel description and save it.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Publish the rewritten About text and check how the first 100 characters appear in search" }
+          ],
+          "lever": "Promising a cadence you cannot keep costs more than promising nothing at all. Say what you make; say when only if the when is certain.",
+          "deliverable": "Published About text with a checked first 100 characters, and one locked banner line"
+        },
+        {
+          "day": 73,
+          "dow": "Wed",
+          "title": "Record a 45-second trailer that pays off inside the first five seconds",
+          "focus": "Record",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Write the trailer to a hard 45-second cap covering four things only: what this channel is, who it is for, one piece of proof, and one specific reason to subscribe. No backstory, no thanks for stopping by.", "m": 25 },
+            { "t": "Cut every sentence that would only make sense to someone who already subscribes, then read what is left aloud to check it still stands up.", "m": 10 },
+            { "t": "Rehearse it twice on a stopwatch, then record it in four takes maximum using the Day 12 setup.", "m": 35 },
+            { "t": "Shoot three cutaway shots you can lay over the middle, so the trailer is not 45 seconds of one static face.", "m": 20 }
+          ],
+          "platform": [],
+          "lever": "A channel trailer is a pitch to a stranger who is one click from leaving. Every second spent introducing yourself is a second not spent proving the channel is worth their time.",
+          "deliverable": "A recorded 45-second trailer with three cutaways, shot in one session"
+        },
+        {
+          "day": 74,
+          "dow": "Thu",
+          "title": "Build the banner inside the safe area and cut the trailer to length",
+          "focus": "Package",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Build the banner around the mobile safe area in the centre, keeping your one line and nothing else inside it. Everything near the edges gets cropped on phones and TVs.", "m": 30 },
+            { "t": "Export at full banner size, upload it, then check it on a phone, on a desktop, and on a TV app if you can reach one.", "m": 20 },
+            { "t": "Edit the trailer to under 45 seconds, lay the cutaways, add captions, and confirm the first five seconds still work with the sound off.", "m": 40 },
+            { "t": "Export the trailer and set it as the channel trailer shown to viewers who have not subscribed.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Upload the new banner and set the trailer to play for non-subscribers" }
+          ],
+          "lever": "Everything outside a banner's mobile safe area is decoration you cannot rely on. Put the whole message in the centre and treat the rest as background.",
+          "deliverable": "A live banner checked on three screen sizes and a published channel trailer under 45 seconds"
+        },
+        {
+          "day": 75,
+          "dow": "Fri",
+          "title": "Build playlists that work like a menu and lay out the homepage sections",
+          "focus": "Build",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Create one playlist per pillar from Day 6, naming each with the words a viewer would search rather than with an internal label.", "m": 25 },
+            { "t": "Write a one-line description for each playlist saying who it is for and what they will be able to do after watching it.", "m": 20 },
+            { "t": "Sort your three videos and your shorts into the right playlists, and set the running order so the strongest video plays first rather than the oldest.", "m": 15 },
+            { "t": "Lay out the channel homepage sections in a deliberate order: a spotlight video, then playlists, then shorts.", "m": 20 },
+            { "t": "Set the spotlight to whichever video held attention longest, not to the newest one.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Create pillar playlists with searchable names and set the homepage section order" }
+          ],
+          "lever": "Playlists are a menu, not a filing cabinet. Name them for the viewer's problem and they start earning clicks from search as well as from your page.",
+          "deliverable": "Pillar playlists live with descriptions and running order, and a deliberately laid-out channel homepage"
+        },
+        {
+          "day": 76,
+          "dow": "Sat",
+          "title": "Retest the page on a second stranger, then publish another short from video 3",
+          "focus": "Distribute",
+          "minutes": 85,
+          "tasks": [
+            { "t": "Run the Day 71 stranger test again with a different person and time it. The number should be visibly lower than Monday's.", "m": 20 },
+            { "t": "Fix the single worst thing they still could not answer, and only that thing. Everything else goes on a list for the quarter review.", "m": 20 },
+            { "t": "Cut and publish a second short from video 3's footage using the Day 59 recipe, on the stopwatch.", "m": 35 },
+            { "t": "Clear the comment queue across all three videos and heart anything that quotes a specific moment.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "Shorts", "a": "Publish the second short cut from video 3's footage" },
+            { "p": "YouTube", "a": "Clear the comment queue across all three long videos" }
+          ],
+          "lever": "Test the page on a second person, never the same one twice. The first tester now knows the answer and cannot un-know it.",
+          "deliverable": "A retimed stranger test with one fix applied, and a second short from video 3 live"
+        },
+        {
+          "day": 77,
+          "dow": "Sun",
+          "title": "Genuinely light day: one number, one card, then stop",
+          "focus": "Rest",
+          "minutes": 30,
+          "tasks": [
+            { "t": "Read one number only: how many viewers went on to watch a second video after finding their first. If you cannot locate it in two minutes, skip it and do not go hunting.", "m": 10 },
+            { "t": "Write next week's two satellite platform candidates on a card, with one line each on why that platform and not another.", "m": 10 },
+            { "t": "Book the week 12 blocks, including a video 4 record session on Wednesday, then close the laptop.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "A light day means light. You have shipped three long videos, five shorts, a trailer and a rebuilt channel page in five weeks - recovery is part of the system, not a reward for finishing.",
+          "deliverable": "Two named satellite candidates with written reasons, and week 12 booked in the calendar"
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "phase": "Foundation",
+      "theme": "Satellite platforms: pick two and set them up properly",
+      "goal": "Choose two platforms that fit the content you already make, set both up as real accounts rather than link dumps, and stress-test them on a live video launch in the same week. Video 4 is deliberately your simplest format so the week's attention can go to distribution.",
+      "milestone": "Two satellite accounts are fully set up with native posting templates, and video 4 launched through both on Saturday using platform-native posts instead of link drops.",
+      "kpi": "External referral traffic on video 4 in its first 48 hours, and whether either satellite produced a reply from someone who is not already a friend. At your size the honest expectation is single-digit clicks - you are testing whether the pipe works, not its volume.",
+      "watchOut": "Opening five accounts because they are free. Two you post to weekly beats five you abandon in a fortnight, and every dead profile is a bad first impression sitting permanently in search results.",
+      "days": [
+        {
+          "day": 78,
+          "dow": "Mon",
+          "title": "Pick the two platforms with evidence, and outline video 4 in the same session",
+          "focus": "Research",
+          "minutes": 90,
+          "tasks": [
+            { "t": "Take the two candidates from Day 77 and apply two honest tests: does your content survive there in that platform's native format, and do you already read that platform most days. Drop any candidate that fails either test.", "m": 20 },
+            { "t": "Search your own topic on both platforms and screenshot the five best-performing posts you find, so you copy the native shape instead of importing YouTube habits.", "m": 25 },
+            { "t": "Write one line per platform stating what you will post there every week and how many minutes it will take. If either is over 20 minutes a week, simplify it now rather than in month three.", "m": 15 },
+            { "t": "Pick video 4 from the idea bank, choosing the same format as your best-retaining video so this week's production stays cheap.", "m": 10 },
+            { "t": "Outline video 4 backwards from its promise with a minute budget per beat, exactly as on Day 48.", "m": 20 }
+          ],
+          "platform": [
+            { "p": "X", "a": "Search your topic and screenshot the five best-performing posts to learn the native shape" },
+            { "p": "Instagram", "a": "Do the same on your second chosen platform and note post length, format and caption style" }
+          ],
+          "lever": "Choose satellites you already read. Posting into a platform whose native shape you do not instinctively know is how a distribution plan dies in three weeks.",
+          "deliverable": "Two platforms chosen with written weekly commitments and time costs, plus a beat outline for video 4"
+        },
+        {
+          "day": 79,
+          "dow": "Tue",
+          "title": "Set both profiles up properly: handle, header, bio, pinned post",
+          "focus": "Build",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Claim or reclaim the identical handle you took on Day 5 on both platforms and fix any mismatch now, while it is still cheap to change.", "m": 10 },
+            { "t": "Write each bio in that platform's own voice, leading with what a reader gets and ending with one link. Do not paste your YouTube About text into either one.", "m": 25 },
+            { "t": "Set the profile photo and header using the Day 74 banner assets, cropped deliberately for each platform's actual shape rather than uploaded and hoped for.", "m": 20 },
+            { "t": "Publish one pinned post on each platform that stands entirely on its own and demonstrates what you make, containing no link at all.", "m": 25 },
+            { "t": "Set the single profile link to your channel on both, and open each one on a phone to confirm it actually resolves.", "m": 15 }
+          ],
+          "platform": [
+            { "p": "X", "a": "Complete the profile and publish a standalone pinned post with no link in it" },
+            { "p": "Instagram", "a": "Complete the profile with a correctly cropped header and publish a standalone pinned post" }
+          ],
+          "lever": "A pinned post with no link converts better than a bio full of them. Prove you make something worth following before you ask for the click.",
+          "deliverable": "Two satellite profiles fully set up with matching handles, native bios, correct crops and one standalone pinned post each"
+        },
+        {
+          "day": 80,
+          "dow": "Wed",
+          "title": "Record video 4 fast, and capture two native vertical takes before you strike the set",
+          "focus": "Record",
+          "minutes": 100,
+          "tasks": [
+            { "t": "Run the setup drill, shoot the thumbnail frame first, then record the hook twice and stop.", "m": 20 },
+            { "t": "Record the body beat by beat against Monday's outline, working from bullet notes rather than a full script if the format allows it - that is the next speed gain.", "m": 45 },
+            { "t": "Immediately afterwards, record two extra 30-second takes framed vertically at 1080x1920 on the same topic. These are native shorts material, not offcuts.", "m": 20 },
+            { "t": "Shoot the B-roll and back everything up to two locations before you strike the set.", "m": 15 }
+          ],
+          "platform": [],
+          "lever": "Capture vertical while the set is still standing. Two minutes of native vertical during a shoot is worth more than an hour of cropping horizontal footage afterwards.",
+          "deliverable": "Video 4 shot with its thumbnail frame and two native vertical takes, all backed up twice"
+        },
+        {
+          "day": 81,
+          "dow": "Thu",
+          "title": "Assemble video 4 and write the repurposing pipeline you will run every week",
+          "focus": "Edit",
+          "minutes": 110,
+          "tasks": [
+            { "t": "Build the radio edit, cut the silences on the waveform, and rebuild the first 30 seconds in the same sitting, as you did on Day 67.", "m": 55 },
+            { "t": "Write the repurposing checklist: from one long video, exactly which assets you produce, in what order, and how many minutes each takes. Cap the total at 90 minutes or cut an asset.", "m": 20 },
+            { "t": "Write two native post templates, one per platform, as fill-in-the-blank structures rather than finished posts, so future weeks are filling in a form.", "m": 25 },
+            { "t": "Save both templates alongside your description skeleton and shorts recipe so the whole publishing kit lives in one folder.", "m": 10 }
+          ],
+          "platform": [],
+          "lever": "Repurposing fails when it is a mood. Written down as a checklist with minutes attached, it becomes twenty minutes on a Saturday and it survives a bad week.",
+          "deliverable": "Video 4 assembled and retention-passed, plus a written repurposing checklist and two fill-in-the-blank post templates"
+        },
+        {
+          "day": 82,
+          "dow": "Fri",
+          "title": "Finish video 4, package it, schedule it, and pre-write both satellite posts",
+          "focus": "Package",
+          "minutes": 105,
+          "tasks": [
+            { "t": "Finish the edit: level the audio, duck the music under the hook, match colour, and keep only the on-screen text that does work.", "m": 30 },
+            { "t": "Build the thumbnail from Wednesday's frame and check it at phone size beside three competing videos from your lane.", "m": 25 },
+            { "t": "Fill in the description skeleton, run the pre-flight checklist, and schedule video 4 for tomorrow morning.", "m": 20 },
+            { "t": "Write both satellite posts now using yesterday's templates, so tomorrow is publishing rather than writing.", "m": 20 },
+            { "t": "Read each post back with the link removed. If it is no longer worth reading, rewrite it until it is.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Upload video 4 unlisted with its thumbnail and metadata and schedule it for tomorrow morning" }
+          ],
+          "lever": "Pre-write the distribution the day before you publish. Writing posts on launch day is precisely how distribution gets skipped every time the week gets busy.",
+          "deliverable": "Video 4 finished, packaged and scheduled, with both satellite posts written and waiting"
+        },
+        {
+          "day": 83,
+          "dow": "Sat",
+          "title": "Launch video 4 through the new pipeline and time the entire distribution run",
+          "focus": "Distribute",
+          "minutes": 95,
+          "tasks": [
+            { "t": "Confirm video 4 is live, pin its comment, and start a stopwatch on the whole distribution run.", "m": 10 },
+            { "t": "Post to the first satellite in its native format, putting the link where that platform actually tolerates it rather than in the opening line.", "m": 20 },
+            { "t": "Post to the second satellite natively, reshaped for that platform rather than copy-pasted from the first.", "m": 20 },
+            { "t": "Cut and publish one short from Wednesday's native vertical takes using the Day 59 recipe.", "m": 35 },
+            { "t": "Stop the stopwatch and write the total. If the run took over 90 minutes, delete one asset from the checklist rather than promising yourself you will be quicker next time.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "X", "a": "Publish the pre-written native post with the link placed where that platform tolerates it" },
+            { "p": "Instagram", "a": "Publish the second post reshaped for that platform, not copy-pasted from the first" },
+            { "p": "Shorts", "a": "Publish one short cut from the native vertical takes" }
+          ],
+          "lever": "A distribution run you can time is a distribution run you can keep. Anything you cannot time, you will quietly stop doing by about week 20.",
+          "deliverable": "Video 4 live, both satellites posted natively, one short published, and a timed distribution run written down"
+        },
+        {
+          "day": 84,
+          "dow": "Sun",
+          "title": "Light day: read the satellite referrals, then write the three questions week 13 must answer",
+          "focus": "Analyze",
+          "minutes": 45,
+          "tasks": [
+            { "t": "Check video 4's external traffic sources and write down the actual referral count from each satellite, however small. You are testing whether the pipe works, not whether it is wide yet.", "m": 10 },
+            { "t": "Note whether either satellite produced a reply or comment from someone who was not already a friend. That signal matters more than the click count at this stage.", "m": 10 },
+            { "t": "Put all four videos' numbers side by side in the idea bank results column, so next week's quarter review starts with real data instead of impressions.", "m": 15 },
+            { "t": "Write the three questions you want the quarter review to answer - which format to keep, which to kill, and what to double. Do not answer any of them today.", "m": 10 }
+          ],
+          "platform": [
+            { "p": "YouTube", "a": "Read video 4's external traffic sources and log the referral count from each satellite" }
+          ],
+          "lever": "Judge a new distribution channel on whether it produced a conversation, not on whether it produced traffic. Traffic comes later; a conversation tells you the pipe is real now.",
+          "deliverable": "A logged referral reading, a complete four-video results table in the idea bank, and three written questions handed to the quarter review"
+        }
+      ]
+    }
+  ]
+}

@@ -39,6 +39,15 @@ function addDays(isoStr, n) {
   d.setDate(d.getDate() + n);
   return iso(d);
 }
+/* Plan day 1 is a Monday and every dow is derived from the day number, so the
+   start date has to be a Monday too or the calendar date and the weekday label
+   disagree. Snap any chosen date back to that week's Monday. */
+function mondayOf(isoStr) {
+  var d = new Date(isoStr + 'T12:00:00');
+  var back = (d.getDay() + 6) % 7;          // Sun=0 -> 6, Mon=1 -> 0
+  d.setDate(d.getDate() - back);
+  return iso(d);
+}
 function daysBetween(a, b) {
   return Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 86400000);
 }
@@ -56,7 +65,7 @@ var KEY = 'yts.v1';
 var memOnly = false;
 var DEFAULTS = {
   v: 1,
-  startDate: today(),
+  startDate: mondayOf(today()),
   theme: 'auto',
   concept: null,
   home: 'youtube-long',
@@ -79,6 +88,7 @@ function load() {
   if (!s || typeof s !== 'object') s = {};
   for (var k in DEFAULTS) if (!(k in s)) s[k] = (typeof DEFAULTS[k] === 'object' && DEFAULTS[k] !== null)
     ? JSON.parse(JSON.stringify(DEFAULTS[k])) : DEFAULTS[k];
+  if (s.startDate) s.startDate = mondayOf(s.startDate);
   return s;
 }
 var S = load();
@@ -244,7 +254,7 @@ function focusDot(f) { return '<span class="focus-dot" style="background:' + (FO
 
 /* ------------------------------------------------------------- exports */
 A.esc = esc; A.md = md; A.pre = pre; A.pct = pct; A.clamp = clamp; A.hrs = hrs; A.uid = uid;
-A.iso = iso; A.today = today; A.addDays = addDays; A.daysBetween = daysBetween; A.prettyDate = prettyDate;
+A.iso = iso; A.today = today; A.addDays = addDays; A.mondayOf = mondayOf; A.daysBetween = daysBetween; A.prettyDate = prettyDate;
 A.toast = toast; A.copy = copy; A.download = download;
 A.ring = ring; A.bar = bar; A.stat = stat; A.card = card; A.acc = acc; A.copyBlock = copyBlock;
 A.pills = pills; A.tbl = tbl; A.pageHd = pageHd; A.empty = empty; A.list = list; A.focusDot = focusDot;
