@@ -29,6 +29,20 @@ Everything below is new.
 | **Templates** | Copy-paste scripts, hook bank, description template, shot list, editor brief, sponsor outreach email, media kit outline, review docs and more. |
 | **Video Tracker** | Log every video with views, CTR, average view duration and subs. After ten entries it tells you what *your own* data says — which is worth more than any general advice, including this app's. |
 
+### By the numbers
+
+| | |
+| --- | --- |
+| Days in the plan | 365 across 52 weeks and 4 phases |
+| Planned work | 519 hours, averaging ~85 min/day |
+| Production stages | 12, with 5 go/no-go gates |
+| Channel concepts | 5, each with its first 10 video titles |
+| Title formulas | 22 |
+| Thumbnail rules | 15, plus a weighted 10-point scorecard |
+| Platforms covered | 12 |
+| Templates | 20 |
+| Dependencies | 0 |
+
 ### Interactive tools
 
 - **Title builder** — pick a formula, fill the slots, get a live character-count verdict.
